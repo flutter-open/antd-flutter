@@ -68,5 +68,18 @@
 		</array>
 		<key>UIStatusBarHidden</key>
 		<false/>
-	</dict>
+		<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.flutter.open.antd</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>antdflutterapp</string>
+			</array>
+		</dict>
+	</array>
+</dict>
 </plist>

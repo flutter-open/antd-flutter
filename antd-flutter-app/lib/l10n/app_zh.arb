@@ -1,0 +1,16 @@
+{
+  "@@locale": "zh",
+  "appTitle": "AntdFlutterApp",
+  "navHome": "首页",
+  "navComponents": "组件",
+  "navTheme": "主题",
+  "navDesign": "设计",
+  "navIssue": "问题反馈",
+  "navSettings": "设置",
+  "privacyTitle": "隐私政策",
+  "privacySummary": "本应用仅在本地存储您的偏好设置（语言/主题/窗口尺寸）；GitHub 个人令牌仅存储于设备安全存储，不上传任何服务器；网络请求仅用于您主动操作的 GitHub Issue 提交/查询；不包含任何统计埋点、广告 SDK、第三方数据收集。",
+  "privacyAgree": "同意并继续",
+  "privacyDisagree": "不同意",
+  "privacyDisagreeConfirm": "不同意将无法使用本应用，确定退出吗？",
+  "privacyViewFull": "查看完整政策"
+}

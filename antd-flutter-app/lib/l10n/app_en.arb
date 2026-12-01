@@ -1,0 +1,16 @@
+{
+  "@@locale": "en",
+  "appTitle": "AntdFlutterApp",
+  "navHome": "Home",
+  "navComponents": "Components",
+  "navTheme": "Theme",
+  "navDesign": "Design",
+  "navIssue": "Issues",
+  "navSettings": "Settings",
+  "privacyTitle": "Privacy Policy",
+  "privacySummary": "This app stores your preferences (language/theme/window size) locally only. Your GitHub personal access token is kept in secure device storage and never uploaded. Network requests are made only for GitHub issue actions you initiate. No analytics, ads, or third-party data collection.",
+  "privacyAgree": "Agree and continue",
+  "privacyDisagree": "Disagree",
+  "privacyDisagreeConfirm": "The app cannot be used without agreement. Exit now?",
+  "privacyViewFull": "View full policy"
+}
