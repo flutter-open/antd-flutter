@@ -1,0 +1,74 @@
+[
+  {
+    "property": "type",
+    "description": "分割线方向",
+    "type": "AntDividerType",
+    "defaultValue": "horizontal"
+  },
+  {
+    "property": "orientation",
+    "description": "标题位置",
+    "type": "AntDividerOrientation",
+    "defaultValue": "center"
+  },
+  {
+    "property": "orientationMargin",
+    "description": "标题与边缘距离",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "plain",
+    "description": "标题使用普通正文样式",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "variant",
+    "description": "线条样式",
+    "type": "AntDividerVariant",
+    "defaultValue": "solid"
+  },
+  {
+    "property": "dashed",
+    "description": "是否虚线",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "child",
+    "description": "分割线标题",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "color",
+    "description": "自定义线条颜色",
+    "type": "Color?",
+    "defaultValue": null
+  },
+  {
+    "property": "thickness",
+    "description": "线条粗细",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "indent",
+    "description": "左侧缩进",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "endIndent",
+    "description": "右侧缩进",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "spacing",
+    "description": "上下间距",
+    "type": "double?",
+    "defaultValue": null
+  }
+]

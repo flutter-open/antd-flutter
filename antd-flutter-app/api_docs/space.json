@@ -1,0 +1,38 @@
+[
+  {
+    "property": "direction",
+    "description": "排列方向",
+    "type": "AntSpaceDirection",
+    "defaultValue": "horizontal"
+  },
+  {
+    "property": "size",
+    "description": "间距大小",
+    "type": "AntSpaceSize?",
+    "defaultValue": null
+  },
+  {
+    "property": "align",
+    "description": "交叉轴对齐",
+    "type": "AntSpaceAlign?",
+    "defaultValue": null
+  },
+  {
+    "property": "wrap",
+    "description": "是否自动换行",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "split",
+    "description": "分隔符",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "children",
+    "description": "子元素",
+    "type": "List<Widget>",
+    "defaultValue": "const []"
+  }
+]

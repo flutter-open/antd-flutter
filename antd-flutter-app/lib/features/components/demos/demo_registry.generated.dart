@@ -24,6 +24,18 @@ import 'typography/text_link_typography_demo.dart' as demo_typography_text_link;
 import 'typography/copyable_typography_demo.dart' as demo_typography_copyable;
 import 'typography/editable_typography_demo.dart' as demo_typography_editable;
 import 'typography/ellipsis_typography_demo.dart' as demo_typography_ellipsis;
+import 'divider/basic_divider_demo.dart' as demo_divider_basic;
+import 'divider/with_text_divider_demo.dart' as demo_divider_with_text;
+import 'divider/vertical_divider_demo.dart' as demo_divider_vertical;
+import 'space/basic_space_demo.dart' as demo_space_basic;
+import 'space/vertical_space_demo.dart' as demo_space_vertical;
+import 'space/size_space_demo.dart' as demo_space_size;
+import 'space/split_space_demo.dart' as demo_space_split;
+import 'space/wrap_space_demo.dart' as demo_space_wrap;
+import 'flex/basic_flex_demo.dart' as demo_flex_basic;
+import 'flex/align_flex_demo.dart' as demo_flex_align;
+import 'flex/gap_flex_demo.dart' as demo_flex_gap;
+import 'flex/wrap_flex_demo.dart' as demo_flex_wrap;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -499,6 +511,316 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'VoidCallback?',
         defaultValue: null,
         description: '点击回调',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'divider',
+    title: 'Divider',
+    subtitle: '分割线',
+    category: '布局',
+    order: 40,
+    description: '区隔内容的分割线。',
+    whenToUse: <String>[
+      '对不同章节的文本段落进行分割。',
+      '对行内链接、操作按钮进行分割。',
+      '分割线可以带文字，用于说明上下内容的关系。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '最基础的分割线，支持实线、虚线与点线三种样式。',
+        assetPath: AntdDemoAssets.pathFor('divider', 'basic'),
+        builder: demo_divider_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'with-text',
+        title: '带文字的分割线',
+        description: '分割线可以带文字，并支持左、中、右三种对齐方式。',
+        assetPath: AntdDemoAssets.pathFor('divider', 'with-text'),
+        builder: demo_divider_with_text.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'vertical',
+        title: '垂直分割线',
+        description: '使用 type 设置为 vertical，在行内分隔相邻内容。',
+        assetPath: AntdDemoAssets.pathFor('divider', 'vertical'),
+        builder: demo_divider_vertical.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'type',
+        type: 'AntDividerType',
+        defaultValue: null,
+        description: '分割线方向',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'orientation',
+        type: 'AntDividerOrientation',
+        defaultValue: null,
+        description: '标题位置',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'orientationMargin',
+        type: 'double?',
+        defaultValue: null,
+        description: '标题与边缘距离',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'plain',
+        type: 'bool',
+        defaultValue: null,
+        description: '标题使用普通正文样式',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'variant',
+        type: 'AntDividerVariant',
+        defaultValue: null,
+        description: '线条样式',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'dashed',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否虚线',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '分割线标题',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'color',
+        type: 'Color?',
+        defaultValue: null,
+        description: '自定义线条颜色',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'thickness',
+        type: 'double?',
+        defaultValue: null,
+        description: '线条粗细',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'indent',
+        type: 'double?',
+        defaultValue: null,
+        description: '左侧缩进',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'endIndent',
+        type: 'double?',
+        defaultValue: null,
+        description: '右侧缩进',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'spacing',
+        type: 'double?',
+        defaultValue: null,
+        description: '上下间距',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'space',
+    title: 'Space',
+    subtitle: '间距',
+    category: '布局',
+    order: 50,
+    description: '设置组件之间的间距。',
+    whenToUse: <String>[
+      '避免组件紧贴在一起，拉开统一的空间。',
+      '适合行内元素的水平间距。',
+      '需要垂直间距或自动换行时也可使用。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '相邻组件之间保持统一间距。',
+        assetPath: AntdDemoAssets.pathFor('space', 'basic'),
+        builder: demo_space_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'vertical',
+        title: '垂直间距',
+        description: '设置 direction 为 vertical，让子元素纵向排列。',
+        assetPath: AntdDemoAssets.pathFor('space', 'vertical'),
+        builder: demo_space_vertical.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'size',
+        title: '间距大小',
+        description: '支持 small、middle、large 预设，也可传入自定义间距。',
+        assetPath: AntdDemoAssets.pathFor('space', 'size'),
+        builder: demo_space_size.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'split',
+        title: '分隔符',
+        description: '使用 split 在相邻元素之间插入分隔符。',
+        assetPath: AntdDemoAssets.pathFor('space', 'split'),
+        builder: demo_space_split.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'wrap',
+        title: '自动换行',
+        description: '设置 wrap 后，子元素在空间不足时自动换行。',
+        assetPath: AntdDemoAssets.pathFor('space', 'wrap'),
+        builder: demo_space_wrap.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'direction',
+        type: 'AntSpaceDirection',
+        defaultValue: null,
+        description: '排列方向',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'AntSpaceSize?',
+        defaultValue: null,
+        description: '间距大小',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'align',
+        type: 'AntSpaceAlign?',
+        defaultValue: null,
+        description: '交叉轴对齐',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'wrap',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否自动换行',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'split',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '分隔符',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'children',
+        type: 'List<Widget>',
+        defaultValue: null,
+        description: '子元素',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'flex',
+    title: 'Flex',
+    subtitle: '弹性布局',
+    category: '布局',
+    order: 60,
+    description: '用于对齐、排列和分配空间。',
+    whenToUse: <String>[
+      '需要控制子元素在主轴或交叉轴上的对齐方式。',
+      '需要设置元素之间的统一间距。',
+      '需要在空间不足时自动换行。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '通过 justify 控制主轴上的对齐方式。',
+        assetPath: AntdDemoAssets.pathFor('flex', 'basic'),
+        builder: demo_flex_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'align',
+        title: '对齐方式',
+        description: '通过 align 控制交叉轴上的对齐方式。',
+        assetPath: AntdDemoAssets.pathFor('flex', 'align'),
+        builder: demo_flex_align.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'gap',
+        title: '设置间隙',
+        description: '使用 gap 设置子元素之间的间距，支持预设与自定义。',
+        assetPath: AntdDemoAssets.pathFor('flex', 'gap'),
+        builder: demo_flex_gap.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'wrap',
+        title: '自动换行',
+        description: '设置 wrap 后，子元素在主轴空间不足时自动换行。',
+        assetPath: AntdDemoAssets.pathFor('flex', 'wrap'),
+        builder: demo_flex_wrap.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'vertical',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否垂直排列',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'wrap',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否自动换行',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'justify',
+        type: 'AntFlexJustify',
+        defaultValue: null,
+        description: '主轴对齐',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'align',
+        type: 'AntFlexAlign',
+        defaultValue: null,
+        description: '交叉轴对齐',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'gap',
+        type: 'AntFlexGap?',
+        defaultValue: null,
+        description: '间距配置',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'mainAxisSize',
+        type: 'MainAxisSize',
+        defaultValue: null,
+        description: '主轴尺寸',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'children',
+        type: 'List<Widget>',
+        defaultValue: null,
+        description: '子元素',
         version: null,
       ),
     ],

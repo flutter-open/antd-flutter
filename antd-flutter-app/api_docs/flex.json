@@ -1,0 +1,44 @@
+[
+  {
+    "property": "vertical",
+    "description": "是否垂直排列",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "wrap",
+    "description": "是否自动换行",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "justify",
+    "description": "主轴对齐",
+    "type": "AntFlexJustify",
+    "defaultValue": "start"
+  },
+  {
+    "property": "align",
+    "description": "交叉轴对齐",
+    "type": "AntFlexAlign",
+    "defaultValue": "start"
+  },
+  {
+    "property": "gap",
+    "description": "间距配置",
+    "type": "AntFlexGap?",
+    "defaultValue": null
+  },
+  {
+    "property": "mainAxisSize",
+    "description": "主轴尺寸",
+    "type": "MainAxisSize",
+    "defaultValue": "max"
+  },
+  {
+    "property": "children",
+    "description": "子元素",
+    "type": "List<Widget>",
+    "defaultValue": "const []"
+  }
+]
