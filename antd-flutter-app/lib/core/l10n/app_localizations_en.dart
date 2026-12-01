@@ -49,4 +49,87 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyViewFull => 'View full policy';
+
+  @override
+  String get homeHeroTag => 'Ant Design for Flutter';
+
+  @override
+  String get homeHeroTitle => 'Build elegant cross-platform interfaces';
+
+  @override
+  String get homeHeroSubtitle =>
+      'A showcase and documentation app for antd_flutter_plus, covering theming, localization, foldables and web code splitting.';
+
+  @override
+  String get homeStart => 'Get started';
+
+  @override
+  String get homeThemeConfig => 'Theme settings';
+
+  @override
+  String get homeFeaturesTitle => 'Highlights';
+
+  @override
+  String get homeFeatureThemeTitle => 'Design tokens';
+
+  @override
+  String get homeFeatureThemeDesc =>
+      'Seed tokens derive the full design system, with light/dark themes and live preview.';
+
+  @override
+  String get homeFeatureComponentsTitle => 'Rich components';
+
+  @override
+  String get homeFeatureComponentsDesc =>
+      'Ant Design styled components for basics, layout, data display and feedback.';
+
+  @override
+  String get homeFeatureI18nTitle => 'Localization';
+
+  @override
+  String get homeFeatureI18nDesc =>
+      'Simplified Chinese, Traditional Chinese and English, powered by ARB resources.';
+
+  @override
+  String get homeFeatureFoldTitle => 'Foldable ready';
+
+  @override
+  String get homeFeatureFoldDesc =>
+      'Breakpoints and fold state switch between single and split layouts.';
+
+  @override
+  String get homeFeatureWebTitle => 'Web code splitting';
+
+  @override
+  String get homeFeatureWebDesc =>
+      'Deferred page loading keeps the first screen small and fast.';
+
+  @override
+  String get homeFeatureSourceTitle => 'Source sync';
+
+  @override
+  String get homeFeatureSourceDesc =>
+      'Demo sources are copied as assets and the registry is generated automatically.';
+
+  @override
+  String get homeQuickTitle => 'Quick links';
+
+  @override
+  String get homeQuickComponents => 'Browse components';
+
+  @override
+  String get homeQuickComponentsDesc =>
+      'Explore every component and interaction';
+
+  @override
+  String get homeQuickDesign => 'Design guide';
+
+  @override
+  String get homeQuickDesignDesc => 'Colors, typography, spacing and shadows';
+
+  @override
+  String get homeQuickIssue => 'Report an issue';
+
+  @override
+  String get homeQuickIssueDesc => 'File a bug or request a component';
 }

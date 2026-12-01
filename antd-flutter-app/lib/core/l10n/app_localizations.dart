@@ -176,6 +176,156 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'查看完整政策'**
   String get privacyViewFull;
+
+  /// No description provided for @homeHeroTag.
+  ///
+  /// In zh, this message translates to:
+  /// **'Ant Design for Flutter'**
+  String get homeHeroTag;
+
+  /// No description provided for @homeHeroTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'构建优雅的跨端界面'**
+  String get homeHeroTitle;
+
+  /// No description provided for @homeHeroSubtitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'antd_flutter_plus 组件库的展示与文档应用，支持主题定制、多语言、折叠屏与 Web 分包。'**
+  String get homeHeroSubtitle;
+
+  /// No description provided for @homeStart.
+  ///
+  /// In zh, this message translates to:
+  /// **'开始使用'**
+  String get homeStart;
+
+  /// No description provided for @homeThemeConfig.
+  ///
+  /// In zh, this message translates to:
+  /// **'主题配置'**
+  String get homeThemeConfig;
+
+  /// No description provided for @homeFeaturesTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'核心特性'**
+  String get homeFeaturesTitle;
+
+  /// No description provided for @homeFeatureThemeTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'主题系统'**
+  String get homeFeatureThemeTitle;
+
+  /// No description provided for @homeFeatureThemeDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'基于 Seed Token 派生完整设计变量，支持明暗主题与实时预览。'**
+  String get homeFeatureThemeDesc;
+
+  /// No description provided for @homeFeatureComponentsTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'组件丰富'**
+  String get homeFeatureComponentsTitle;
+
+  /// No description provided for @homeFeatureComponentsDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'覆盖基础、布局、数据展示与反馈等场景的 Ant Design 风格组件。'**
+  String get homeFeatureComponentsDesc;
+
+  /// No description provided for @homeFeatureI18nTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'多语言'**
+  String get homeFeatureI18nTitle;
+
+  /// No description provided for @homeFeatureI18nDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'内置简体中文、繁体中文与英文，文案统一走 ARB 资源。'**
+  String get homeFeatureI18nDesc;
+
+  /// No description provided for @homeFeatureFoldTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'折叠屏适配'**
+  String get homeFeatureFoldTitle;
+
+  /// No description provided for @homeFeatureFoldDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'根据断点与折叠状态自动切换单双栏，兼容鸿蒙与桌面窗口。'**
+  String get homeFeatureFoldDesc;
+
+  /// No description provided for @homeFeatureWebTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'Web 分包'**
+  String get homeFeatureWebTitle;
+
+  /// No description provided for @homeFeatureWebDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'按页面延迟加载，降低首屏体积，提升 Web 端加载体验。'**
+  String get homeFeatureWebDesc;
+
+  /// No description provided for @homeFeatureSourceTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'源码同步'**
+  String get homeFeatureSourceTitle;
+
+  /// No description provided for @homeFeatureSourceDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'Demo 源码自动复制为资产并生成注册表，文档与示例始终一致。'**
+  String get homeFeatureSourceDesc;
+
+  /// No description provided for @homeQuickTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'快速入口'**
+  String get homeQuickTitle;
+
+  /// No description provided for @homeQuickComponents.
+  ///
+  /// In zh, this message translates to:
+  /// **'浏览组件'**
+  String get homeQuickComponents;
+
+  /// No description provided for @homeQuickComponentsDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'查看全部组件与交互示例'**
+  String get homeQuickComponentsDesc;
+
+  /// No description provided for @homeQuickDesign.
+  ///
+  /// In zh, this message translates to:
+  /// **'设计指南'**
+  String get homeQuickDesign;
+
+  /// No description provided for @homeQuickDesignDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'颜色、字体、间距与阴影规范'**
+  String get homeQuickDesignDesc;
+
+  /// No description provided for @homeQuickIssue.
+  ///
+  /// In zh, this message translates to:
+  /// **'问题反馈'**
+  String get homeQuickIssue;
+
+  /// No description provided for @homeQuickIssueDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'提交缺陷或组件需求'**
+  String get homeQuickIssueDesc;
 }
 
 class _AppLocalizationsDelegate

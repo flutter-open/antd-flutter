@@ -48,6 +48,83 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get privacyViewFull => '查看完整政策';
+
+  @override
+  String get homeHeroTag => 'Ant Design for Flutter';
+
+  @override
+  String get homeHeroTitle => '构建优雅的跨端界面';
+
+  @override
+  String get homeHeroSubtitle =>
+      'antd_flutter_plus 组件库的展示与文档应用，支持主题定制、多语言、折叠屏与 Web 分包。';
+
+  @override
+  String get homeStart => '开始使用';
+
+  @override
+  String get homeThemeConfig => '主题配置';
+
+  @override
+  String get homeFeaturesTitle => '核心特性';
+
+  @override
+  String get homeFeatureThemeTitle => '主题系统';
+
+  @override
+  String get homeFeatureThemeDesc => '基于 Seed Token 派生完整设计变量，支持明暗主题与实时预览。';
+
+  @override
+  String get homeFeatureComponentsTitle => '组件丰富';
+
+  @override
+  String get homeFeatureComponentsDesc =>
+      '覆盖基础、布局、数据展示与反馈等场景的 Ant Design 风格组件。';
+
+  @override
+  String get homeFeatureI18nTitle => '多语言';
+
+  @override
+  String get homeFeatureI18nDesc => '内置简体中文、繁体中文与英文，文案统一走 ARB 资源。';
+
+  @override
+  String get homeFeatureFoldTitle => '折叠屏适配';
+
+  @override
+  String get homeFeatureFoldDesc => '根据断点与折叠状态自动切换单双栏，兼容鸿蒙与桌面窗口。';
+
+  @override
+  String get homeFeatureWebTitle => 'Web 分包';
+
+  @override
+  String get homeFeatureWebDesc => '按页面延迟加载，降低首屏体积，提升 Web 端加载体验。';
+
+  @override
+  String get homeFeatureSourceTitle => '源码同步';
+
+  @override
+  String get homeFeatureSourceDesc => 'Demo 源码自动复制为资产并生成注册表，文档与示例始终一致。';
+
+  @override
+  String get homeQuickTitle => '快速入口';
+
+  @override
+  String get homeQuickComponents => '浏览组件';
+
+  @override
+  String get homeQuickComponentsDesc => '查看全部组件与交互示例';
+
+  @override
+  String get homeQuickDesign => '设计指南';
+
+  @override
+  String get homeQuickDesignDesc => '颜色、字体、间距与阴影规范';
+
+  @override
+  String get homeQuickIssue => '问题反馈';
+
+  @override
+  String get homeQuickIssueDesc => '提交缺陷或组件需求';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -93,4 +170,81 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get privacyViewFull => '查看完整政策';
+
+  @override
+  String get homeHeroTag => 'Ant Design for Flutter';
+
+  @override
+  String get homeHeroTitle => '建構優雅的跨端介面';
+
+  @override
+  String get homeHeroSubtitle =>
+      'antd_flutter_plus 元件庫的展示與文件應用，支援主題客製、多語言、摺疊螢幕與 Web 分包。';
+
+  @override
+  String get homeStart => '開始使用';
+
+  @override
+  String get homeThemeConfig => '主題設定';
+
+  @override
+  String get homeFeaturesTitle => '核心特性';
+
+  @override
+  String get homeFeatureThemeTitle => '主題系統';
+
+  @override
+  String get homeFeatureThemeDesc => '基於 Seed Token 派生完整設計變數，支援明暗主題與即時預覽。';
+
+  @override
+  String get homeFeatureComponentsTitle => '元件豐富';
+
+  @override
+  String get homeFeatureComponentsDesc =>
+      '涵蓋基礎、版面、資料展示與回饋等場景的 Ant Design 風格元件。';
+
+  @override
+  String get homeFeatureI18nTitle => '多語言';
+
+  @override
+  String get homeFeatureI18nDesc => '內建簡體中文、繁體中文與英文，文案統一走 ARB 資源。';
+
+  @override
+  String get homeFeatureFoldTitle => '摺疊螢幕適配';
+
+  @override
+  String get homeFeatureFoldDesc => '依斷點與摺疊狀態自動切換單雙欄，相容鴻蒙與桌面視窗。';
+
+  @override
+  String get homeFeatureWebTitle => 'Web 分包';
+
+  @override
+  String get homeFeatureWebDesc => '依頁面延遲載入，降低首屏體積，提升 Web 端載入體驗。';
+
+  @override
+  String get homeFeatureSourceTitle => '原始碼同步';
+
+  @override
+  String get homeFeatureSourceDesc => 'Demo 原始碼自動複製為資產並產生註冊表，文件與範例始終一致。';
+
+  @override
+  String get homeQuickTitle => '快速入口';
+
+  @override
+  String get homeQuickComponents => '瀏覽元件';
+
+  @override
+  String get homeQuickComponentsDesc => '查看全部元件與互動範例';
+
+  @override
+  String get homeQuickDesign => '設計指南';
+
+  @override
+  String get homeQuickDesignDesc => '顏色、字體、間距與陰影規範';
+
+  @override
+  String get homeQuickIssue => '問題回饋';
+
+  @override
+  String get homeQuickIssueDesc => '提交缺陷或元件需求';
 }
