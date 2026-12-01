@@ -1,0 +1,32 @@
+[
+  {
+    "property": "items",
+    "type": "List<AntDropdownItem>",
+    "defaultValue": "[]",
+    "description": "菜单项列表。"
+  },
+  {
+    "property": "trigger",
+    "type": "AntDropdownTrigger",
+    "defaultValue": "hover",
+    "description": "触发方式。"
+  },
+  {
+    "property": "placement",
+    "type": "AntDropdownPlacement",
+    "defaultValue": "bottomLeft",
+    "description": "弹出位置。"
+  },
+  {
+    "property": "open",
+    "type": "bool?",
+    "defaultValue": "-",
+    "description": "受控显示状态。"
+  },
+  {
+    "property": "onClick",
+    "type": "ValueChanged<String>?",
+    "defaultValue": "-",
+    "description": "点击菜单项回调。"
+  }
+]

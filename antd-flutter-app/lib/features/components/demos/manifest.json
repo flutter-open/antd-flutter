@@ -278,5 +278,77 @@
       "支持精度、前缀后缀与千分位。",
       "加载中可展示骨架占位。"
     ]
+  },
+  "collapse": {
+    "title": "Collapse",
+    "subtitle": "折叠面板",
+    "category": "数据展示",
+    "order": 200,
+    "description": "可以折叠/展开的内容区域。",
+    "whenToUse": [
+      "对复杂区域进行分组和隐藏。",
+      "手风琴模式同一时间只展开一个面板。",
+      "无边框样式适合嵌入卡片或列表。"
+    ]
+  },
+  "dropdown": {
+    "title": "Dropdown",
+    "subtitle": "下拉菜单",
+    "category": "导航",
+    "order": 110,
+    "description": "向下弹出的菜单列表。",
+    "whenToUse": [
+      "将操作或导航收纳到触发器中。",
+      "支持悬浮与点击触发。",
+      "可设置弹出方向与危险项。"
+    ]
+  },
+  "popover": {
+    "title": "Popover",
+    "subtitle": "气泡卡片",
+    "category": "数据展示",
+    "order": 210,
+    "description": "点击或悬浮元素弹出气泡卡片。",
+    "whenToUse": [
+      "需要承载较丰富的说明内容时使用。",
+      "可带标题并设置触发方式。",
+      "与 Tooltip 相比可承载交互内容。"
+    ]
+  },
+  "tooltip": {
+    "title": "Tooltip",
+    "subtitle": "文字提示",
+    "category": "数据展示",
+    "order": 220,
+    "description": "简单的文字提示气泡。",
+    "whenToUse": [
+      "解释图标或按钮的含义。",
+      "展示被截断的文本。",
+      "支持自定义位置与颜色。"
+    ]
+  },
+  "modal": {
+    "title": "Modal",
+    "subtitle": "对话框",
+    "category": "反馈",
+    "order": 240,
+    "description": "模态对话框，用于重要操作确认。",
+    "whenToUse": [
+      "需要用户确认或输入信息时使用。",
+      "确认按钮可展示加载状态。",
+      "支持自定义底部操作区。"
+    ]
+  },
+  "drawer": {
+    "title": "Drawer",
+    "subtitle": "抽屉",
+    "category": "反馈",
+    "order": 250,
+    "description": "从屏幕边缘滑出的浮层面板。",
+    "whenToUse": [
+      "承载较多内容且不离开当前页面。",
+      "支持四个方向滑出。",
+      "可自定义宽度与底部操作。"
+    ]
   }
 }

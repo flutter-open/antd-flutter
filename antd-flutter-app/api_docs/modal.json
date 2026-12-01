@@ -1,0 +1,44 @@
+[
+  {
+    "property": "open",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "受控打开状态。"
+  },
+  {
+    "property": "title",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "content",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "内容。"
+  },
+  {
+    "property": "onOk",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "确认回调。"
+  },
+  {
+    "property": "onCancel",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "取消回调。"
+  },
+  {
+    "property": "confirmLoading",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "确认按钮加载态。"
+  },
+  {
+    "property": "footer",
+    "type": "Object?",
+    "defaultValue": "-",
+    "description": "自定义底部。"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "property": "tooltip",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "提示内容。"
+  },
+  {
+    "property": "placement",
+    "type": "AntTooltipPlacement",
+    "defaultValue": "top",
+    "description": "弹出位置。"
+  },
+  {
+    "property": "trigger",
+    "type": "AntTooltipTrigger?",
+    "defaultValue": "-",
+    "description": "触发方式，默认按平台。"
+  },
+  {
+    "property": "color",
+    "type": "Color?",
+    "defaultValue": "-",
+    "description": "自定义背景色。"
+  },
+  {
+    "property": "arrow",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否显示箭头。"
+  }
+]

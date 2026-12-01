@@ -1,0 +1,32 @@
+[
+  {
+    "property": "content",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "气泡内容。"
+  },
+  {
+    "property": "title",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "trigger",
+    "type": "AntPopoverTrigger",
+    "defaultValue": "hover",
+    "description": "触发方式。"
+  },
+  {
+    "property": "placement",
+    "type": "AntPopoverPlacement",
+    "defaultValue": "bottomLeft",
+    "description": "弹出位置。"
+  },
+  {
+    "property": "color",
+    "type": "Color?",
+    "defaultValue": "-",
+    "description": "自定义背景色。"
+  }
+]

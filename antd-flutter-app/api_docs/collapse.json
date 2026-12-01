@@ -1,0 +1,38 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "面板列表。"
+  },
+  {
+    "property": "accordion",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "手风琴模式。"
+  },
+  {
+    "property": "activeKey",
+    "type": "List<Object>?",
+    "defaultValue": "-",
+    "description": "受控展开项。"
+  },
+  {
+    "property": "bordered",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否显示边框。"
+  },
+  {
+    "property": "size",
+    "type": "AntCollapseSize",
+    "defaultValue": "middle",
+    "description": "尺寸。"
+  },
+  {
+    "property": "onChange",
+    "type": "ValueChanged<List<Object>>?",
+    "defaultValue": "-",
+    "description": "展开变化回调。"
+  }
+]

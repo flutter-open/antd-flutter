@@ -1,0 +1,50 @@
+[
+  {
+    "property": "open",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "受控打开状态。"
+  },
+  {
+    "property": "child",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "内容区。"
+  },
+  {
+    "property": "placement",
+    "type": "AntDrawerPlacement",
+    "defaultValue": "right",
+    "description": "滑出方向。"
+  },
+  {
+    "property": "width",
+    "type": "double",
+    "defaultValue": "378",
+    "description": "宽度。"
+  },
+  {
+    "property": "height",
+    "type": "double",
+    "defaultValue": "378",
+    "description": "高度。"
+  },
+  {
+    "property": "title",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "onClose",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "关闭回调。"
+  },
+  {
+    "property": "footer",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "底部操作区。"
+  }
+]

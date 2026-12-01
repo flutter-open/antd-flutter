@@ -66,6 +66,9 @@ import 'alert/basic_alert_demo.dart' as demo_alert_basic;
 import 'alert/description_alert_demo.dart' as demo_alert_description;
 import 'alert/banner_alert_demo.dart' as demo_alert_banner;
 import 'alert/action_alert_demo.dart' as demo_alert_action;
+import 'dropdown/basic_dropdown_demo.dart' as demo_dropdown_basic;
+import 'dropdown/trigger_dropdown_demo.dart' as demo_dropdown_trigger;
+import 'dropdown/placement_dropdown_demo.dart' as demo_dropdown_placement;
 import 'badge/basic_badge_demo.dart' as demo_badge_basic;
 import 'badge/status_badge_demo.dart' as demo_badge_status;
 import 'badge/color_badge_demo.dart' as demo_badge_color;
@@ -93,6 +96,21 @@ import 'timeline/pending_timeline_demo.dart' as demo_timeline_pending;
 import 'statistic/basic_statistic_demo.dart' as demo_statistic_basic;
 import 'statistic/precision_statistic_demo.dart' as demo_statistic_precision;
 import 'statistic/loading_statistic_demo.dart' as demo_statistic_loading;
+import 'collapse/basic_collapse_demo.dart' as demo_collapse_basic;
+import 'collapse/accordion_collapse_demo.dart' as demo_collapse_accordion;
+import 'collapse/borderless_collapse_demo.dart' as demo_collapse_borderless;
+import 'popover/basic_popover_demo.dart' as demo_popover_basic;
+import 'popover/title_popover_demo.dart' as demo_popover_title;
+import 'popover/trigger_popover_demo.dart' as demo_popover_trigger;
+import 'tooltip/basic_tooltip_demo.dart' as demo_tooltip_basic;
+import 'tooltip/placement_tooltip_demo.dart' as demo_tooltip_placement;
+import 'tooltip/color_tooltip_demo.dart' as demo_tooltip_color;
+import 'modal/basic_modal_demo.dart' as demo_modal_basic;
+import 'modal/loading_modal_demo.dart' as demo_modal_loading;
+import 'modal/footer_modal_demo.dart' as demo_modal_footer;
+import 'drawer/basic_drawer_demo.dart' as demo_drawer_basic;
+import 'drawer/placement_drawer_demo.dart' as demo_drawer_placement;
+import 'drawer/size_drawer_demo.dart' as demo_drawer_size;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -1746,6 +1764,75 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'dropdown',
+    title: 'Dropdown',
+    subtitle: '下拉菜单',
+    category: '导航',
+    order: 110,
+    description: '向下弹出的菜单列表。',
+    whenToUse: <String>['将操作或导航收纳到触发器中。', '支持悬浮与点击触发。', '可设置弹出方向与危险项。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '悬浮或点击触发下拉菜单。',
+        assetPath: AntdDemoAssets.pathFor('dropdown', 'basic'),
+        builder: demo_dropdown_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'trigger',
+        title: '触发方式',
+        description: '通过 trigger 设置点击或悬浮触发。',
+        assetPath: AntdDemoAssets.pathFor('dropdown', 'trigger'),
+        builder: demo_dropdown_trigger.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'placement',
+        title: '弹出位置',
+        description: '通过 placement 设置下拉菜单的弹出方向。',
+        assetPath: AntdDemoAssets.pathFor('dropdown', 'placement'),
+        builder: demo_dropdown_placement.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<AntDropdownItem>',
+        defaultValue: null,
+        description: '菜单项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'trigger',
+        type: 'AntDropdownTrigger',
+        defaultValue: null,
+        description: '触发方式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'placement',
+        type: 'AntDropdownPlacement',
+        defaultValue: null,
+        description: '弹出位置。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'open',
+        type: 'bool?',
+        defaultValue: null,
+        description: '受控显示状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onClick',
+        type: 'ValueChanged<String>?',
+        defaultValue: null,
+        description: '点击菜单项回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'badge',
     title: 'Badge',
     subtitle: '徽标数',
@@ -2467,6 +2554,401 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'bool',
         defaultValue: null,
         description: '是否加载中。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'collapse',
+    title: 'Collapse',
+    subtitle: '折叠面板',
+    category: '数据展示',
+    order: 200,
+    description: '可以折叠/展开的内容区域。',
+    whenToUse: <String>[
+      '对复杂区域进行分组和隐藏。',
+      '手风琴模式同一时间只展开一个面板。',
+      '无边框样式适合嵌入卡片或列表。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '可以同时展开多个面板，适合信息分组。',
+        assetPath: AntdDemoAssets.pathFor('collapse', 'basic'),
+        builder: demo_collapse_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'accordion',
+        title: '手风琴',
+        description: '设置 accordion 后同时只展开一个面板。',
+        assetPath: AntdDemoAssets.pathFor('collapse', 'accordion'),
+        builder: demo_collapse_accordion.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'borderless',
+        title: '无边框',
+        description: '设置 bordered 为 false 使用无边框样式。',
+        assetPath: AntdDemoAssets.pathFor('collapse', 'borderless'),
+        builder: demo_collapse_borderless.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '面板列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'accordion',
+        type: 'bool',
+        defaultValue: null,
+        description: '手风琴模式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'activeKey',
+        type: 'List<Object>?',
+        defaultValue: null,
+        description: '受控展开项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'bordered',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示边框。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'AntCollapseSize',
+        defaultValue: null,
+        description: '尺寸。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onChange',
+        type: 'ValueChanged<List<Object>>?',
+        defaultValue: null,
+        description: '展开变化回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'popover',
+    title: 'Popover',
+    subtitle: '气泡卡片',
+    category: '数据展示',
+    order: 210,
+    description: '点击或悬浮元素弹出气泡卡片。',
+    whenToUse: <String>[
+      '需要承载较丰富的说明内容时使用。',
+      '可带标题并设置触发方式。',
+      '与 Tooltip 相比可承载交互内容。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '鼠标悬浮或点击显示气泡卡片。',
+        assetPath: AntdDemoAssets.pathFor('popover', 'basic'),
+        builder: demo_popover_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'title',
+        title: '带标题',
+        description: '通过 title 设置气泡卡片的标题。',
+        assetPath: AntdDemoAssets.pathFor('popover', 'title'),
+        builder: demo_popover_title.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'trigger',
+        title: '触发方式',
+        description: '设置 trigger 为 click 点击触发气泡。',
+        assetPath: AntdDemoAssets.pathFor('popover', 'trigger'),
+        builder: demo_popover_trigger.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'content',
+        type: 'Widget',
+        defaultValue: null,
+        description: '气泡内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '标题。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'trigger',
+        type: 'AntPopoverTrigger',
+        defaultValue: null,
+        description: '触发方式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'placement',
+        type: 'AntPopoverPlacement',
+        defaultValue: null,
+        description: '弹出位置。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'color',
+        type: 'Color?',
+        defaultValue: null,
+        description: '自定义背景色。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'tooltip',
+    title: 'Tooltip',
+    subtitle: '文字提示',
+    category: '数据展示',
+    order: 220,
+    description: '简单的文字提示气泡。',
+    whenToUse: <String>['解释图标或按钮的含义。', '展示被截断的文本。', '支持自定义位置与颜色。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '鼠标移入显示文字提示。',
+        assetPath: AntdDemoAssets.pathFor('tooltip', 'basic'),
+        builder: demo_tooltip_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'placement',
+        title: '位置',
+        description: '通过 placement 设置提示出现的位置。',
+        assetPath: AntdDemoAssets.pathFor('tooltip', 'placement'),
+        builder: demo_tooltip_placement.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'color',
+        title: '自定义颜色',
+        description: '通过 color 设置提示背景色。',
+        assetPath: AntdDemoAssets.pathFor('tooltip', 'color'),
+        builder: demo_tooltip_color.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'tooltip',
+        type: 'Widget',
+        defaultValue: null,
+        description: '提示内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'placement',
+        type: 'AntTooltipPlacement',
+        defaultValue: null,
+        description: '弹出位置。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'trigger',
+        type: 'AntTooltipTrigger?',
+        defaultValue: null,
+        description: '触发方式，默认按平台。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'color',
+        type: 'Color?',
+        defaultValue: null,
+        description: '自定义背景色。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'arrow',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示箭头。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'modal',
+    title: 'Modal',
+    subtitle: '对话框',
+    category: '反馈',
+    order: 240,
+    description: '模态对话框，用于重要操作确认。',
+    whenToUse: <String>['需要用户确认或输入信息时使用。', '确认按钮可展示加载状态。', '支持自定义底部操作区。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '点击按钮打开对话框。',
+        assetPath: AntdDemoAssets.pathFor('modal', 'basic'),
+        builder: demo_modal_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'loading',
+        title: '确认加载',
+        description: '设置 confirmLoading 让确认按钮进入加载状态。',
+        assetPath: AntdDemoAssets.pathFor('modal', 'loading'),
+        builder: demo_modal_loading.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'footer',
+        title: '自定义底部',
+        description: '通过 footer 自定义底部按钮。',
+        assetPath: AntdDemoAssets.pathFor('modal', 'footer'),
+        builder: demo_modal_footer.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'open',
+        type: 'bool',
+        defaultValue: null,
+        description: '受控打开状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'String?',
+        defaultValue: null,
+        description: '标题。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'content',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onOk',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '确认回调。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onCancel',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '取消回调。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'confirmLoading',
+        type: 'bool',
+        defaultValue: null,
+        description: '确认按钮加载态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'footer',
+        type: 'Object?',
+        defaultValue: null,
+        description: '自定义底部。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'drawer',
+    title: 'Drawer',
+    subtitle: '抽屉',
+    category: '反馈',
+    order: 250,
+    description: '从屏幕边缘滑出的浮层面板。',
+    whenToUse: <String>['承载较多内容且不离开当前页面。', '支持四个方向滑出。', '可自定义宽度与底部操作。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '从右侧滑出抽屉展示内容。',
+        assetPath: AntdDemoAssets.pathFor('drawer', 'basic'),
+        builder: demo_drawer_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'placement',
+        title: '位置',
+        description: '通过 placement 设置抽屉滑出方向。',
+        assetPath: AntdDemoAssets.pathFor('drawer', 'placement'),
+        builder: demo_drawer_placement.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'size',
+        title: '自定义尺寸',
+        description: '通过 width 设置抽屉宽度。',
+        assetPath: AntdDemoAssets.pathFor('drawer', 'size'),
+        builder: demo_drawer_size.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'open',
+        type: 'bool',
+        defaultValue: null,
+        description: '受控打开状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget',
+        defaultValue: null,
+        description: '内容区。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'placement',
+        type: 'AntDrawerPlacement',
+        defaultValue: null,
+        description: '滑出方向。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'width',
+        type: 'double',
+        defaultValue: null,
+        description: '宽度。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'height',
+        type: 'double',
+        defaultValue: null,
+        description: '高度。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '标题。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onClose',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '关闭回调。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'footer',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '底部操作区。',
         version: null,
       ),
     ],
