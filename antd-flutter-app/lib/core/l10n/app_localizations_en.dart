@@ -503,4 +503,144 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get issueSubmit => 'Submit';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get settingsSubtitle =>
+      'Adjust appearance, language, window and GitHub connection.';
+
+  @override
+  String get settingsAppearance => 'Appearance';
+
+  @override
+  String get settingsThemeMode => 'Theme mode';
+
+  @override
+  String get themeLight => 'Light';
+
+  @override
+  String get themeDark => 'Dark';
+
+  @override
+  String get themeSystem => 'System';
+
+  @override
+  String get settingsLanguage => 'Language';
+
+  @override
+  String get languageSystem => 'System';
+
+  @override
+  String get languageZh => '简体中文';
+
+  @override
+  String get languageZhTw => '繁體中文';
+
+  @override
+  String get languageEn => 'English';
+
+  @override
+  String get settingsDesktop => 'Desktop';
+
+  @override
+  String get settingsWindowSize => 'Window size';
+
+  @override
+  String get settingsPresetCompact => 'Compact';
+
+  @override
+  String get settingsPresetDefault => 'Default';
+
+  @override
+  String get settingsPresetWide => 'Wide';
+
+  @override
+  String get settingsPresetFit => 'Fit screen';
+
+  @override
+  String get settingsRememberWindow => 'Remember window size';
+
+  @override
+  String get settingsCurrentSize => 'Current size';
+
+  @override
+  String get settingsRefreshSize => 'Refresh size';
+
+  @override
+  String get settingsGithub => 'GitHub';
+
+  @override
+  String get settingsTokenConfigured => 'Personal access token configured';
+
+  @override
+  String get settingsTokenMissing => 'No personal access token configured';
+
+  @override
+  String get settingsTokenLink => 'Create token';
+
+  @override
+  String get settingsTokenClear => 'Clear';
+
+  @override
+  String get settingsTokenSaved => 'Token saved';
+
+  @override
+  String get settingsTokenCleared => 'Token cleared';
+
+  @override
+  String get settingsSave => 'Save';
+
+  @override
+  String get settingsAbout => 'About';
+
+  @override
+  String get settingsVersion => 'App version';
+
+  @override
+  String get settingsAntdVersion => 'antd_flutter_plus version';
+
+  @override
+  String get settingsComponentCount => 'Components';
+
+  @override
+  String get settingsRepo => 'Repository';
+
+  @override
+  String get settingsPrivacy => 'Privacy policy';
+
+  @override
+  String get settingsView => 'View';
+
+  @override
+  String get settingsCancel => 'Cancel';
+
+  @override
+  String get upgradeCheck => 'Check for updates';
+
+  @override
+  String get upgradeLatest => 'You are up to date';
+
+  @override
+  String upgradeNewVersion(String version) {
+    return 'New version $version';
+  }
+
+  @override
+  String get upgradeNoNotes => 'No release notes provided.';
+
+  @override
+  String get upgradeGoRelease => 'Download on GitHub';
+
+  @override
+  String get upgradeDownload => 'Download update';
+
+  @override
+  String upgradeDownloading(int percent, String received, String total) {
+    return 'Downloading $percent% · $received / $total MB';
+  }
+
+  @override
+  String get upgradeInstall => 'Install update';
 }

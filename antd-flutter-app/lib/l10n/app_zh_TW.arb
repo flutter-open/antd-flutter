@@ -209,5 +209,72 @@
   "issueFormLabelHint": "將自動附加 comp:<元件> 與 type:bug 標籤。",
   "issueFormRequired": "請填寫完整資訊。",
   "issueCancel": "取消",
-  "issueSubmit": "提交"
+  "issueSubmit": "提交",
+  "settingsTitle": "設定",
+  "settingsSubtitle": "調整外觀、語言、視窗與 GitHub 連線。",
+  "settingsAppearance": "外觀",
+  "settingsThemeMode": "主題模式",
+  "themeLight": "淺色",
+  "themeDark": "深色",
+  "themeSystem": "跟隨系統",
+  "settingsLanguage": "語言",
+  "languageSystem": "跟隨系統",
+  "languageZh": "简体中文",
+  "languageZhTw": "繁體中文",
+  "languageEn": "English",
+  "settingsDesktop": "桌面",
+  "settingsWindowSize": "視窗尺寸",
+  "settingsPresetCompact": "緊湊",
+  "settingsPresetDefault": "預設",
+  "settingsPresetWide": "寬螢幕",
+  "settingsPresetFit": "適應螢幕",
+  "settingsRememberWindow": "記住視窗大小",
+  "settingsCurrentSize": "目前尺寸",
+  "settingsRefreshSize": "重新整理尺寸",
+  "settingsGithub": "GitHub",
+  "settingsTokenConfigured": "已設定 Personal Access Token",
+  "settingsTokenMissing": "尚未設定 Personal Access Token",
+  "settingsTokenLink": "建立 Token",
+  "settingsTokenClear": "清除",
+  "settingsTokenSaved": "Token 已儲存",
+  "settingsTokenCleared": "Token 已清除",
+  "settingsSave": "儲存",
+  "settingsAbout": "關於",
+  "settingsVersion": "應用程式版本",
+  "settingsAntdVersion": "antd_flutter_plus 版本",
+  "settingsComponentCount": "元件數量",
+  "settingsRepo": "開源位址",
+  "settingsPrivacy": "隱私政策",
+  "settingsView": "查看",
+  "settingsCancel": "取消",
+  "upgradeCheck": "檢查更新",
+  "upgradeLatest": "已是最新版本",
+  "upgradeNewVersion": "發現新版本 {version}",
+  "@upgradeNewVersion": {
+    "description": "",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeNoNotes": "此版本未提供更新說明。",
+  "upgradeGoRelease": "前往 GitHub 下載",
+  "upgradeDownload": "下載更新",
+  "upgradeDownloading": "下載中 {percent}% · {received} / {total} MB",
+  "@upgradeDownloading": {
+    "description": "",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "received": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeInstall": "安裝更新"
 }

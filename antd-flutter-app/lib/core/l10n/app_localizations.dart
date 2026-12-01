@@ -1010,6 +1010,276 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'提交'**
   String get issueSubmit;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'设置'**
+  String get settingsTitle;
+
+  /// No description provided for @settingsSubtitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'调整外观、语言、窗口与 GitHub 连接。'**
+  String get settingsSubtitle;
+
+  /// No description provided for @settingsAppearance.
+  ///
+  /// In zh, this message translates to:
+  /// **'外观'**
+  String get settingsAppearance;
+
+  /// No description provided for @settingsThemeMode.
+  ///
+  /// In zh, this message translates to:
+  /// **'主题模式'**
+  String get settingsThemeMode;
+
+  /// No description provided for @themeLight.
+  ///
+  /// In zh, this message translates to:
+  /// **'浅色'**
+  String get themeLight;
+
+  /// No description provided for @themeDark.
+  ///
+  /// In zh, this message translates to:
+  /// **'深色'**
+  String get themeDark;
+
+  /// No description provided for @themeSystem.
+  ///
+  /// In zh, this message translates to:
+  /// **'跟随系统'**
+  String get themeSystem;
+
+  /// No description provided for @settingsLanguage.
+  ///
+  /// In zh, this message translates to:
+  /// **'语言'**
+  String get settingsLanguage;
+
+  /// No description provided for @languageSystem.
+  ///
+  /// In zh, this message translates to:
+  /// **'跟随系统'**
+  String get languageSystem;
+
+  /// No description provided for @languageZh.
+  ///
+  /// In zh, this message translates to:
+  /// **'简体中文'**
+  String get languageZh;
+
+  /// No description provided for @languageZhTw.
+  ///
+  /// In zh, this message translates to:
+  /// **'繁體中文'**
+  String get languageZhTw;
+
+  /// No description provided for @languageEn.
+  ///
+  /// In zh, this message translates to:
+  /// **'English'**
+  String get languageEn;
+
+  /// No description provided for @settingsDesktop.
+  ///
+  /// In zh, this message translates to:
+  /// **'桌面'**
+  String get settingsDesktop;
+
+  /// No description provided for @settingsWindowSize.
+  ///
+  /// In zh, this message translates to:
+  /// **'窗口尺寸'**
+  String get settingsWindowSize;
+
+  /// No description provided for @settingsPresetCompact.
+  ///
+  /// In zh, this message translates to:
+  /// **'紧凑'**
+  String get settingsPresetCompact;
+
+  /// No description provided for @settingsPresetDefault.
+  ///
+  /// In zh, this message translates to:
+  /// **'默认'**
+  String get settingsPresetDefault;
+
+  /// No description provided for @settingsPresetWide.
+  ///
+  /// In zh, this message translates to:
+  /// **'宽屏'**
+  String get settingsPresetWide;
+
+  /// No description provided for @settingsPresetFit.
+  ///
+  /// In zh, this message translates to:
+  /// **'适应屏幕'**
+  String get settingsPresetFit;
+
+  /// No description provided for @settingsRememberWindow.
+  ///
+  /// In zh, this message translates to:
+  /// **'记住窗口大小'**
+  String get settingsRememberWindow;
+
+  /// No description provided for @settingsCurrentSize.
+  ///
+  /// In zh, this message translates to:
+  /// **'当前尺寸'**
+  String get settingsCurrentSize;
+
+  /// No description provided for @settingsRefreshSize.
+  ///
+  /// In zh, this message translates to:
+  /// **'刷新尺寸'**
+  String get settingsRefreshSize;
+
+  /// No description provided for @settingsGithub.
+  ///
+  /// In zh, this message translates to:
+  /// **'GitHub'**
+  String get settingsGithub;
+
+  /// No description provided for @settingsTokenConfigured.
+  ///
+  /// In zh, this message translates to:
+  /// **'已配置 Personal Access Token'**
+  String get settingsTokenConfigured;
+
+  /// No description provided for @settingsTokenMissing.
+  ///
+  /// In zh, this message translates to:
+  /// **'未配置 Personal Access Token'**
+  String get settingsTokenMissing;
+
+  /// No description provided for @settingsTokenLink.
+  ///
+  /// In zh, this message translates to:
+  /// **'创建 Token'**
+  String get settingsTokenLink;
+
+  /// No description provided for @settingsTokenClear.
+  ///
+  /// In zh, this message translates to:
+  /// **'清除'**
+  String get settingsTokenClear;
+
+  /// No description provided for @settingsTokenSaved.
+  ///
+  /// In zh, this message translates to:
+  /// **'Token 已保存'**
+  String get settingsTokenSaved;
+
+  /// No description provided for @settingsTokenCleared.
+  ///
+  /// In zh, this message translates to:
+  /// **'Token 已清除'**
+  String get settingsTokenCleared;
+
+  /// No description provided for @settingsSave.
+  ///
+  /// In zh, this message translates to:
+  /// **'保存'**
+  String get settingsSave;
+
+  /// No description provided for @settingsAbout.
+  ///
+  /// In zh, this message translates to:
+  /// **'关于'**
+  String get settingsAbout;
+
+  /// No description provided for @settingsVersion.
+  ///
+  /// In zh, this message translates to:
+  /// **'应用版本'**
+  String get settingsVersion;
+
+  /// No description provided for @settingsAntdVersion.
+  ///
+  /// In zh, this message translates to:
+  /// **'antd_flutter_plus 版本'**
+  String get settingsAntdVersion;
+
+  /// No description provided for @settingsComponentCount.
+  ///
+  /// In zh, this message translates to:
+  /// **'组件数量'**
+  String get settingsComponentCount;
+
+  /// No description provided for @settingsRepo.
+  ///
+  /// In zh, this message translates to:
+  /// **'开源地址'**
+  String get settingsRepo;
+
+  /// No description provided for @settingsPrivacy.
+  ///
+  /// In zh, this message translates to:
+  /// **'隐私政策'**
+  String get settingsPrivacy;
+
+  /// No description provided for @settingsView.
+  ///
+  /// In zh, this message translates to:
+  /// **'查看'**
+  String get settingsView;
+
+  /// No description provided for @settingsCancel.
+  ///
+  /// In zh, this message translates to:
+  /// **'取消'**
+  String get settingsCancel;
+
+  /// No description provided for @upgradeCheck.
+  ///
+  /// In zh, this message translates to:
+  /// **'检查更新'**
+  String get upgradeCheck;
+
+  /// No description provided for @upgradeLatest.
+  ///
+  /// In zh, this message translates to:
+  /// **'已是最新版本'**
+  String get upgradeLatest;
+
+  ///
+  ///
+  /// In zh, this message translates to:
+  /// **'发现新版本 {version}'**
+  String upgradeNewVersion(String version);
+
+  /// No description provided for @upgradeNoNotes.
+  ///
+  /// In zh, this message translates to:
+  /// **'该版本未提供更新说明。'**
+  String get upgradeNoNotes;
+
+  /// No description provided for @upgradeGoRelease.
+  ///
+  /// In zh, this message translates to:
+  /// **'前往 GitHub 下载'**
+  String get upgradeGoRelease;
+
+  /// No description provided for @upgradeDownload.
+  ///
+  /// In zh, this message translates to:
+  /// **'下载更新'**
+  String get upgradeDownload;
+
+  ///
+  ///
+  /// In zh, this message translates to:
+  /// **'下载中 {percent}% · {received} / {total} MB'**
+  String upgradeDownloading(int percent, String received, String total);
+
+  /// No description provided for @upgradeInstall.
+  ///
+  /// In zh, this message translates to:
+  /// **'安装更新'**
+  String get upgradeInstall;
 }
 
 class _AppLocalizationsDelegate

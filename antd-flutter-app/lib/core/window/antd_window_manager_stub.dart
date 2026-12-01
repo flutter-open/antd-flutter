@@ -19,5 +19,7 @@ class AntdWindowManager {
 
   static Future<void> saveCurrentSize() async {}
 
+  static Future<bool> rememberSize() async => false;
+
   static Future<void> setRememberSize(bool value) async {}
 }

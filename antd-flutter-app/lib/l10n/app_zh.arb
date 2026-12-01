@@ -216,5 +216,72 @@
   "issueFormLabelHint": "将自动附加 comp:<组件> 与 type:bug 标签。",
   "issueFormRequired": "请填写完整信息。",
   "issueCancel": "取消",
-  "issueSubmit": "提交"
+  "issueSubmit": "提交",
+  "settingsTitle": "设置",
+  "settingsSubtitle": "调整外观、语言、窗口与 GitHub 连接。",
+  "settingsAppearance": "外观",
+  "settingsThemeMode": "主题模式",
+  "themeLight": "浅色",
+  "themeDark": "深色",
+  "themeSystem": "跟随系统",
+  "settingsLanguage": "语言",
+  "languageSystem": "跟随系统",
+  "languageZh": "简体中文",
+  "languageZhTw": "繁體中文",
+  "languageEn": "English",
+  "settingsDesktop": "桌面",
+  "settingsWindowSize": "窗口尺寸",
+  "settingsPresetCompact": "紧凑",
+  "settingsPresetDefault": "默认",
+  "settingsPresetWide": "宽屏",
+  "settingsPresetFit": "适应屏幕",
+  "settingsRememberWindow": "记住窗口大小",
+  "settingsCurrentSize": "当前尺寸",
+  "settingsRefreshSize": "刷新尺寸",
+  "settingsGithub": "GitHub",
+  "settingsTokenConfigured": "已配置 Personal Access Token",
+  "settingsTokenMissing": "未配置 Personal Access Token",
+  "settingsTokenLink": "创建 Token",
+  "settingsTokenClear": "清除",
+  "settingsTokenSaved": "Token 已保存",
+  "settingsTokenCleared": "Token 已清除",
+  "settingsSave": "保存",
+  "settingsAbout": "关于",
+  "settingsVersion": "应用版本",
+  "settingsAntdVersion": "antd_flutter_plus 版本",
+  "settingsComponentCount": "组件数量",
+  "settingsRepo": "开源地址",
+  "settingsPrivacy": "隐私政策",
+  "settingsView": "查看",
+  "settingsCancel": "取消",
+  "upgradeCheck": "检查更新",
+  "upgradeLatest": "已是最新版本",
+  "upgradeNewVersion": "发现新版本 {version}",
+  "@upgradeNewVersion": {
+    "description": "",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeNoNotes": "该版本未提供更新说明。",
+  "upgradeGoRelease": "前往 GitHub 下载",
+  "upgradeDownload": "下载更新",
+  "upgradeDownloading": "下载中 {percent}% · {received} / {total} MB",
+  "@upgradeDownloading": {
+    "description": "",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "received": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeInstall": "安装更新"
 }

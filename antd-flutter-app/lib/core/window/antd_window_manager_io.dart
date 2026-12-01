@@ -66,6 +66,11 @@ class AntdWindowManager {
     await prefs.setDouble('window_height', size.height);
   }
 
+  static Future<bool> rememberSize() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getBool('window_remember_size') ?? false;
+  }
+
   static Future<void> setRememberSize(bool value) async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool('window_remember_size', value);

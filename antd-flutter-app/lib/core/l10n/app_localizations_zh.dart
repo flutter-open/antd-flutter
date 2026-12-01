@@ -480,6 +480,145 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get issueSubmit => '提交';
+
+  @override
+  String get settingsTitle => '设置';
+
+  @override
+  String get settingsSubtitle => '调整外观、语言、窗口与 GitHub 连接。';
+
+  @override
+  String get settingsAppearance => '外观';
+
+  @override
+  String get settingsThemeMode => '主题模式';
+
+  @override
+  String get themeLight => '浅色';
+
+  @override
+  String get themeDark => '深色';
+
+  @override
+  String get themeSystem => '跟随系统';
+
+  @override
+  String get settingsLanguage => '语言';
+
+  @override
+  String get languageSystem => '跟随系统';
+
+  @override
+  String get languageZh => '简体中文';
+
+  @override
+  String get languageZhTw => '繁體中文';
+
+  @override
+  String get languageEn => 'English';
+
+  @override
+  String get settingsDesktop => '桌面';
+
+  @override
+  String get settingsWindowSize => '窗口尺寸';
+
+  @override
+  String get settingsPresetCompact => '紧凑';
+
+  @override
+  String get settingsPresetDefault => '默认';
+
+  @override
+  String get settingsPresetWide => '宽屏';
+
+  @override
+  String get settingsPresetFit => '适应屏幕';
+
+  @override
+  String get settingsRememberWindow => '记住窗口大小';
+
+  @override
+  String get settingsCurrentSize => '当前尺寸';
+
+  @override
+  String get settingsRefreshSize => '刷新尺寸';
+
+  @override
+  String get settingsGithub => 'GitHub';
+
+  @override
+  String get settingsTokenConfigured => '已配置 Personal Access Token';
+
+  @override
+  String get settingsTokenMissing => '未配置 Personal Access Token';
+
+  @override
+  String get settingsTokenLink => '创建 Token';
+
+  @override
+  String get settingsTokenClear => '清除';
+
+  @override
+  String get settingsTokenSaved => 'Token 已保存';
+
+  @override
+  String get settingsTokenCleared => 'Token 已清除';
+
+  @override
+  String get settingsSave => '保存';
+
+  @override
+  String get settingsAbout => '关于';
+
+  @override
+  String get settingsVersion => '应用版本';
+
+  @override
+  String get settingsAntdVersion => 'antd_flutter_plus 版本';
+
+  @override
+  String get settingsComponentCount => '组件数量';
+
+  @override
+  String get settingsRepo => '开源地址';
+
+  @override
+  String get settingsPrivacy => '隐私政策';
+
+  @override
+  String get settingsView => '查看';
+
+  @override
+  String get settingsCancel => '取消';
+
+  @override
+  String get upgradeCheck => '检查更新';
+
+  @override
+  String get upgradeLatest => '已是最新版本';
+
+  @override
+  String upgradeNewVersion(String version) {
+    return '发现新版本 $version';
+  }
+
+  @override
+  String get upgradeNoNotes => '该版本未提供更新说明。';
+
+  @override
+  String get upgradeGoRelease => '前往 GitHub 下载';
+
+  @override
+  String get upgradeDownload => '下载更新';
+
+  @override
+  String upgradeDownloading(int percent, String received, String total) {
+    return '下载中 $percent% · $received / $total MB';
+  }
+
+  @override
+  String get upgradeInstall => '安装更新';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -957,4 +1096,143 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get issueSubmit => '提交';
+
+  @override
+  String get settingsTitle => '設定';
+
+  @override
+  String get settingsSubtitle => '調整外觀、語言、視窗與 GitHub 連線。';
+
+  @override
+  String get settingsAppearance => '外觀';
+
+  @override
+  String get settingsThemeMode => '主題模式';
+
+  @override
+  String get themeLight => '淺色';
+
+  @override
+  String get themeDark => '深色';
+
+  @override
+  String get themeSystem => '跟隨系統';
+
+  @override
+  String get settingsLanguage => '語言';
+
+  @override
+  String get languageSystem => '跟隨系統';
+
+  @override
+  String get languageZh => '简体中文';
+
+  @override
+  String get languageZhTw => '繁體中文';
+
+  @override
+  String get languageEn => 'English';
+
+  @override
+  String get settingsDesktop => '桌面';
+
+  @override
+  String get settingsWindowSize => '視窗尺寸';
+
+  @override
+  String get settingsPresetCompact => '緊湊';
+
+  @override
+  String get settingsPresetDefault => '預設';
+
+  @override
+  String get settingsPresetWide => '寬螢幕';
+
+  @override
+  String get settingsPresetFit => '適應螢幕';
+
+  @override
+  String get settingsRememberWindow => '記住視窗大小';
+
+  @override
+  String get settingsCurrentSize => '目前尺寸';
+
+  @override
+  String get settingsRefreshSize => '重新整理尺寸';
+
+  @override
+  String get settingsGithub => 'GitHub';
+
+  @override
+  String get settingsTokenConfigured => '已設定 Personal Access Token';
+
+  @override
+  String get settingsTokenMissing => '尚未設定 Personal Access Token';
+
+  @override
+  String get settingsTokenLink => '建立 Token';
+
+  @override
+  String get settingsTokenClear => '清除';
+
+  @override
+  String get settingsTokenSaved => 'Token 已儲存';
+
+  @override
+  String get settingsTokenCleared => 'Token 已清除';
+
+  @override
+  String get settingsSave => '儲存';
+
+  @override
+  String get settingsAbout => '關於';
+
+  @override
+  String get settingsVersion => '應用程式版本';
+
+  @override
+  String get settingsAntdVersion => 'antd_flutter_plus 版本';
+
+  @override
+  String get settingsComponentCount => '元件數量';
+
+  @override
+  String get settingsRepo => '開源位址';
+
+  @override
+  String get settingsPrivacy => '隱私政策';
+
+  @override
+  String get settingsView => '查看';
+
+  @override
+  String get settingsCancel => '取消';
+
+  @override
+  String get upgradeCheck => '檢查更新';
+
+  @override
+  String get upgradeLatest => '已是最新版本';
+
+  @override
+  String upgradeNewVersion(String version) {
+    return '發現新版本 $version';
+  }
+
+  @override
+  String get upgradeNoNotes => '此版本未提供更新說明。';
+
+  @override
+  String get upgradeGoRelease => '前往 GitHub 下載';
+
+  @override
+  String get upgradeDownload => '下載更新';
+
+  @override
+  String upgradeDownloading(int percent, String received, String total) {
+    return '下載中 $percent% · $received / $total MB';
+  }
+
+  @override
+  String get upgradeInstall => '安裝更新';
 }
