@@ -1,0 +1,26 @@
+[
+  {
+    "property": "context",
+    "type": "BuildContext",
+    "defaultValue": "-",
+    "description": "上下文。"
+  },
+  {
+    "property": "content",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "内容。"
+  },
+  {
+    "property": "type",
+    "type": "AntMessageType",
+    "defaultValue": "info",
+    "description": "类型。"
+  },
+  {
+    "property": "duration",
+    "type": "Duration?",
+    "defaultValue": "-",
+    "description": "展示时长。"
+  }
+]

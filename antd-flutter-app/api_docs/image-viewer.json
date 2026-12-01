@@ -1,0 +1,26 @@
+[
+  {
+    "property": "images",
+    "type": "List<String>",
+    "defaultValue": "-",
+    "description": "图片列表。"
+  },
+  {
+    "property": "open",
+    "type": "bool",
+    "defaultValue": "-",
+    "description": "是否打开。"
+  },
+  {
+    "property": "defaultIndex",
+    "type": "int",
+    "defaultValue": "0",
+    "description": "初始下标。"
+  },
+  {
+    "property": "onClose",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "关闭回调。"
+  }
+]

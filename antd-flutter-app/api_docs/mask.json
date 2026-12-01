@@ -1,0 +1,26 @@
+[
+  {
+    "property": "visible",
+    "type": "bool",
+    "defaultValue": "-",
+    "description": "是否显示。"
+  },
+  {
+    "property": "opacity",
+    "type": "double",
+    "defaultValue": "-",
+    "description": "不透明度。"
+  },
+  {
+    "property": "fullScreen",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否全屏。"
+  },
+  {
+    "property": "child",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "内容。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "property": "status",
+    "type": "AntResultPageStatus",
+    "defaultValue": "info",
+    "description": "状态。"
+  },
+  {
+    "property": "title",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "description",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "描述。"
+  },
+  {
+    "property": "buttons",
+    "type": "List<Widget>?",
+    "defaultValue": "-",
+    "description": "操作按钮。"
+  }
+]

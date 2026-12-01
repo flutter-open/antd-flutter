@@ -1,0 +1,26 @@
+[
+  {
+    "property": "title",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "description",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "描述。"
+  },
+  {
+    "property": "type",
+    "type": "AntNotificationType",
+    "defaultValue": "info",
+    "description": "类型。"
+  },
+  {
+    "property": "placement",
+    "type": "AntNotificationPlacement",
+    "defaultValue": "topRight",
+    "description": "位置。"
+  }
+]

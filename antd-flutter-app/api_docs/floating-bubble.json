@@ -1,0 +1,26 @@
+[
+  {
+    "property": "child",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "气泡内容。"
+  },
+  {
+    "property": "axis",
+    "type": "AntFloatingBubbleAxis",
+    "defaultValue": "both",
+    "description": "拖拽轴向。"
+  },
+  {
+    "property": "autoSnapToEdge",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "自动吸边。"
+  },
+  {
+    "property": "onClick",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "点击回调。"
+  }
+]

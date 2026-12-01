@@ -1,0 +1,20 @@
+[
+  {
+    "property": "position",
+    "type": "AntSafeAreaPosition",
+    "defaultValue": "both",
+    "description": "避让方向。"
+  },
+  {
+    "property": "minimum",
+    "type": "EdgeInsets",
+    "defaultValue": "zero",
+    "description": "最小边距。"
+  },
+  {
+    "property": "child",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "内容。"
+  }
+]

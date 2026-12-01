@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "DateTime?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "DateTime?",
+    "defaultValue": "-",
+    "description": "默认值。"
+  },
+  {
+    "property": "fullscreen",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否全屏。"
+  },
+  {
+    "property": "weekStartsOn",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "周起始日。"
+  },
+  {
+    "property": "onSelect",
+    "type": "Function?",
+    "defaultValue": "-",
+    "description": "选择回调。"
+  }
+]

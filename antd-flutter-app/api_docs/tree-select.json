@@ -1,0 +1,32 @@
+[
+  {
+    "property": "dataSource",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "树数据。"
+  },
+  {
+    "property": "keyOf",
+    "type": "Object Function(T)?",
+    "defaultValue": "-",
+    "description": "节点 key。"
+  },
+  {
+    "property": "labelOf",
+    "type": "String Function(T)?",
+    "defaultValue": "-",
+    "description": "节点文案。"
+  },
+  {
+    "property": "childrenOf",
+    "type": "List<T> Function(T)?",
+    "defaultValue": "-",
+    "description": "子节点。"
+  },
+  {
+    "property": "titleBuilder",
+    "type": "Widget Function(BuildContext,T)?",
+    "defaultValue": "-",
+    "description": "自定义节点。"
+  }
+]

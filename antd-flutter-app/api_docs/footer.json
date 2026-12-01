@@ -1,0 +1,20 @@
+[
+  {
+    "property": "content",
+    "type": "String",
+    "defaultValue": "Foot 返回顶部",
+    "description": "底部文案。"
+  },
+  {
+    "property": "child",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "自定义内容。"
+  },
+  {
+    "property": "onClick",
+    "type": "GestureTapCallback?",
+    "defaultValue": "-",
+    "description": "点击回调。"
+  }
+]

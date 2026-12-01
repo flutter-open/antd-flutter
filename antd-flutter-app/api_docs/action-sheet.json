@@ -1,0 +1,32 @@
+[
+  {
+    "property": "visible",
+    "type": "bool",
+    "defaultValue": "-",
+    "description": "是否显示。"
+  },
+  {
+    "property": "actions",
+    "type": "List<ActionSheetAction>",
+    "defaultValue": "-",
+    "description": "操作项。"
+  },
+  {
+    "property": "cancelText",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "取消文案。"
+  },
+  {
+    "property": "extraDescription",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "描述。"
+  },
+  {
+    "property": "onClose",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "关闭回调。"
+  }
+]

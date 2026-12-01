@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "DateTimeRange?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "DateTimeRange?",
+    "defaultValue": "-",
+    "description": "默认值。"
+  },
+  {
+    "property": "allowClear",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否可清除。"
+  },
+  {
+    "property": "placeholderStart",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "开始占位。"
+  },
+  {
+    "property": "placeholderEnd",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "结束占位。"
+  }
+]

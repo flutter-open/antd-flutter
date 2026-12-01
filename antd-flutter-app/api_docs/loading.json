@@ -1,0 +1,26 @@
+[
+  {
+    "property": "color",
+    "type": "Color?",
+    "defaultValue": "-",
+    "description": "颜色。"
+  },
+  {
+    "property": "size",
+    "type": "double",
+    "defaultValue": "18",
+    "description": "尺寸。"
+  },
+  {
+    "property": "child",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "包裹内容。"
+  },
+  {
+    "property": "direction",
+    "type": "Axis",
+    "defaultValue": "horizontal",
+    "description": "方向。"
+  }
+]

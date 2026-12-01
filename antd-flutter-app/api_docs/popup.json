@@ -1,0 +1,32 @@
+[
+  {
+    "property": "visible",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否显示。"
+  },
+  {
+    "property": "position",
+    "type": "AntPopupPosition",
+    "defaultValue": "bottom",
+    "description": "弹出方向。"
+  },
+  {
+    "property": "body",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "内容。"
+  },
+  {
+    "property": "maskClosable",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "遮罩可关闭。"
+  },
+  {
+    "property": "onClose",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "关闭回调。"
+  }
+]

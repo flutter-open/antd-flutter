@@ -1,0 +1,32 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "数据源。"
+  },
+  {
+    "property": "itemBuilder",
+    "type": "Widget Function(BuildContext,T,int)",
+    "defaultValue": "-",
+    "description": "条目构建器。"
+  },
+  {
+    "property": "bordered",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否带边框。"
+  },
+  {
+    "property": "split",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否显示分割线。"
+  },
+  {
+    "property": "loading",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "加载态。"
+  }
+]

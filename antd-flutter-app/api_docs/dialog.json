@@ -1,0 +1,32 @@
+[
+  {
+    "property": "visible",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否显示。"
+  },
+  {
+    "property": "mode",
+    "type": "AntDialogMode",
+    "defaultValue": "alert",
+    "description": "模式。"
+  },
+  {
+    "property": "title",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "content",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "内容。"
+  },
+  {
+    "property": "onClick",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "按钮回调。"
+  }
+]

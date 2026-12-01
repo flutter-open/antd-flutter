@@ -1,0 +1,32 @@
+[
+  {
+    "property": "columns",
+    "type": "List<AntPickerColumn<T>>",
+    "defaultValue": "-",
+    "description": "列数据。"
+  },
+  {
+    "property": "value",
+    "type": "List<Object?>?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "List<Object?>",
+    "defaultValue": "[]",
+    "description": "默认值。"
+  },
+  {
+    "property": "itemHeight",
+    "type": "double",
+    "defaultValue": "40",
+    "description": "选项高度。"
+  },
+  {
+    "property": "height",
+    "type": "double",
+    "defaultValue": "240",
+    "description": "高度。"
+  }
+]

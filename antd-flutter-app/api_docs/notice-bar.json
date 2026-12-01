@@ -1,0 +1,32 @@
+[
+  {
+    "property": "content",
+    "type": "String",
+    "defaultValue": "",
+    "description": "通知内容。"
+  },
+  {
+    "property": "color",
+    "type": "AntNoticeBarColor",
+    "defaultValue": "normal",
+    "description": "颜色。"
+  },
+  {
+    "property": "closeable",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否可关闭。"
+  },
+  {
+    "property": "wrap",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否换行。"
+  },
+  {
+    "property": "extra",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "附加内容。"
+  }
+]

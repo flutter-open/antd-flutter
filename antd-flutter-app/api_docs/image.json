@@ -1,0 +1,32 @@
+[
+  {
+    "property": "src",
+    "type": "String",
+    "defaultValue": "-",
+    "description": "图片地址。"
+  },
+  {
+    "property": "width",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "宽度。"
+  },
+  {
+    "property": "height",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "高度。"
+  },
+  {
+    "property": "fit",
+    "type": "BoxFit?",
+    "defaultValue": "-",
+    "description": "填充模式。"
+  },
+  {
+    "property": "preview",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否支持预览。"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "property": "spinning",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否加载中。"
+  },
+  {
+    "property": "size",
+    "type": "AntSpinSize",
+    "defaultValue": "middle",
+    "description": "尺寸。"
+  },
+  {
+    "property": "tip",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "提示文案。"
+  },
+  {
+    "property": "child",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "内容。"
+  },
+  {
+    "property": "fullscreen",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否全屏。"
+  }
+]

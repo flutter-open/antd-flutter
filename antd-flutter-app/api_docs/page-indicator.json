@@ -1,0 +1,32 @@
+[
+  {
+    "property": "total",
+    "type": "int",
+    "defaultValue": "-",
+    "description": "总页数。"
+  },
+  {
+    "property": "current",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "当前页。"
+  },
+  {
+    "property": "color",
+    "type": "AntPageIndicatorPresetColor",
+    "defaultValue": "primary",
+    "description": "预设颜色。"
+  },
+  {
+    "property": "dotSize",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "指示点尺寸。"
+  },
+  {
+    "property": "dotSpacing",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "点间距。"
+  }
+]

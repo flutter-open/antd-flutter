@@ -1,0 +1,26 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "分组数据。"
+  },
+  {
+    "property": "keyOf",
+    "type": "Object Function(T)?",
+    "defaultValue": "-",
+    "description": "分组 key。"
+  },
+  {
+    "property": "titleBuilder",
+    "type": "Widget Function(BuildContext,T)",
+    "defaultValue": "-",
+    "description": "分组标题。"
+  },
+  {
+    "property": "childBuilder",
+    "type": "Widget Function(BuildContext,T)",
+    "defaultValue": "-",
+    "description": "分组内容。"
+  }
+]

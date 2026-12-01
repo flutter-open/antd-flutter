@@ -1,0 +1,26 @@
+[
+  {
+    "property": "content",
+    "type": "Object",
+    "defaultValue": "-",
+    "description": "内容。"
+  },
+  {
+    "property": "icon",
+    "type": "Object?",
+    "defaultValue": "-",
+    "description": "图标。"
+  },
+  {
+    "property": "position",
+    "type": "AntToastPosition",
+    "defaultValue": "center",
+    "description": "位置。"
+  },
+  {
+    "property": "duration",
+    "type": "Duration?",
+    "defaultValue": "-",
+    "description": "展示时长。"
+  }
+]

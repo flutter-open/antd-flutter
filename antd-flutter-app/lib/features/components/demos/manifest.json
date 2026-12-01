@@ -878,5 +878,329 @@
       "支持自定义按钮文案。",
       "支持弹出位置。"
     ]
+  },
+  "image": {
+    "title": "Image",
+    "subtitle": "图片",
+    "category": "数据展示",
+    "order": 320,
+    "description": "展示图片并支持预览。",
+    "whenToUse": [
+      "需要展示图片时使用。",
+      "支持预览与加载失败兜底。",
+      "支持圆角与填充模式。"
+    ]
+  },
+  "ellipsis": {
+    "title": "Ellipsis",
+    "subtitle": "文本省略",
+    "category": "数据展示",
+    "order": 330,
+    "description": "文本超出时省略。",
+    "whenToUse": [
+      "列表与卡片的摘要。",
+      "支持单行与多行。",
+      "支持展开收起。"
+    ]
+  },
+  "page-indicator": {
+    "title": "PageIndicator",
+    "subtitle": "分页指示器",
+    "category": "数据展示",
+    "order": 340,
+    "description": "展示当前页与总页数。",
+    "whenToUse": [
+      "轮播与引导页。",
+      "支持自定义颜色与尺寸。",
+      "支持水平与垂直方向。"
+    ]
+  },
+  "auto-center": {
+    "title": "AutoCenter",
+    "subtitle": "自动居中",
+    "category": "布局",
+    "order": 350,
+    "description": "在容器中居中内容。",
+    "whenToUse": [
+      "空态与占位内容。",
+      "支持填充剩余空间。",
+      "简化居中布局代码。"
+    ]
+  },
+  "safe-area": {
+    "title": "SafeArea",
+    "subtitle": "安全区",
+    "category": "布局",
+    "order": 360,
+    "description": "自动避让系统安全区域。",
+    "whenToUse": [
+      "适配刘海屏与底部横条。",
+      "支持上下单独配置。",
+      "支持最小边距。"
+    ]
+  },
+  "footer": {
+    "title": "Footer",
+    "subtitle": "页脚",
+    "category": "布局",
+    "order": 370,
+    "description": "页面底部说明区域。",
+    "whenToUse": [
+      "页面版权与说明。",
+      "支持返回顶部。",
+      "支持自定义内容。"
+    ]
+  },
+  "list": {
+    "title": "List",
+    "subtitle": "列表",
+    "category": "数据展示",
+    "order": 380,
+    "description": "渲染一组列表项。",
+    "whenToUse": [
+      "设置与消息列表。",
+      "支持分割线、边框与加载态。",
+      "支持空态。"
+    ]
+  },
+  "error-block": {
+    "title": "ErrorBlock",
+    "subtitle": "错误块",
+    "category": "反馈",
+    "order": 390,
+    "description": "展示错误状态与操作。",
+    "whenToUse": [
+      "页面加载失败。",
+      "网络异常提示。",
+      "支持状态插图与操作区。"
+    ]
+  },
+  "loading": {
+    "title": "Loading",
+    "subtitle": "加载指示器",
+    "category": "反馈",
+    "order": 400,
+    "description": "轻量的加载动画。",
+    "whenToUse": [
+      "局部加载状态。",
+      "支持自定义颜色与尺寸。",
+      "可包裹内容。"
+    ]
+  },
+  "spin": {
+    "title": "Spin",
+    "subtitle": "加载中",
+    "category": "反馈",
+    "order": 410,
+    "description": "区域加载状态。",
+    "whenToUse": [
+      "数据加载中。",
+      "支持提示文案。",
+      "支持全屏加载。"
+    ]
+  },
+  "mask": {
+    "title": "Mask",
+    "subtitle": "遮罩",
+    "category": "反馈",
+    "order": 420,
+    "description": "覆盖内容的半透明层。",
+    "whenToUse": [
+      "弹层背景遮罩。",
+      "支持透明度配置。",
+      "支持全屏或局部。"
+    ]
+  },
+  "notice-bar": {
+    "title": "NoticeBar",
+    "subtitle": "通知栏",
+    "category": "反馈",
+    "order": 430,
+    "description": "页面内滚动通知。",
+    "whenToUse": [
+      "系统公告。",
+      "支持多种颜色。",
+      "支持关闭与跳转。"
+    ]
+  },
+  "message": {
+    "title": "Message",
+    "subtitle": "全局提示",
+    "category": "反馈",
+    "order": 440,
+    "description": "轻量全局消息。",
+    "whenToUse": [
+      "操作成功反馈。",
+      "支持多种类型。",
+      "自动消失。"
+    ]
+  },
+  "notification": {
+    "title": "Notification",
+    "subtitle": "通知提醒",
+    "category": "反馈",
+    "order": 450,
+    "description": "角落通知卡片。",
+    "whenToUse": [
+      "异步任务完成。",
+      "支持标题与描述。",
+      "支持多种类型。"
+    ]
+  },
+  "toast": {
+    "title": "Toast",
+    "subtitle": "轻提示",
+    "category": "反馈",
+    "order": 460,
+    "description": "移动端轻提示。",
+    "whenToUse": [
+      "简短操作反馈。",
+      "支持位置配置。",
+      "自动消失。"
+    ]
+  },
+  "picker-view": {
+    "title": "PickerView",
+    "subtitle": "滚轮选择",
+    "category": "数据录入",
+    "order": 470,
+    "description": "滚轮式选择器。",
+    "whenToUse": [
+      "时间与地区选择。",
+      "支持多列联动。",
+      "支持自定义选项渲染。"
+    ]
+  },
+  "index-bar": {
+    "title": "IndexBar",
+    "subtitle": "索引栏",
+    "category": "导航",
+    "order": 480,
+    "description": "按索引分组定位内容。",
+    "whenToUse": [
+      "通讯录与城市列表。",
+      "支持吸顶索引。",
+      "支持自定义分组标题。"
+    ]
+  },
+  "border-beam": {
+    "title": "BorderBeam",
+    "subtitle": "边框光效",
+    "category": "反馈",
+    "order": 490,
+    "description": "为内容添加流动边框。",
+    "whenToUse": [
+      "强调重要卡片。",
+      "支持自定义颜色与尺寸。",
+      "支持圆角。"
+    ]
+  },
+  "calendar": {
+    "title": "Calendar",
+    "subtitle": "日历",
+    "category": "数据展示",
+    "order": 500,
+    "description": "展示月历并选择日期。",
+    "whenToUse": [
+      "日期查看与选择。",
+      "支持全屏与自定义单元格。",
+      "支持周起始日配置。"
+    ]
+  },
+  "date-range-picker": {
+    "title": "DateRangePicker",
+    "subtitle": "日期区间",
+    "category": "数据录入",
+    "order": 510,
+    "description": "选择开始与结束日期。",
+    "whenToUse": [
+      "订单与报表筛选。",
+      "支持清除。",
+      "支持格式化。"
+    ]
+  },
+  "tree-select": {
+    "title": "TreeSelect",
+    "subtitle": "树选择",
+    "category": "数据录入",
+    "order": 520,
+    "description": "在树形数据中选择。",
+    "whenToUse": [
+      "层级分类选择。",
+      "支持自定义节点。",
+      "支持搜索。"
+    ]
+  },
+  "result-page": {
+    "title": "ResultPage",
+    "subtitle": "结果页",
+    "category": "反馈",
+    "order": 530,
+    "description": "页面级操作结果。",
+    "whenToUse": [
+      "提交结果反馈。",
+      "支持状态与操作按钮。",
+      "支持自定义内容。"
+    ]
+  },
+  "dialog": {
+    "title": "Dialog",
+    "subtitle": "对话框",
+    "category": "反馈",
+    "order": 540,
+    "description": "模态对话框。",
+    "whenToUse": [
+      "重要操作确认。",
+      "支持提示与确认模式。",
+      "支持自定义按钮。"
+    ]
+  },
+  "action-sheet": {
+    "title": "ActionSheet",
+    "subtitle": "动作面板",
+    "category": "反馈",
+    "order": 550,
+    "description": "底部操作菜单。",
+    "whenToUse": [
+      "移动端操作选择。",
+      "支持危险操作。",
+      "支持描述文字。"
+    ]
+  },
+  "popup": {
+    "title": "Popup",
+    "subtitle": "弹出层",
+    "category": "反馈",
+    "order": 560,
+    "description": "从屏幕边缘弹出内容。",
+    "whenToUse": [
+      "筛选与选择面板。",
+      "支持四个方向。",
+      "支持遮罩关闭。"
+    ]
+  },
+  "image-viewer": {
+    "title": "ImageViewer",
+    "subtitle": "图片预览",
+    "category": "数据展示",
+    "order": 570,
+    "description": "全屏查看图片。",
+    "whenToUse": [
+      "查看大图。",
+      "支持双指缩放。",
+      "支持多图切换。"
+    ]
+  },
+  "floating-bubble": {
+    "title": "FloatingBubble",
+    "subtitle": "悬浮气泡",
+    "category": "反馈",
+    "order": 580,
+    "description": "可拖拽的悬浮按钮。",
+    "whenToUse": [
+      "快捷入口。",
+      "支持拖拽与吸边。",
+      "支持菜单。"
+    ]
   }
 }

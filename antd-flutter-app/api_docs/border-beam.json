@@ -1,0 +1,32 @@
+[
+  {
+    "property": "child",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "内容。"
+  },
+  {
+    "property": "size",
+    "type": "double",
+    "defaultValue": "-",
+    "description": "边框尺寸。"
+  },
+  {
+    "property": "colorPrimary",
+    "type": "Color?",
+    "defaultValue": "-",
+    "description": "主色。"
+  },
+  {
+    "property": "colorSecondary",
+    "type": "Color?",
+    "defaultValue": "-",
+    "description": "副色。"
+  },
+  {
+    "property": "duration",
+    "type": "Duration",
+    "defaultValue": "-",
+    "description": "动画时长。"
+  }
+]

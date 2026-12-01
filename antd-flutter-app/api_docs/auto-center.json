@@ -1,0 +1,14 @@
+[
+  {
+    "property": "child",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "居中内容。"
+  },
+  {
+    "property": "expanded",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否填充剩余空间。"
+  }
+]
