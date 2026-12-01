@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "DateTime?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "DateTime?",
+    "defaultValue": "-",
+    "description": "默认值。"
+  },
+  {
+    "property": "format",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "日期格式。"
+  },
+  {
+    "property": "allowClear",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否可清除。"
+  },
+  {
+    "property": "disabledDate",
+    "type": "bool Function(DateTime)?",
+    "defaultValue": "-",
+    "description": "禁用日期判断。"
+  }
+]

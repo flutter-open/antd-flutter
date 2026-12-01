@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "DateTime?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "DateTime?",
+    "defaultValue": "-",
+    "description": "默认值。"
+  },
+  {
+    "property": "hourStep",
+    "type": "int",
+    "defaultValue": "1",
+    "description": "小时步长。"
+  },
+  {
+    "property": "minuteStep",
+    "type": "int",
+    "defaultValue": "1",
+    "description": "分钟步长。"
+  },
+  {
+    "property": "format",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "时间格式。"
+  }
+]

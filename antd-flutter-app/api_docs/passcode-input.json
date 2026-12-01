@@ -1,0 +1,32 @@
+[
+  {
+    "property": "length",
+    "type": "int",
+    "defaultValue": "6",
+    "description": "验证码长度。"
+  },
+  {
+    "property": "value",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "separated",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否分隔展示。"
+  },
+  {
+    "property": "plain",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否明文。"
+  },
+  {
+    "property": "keyboard",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否唤起键盘。"
+  }
+]

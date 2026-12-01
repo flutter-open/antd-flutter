@@ -1,0 +1,32 @@
+[
+  {
+    "property": "controller",
+    "type": "AntFormController?",
+    "defaultValue": "-",
+    "description": "表单控制器。"
+  },
+  {
+    "property": "initialValues",
+    "type": "Map<String,dynamic>?",
+    "defaultValue": "-",
+    "description": "初始值。"
+  },
+  {
+    "property": "layout",
+    "type": "AntFormLayout",
+    "defaultValue": "vertical",
+    "description": "布局。"
+  },
+  {
+    "property": "labelWidth",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "标签宽度。"
+  },
+  {
+    "property": "onFinish",
+    "type": "Function(Map)?",
+    "defaultValue": "-",
+    "description": "提交成功回调。"
+  }
+]

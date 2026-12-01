@@ -710,5 +710,77 @@
       "支持顶部与底部固定。",
       "可监听固定状态。"
     ]
+  },
+  "form": {
+    "title": "Form",
+    "subtitle": "表单",
+    "category": "数据录入",
+    "order": 180,
+    "description": "收集与校验用户输入。",
+    "whenToUse": [
+      "需要一组输入项时使用。",
+      "支持垂直与水平布局。",
+      "支持必填与自定义校验。"
+    ]
+  },
+  "date-picker": {
+    "title": "DatePicker",
+    "subtitle": "日期选择",
+    "category": "数据录入",
+    "order": 190,
+    "description": "选择日期。",
+    "whenToUse": [
+      "需要选择日期时使用。",
+      "支持日期格式化与清除。",
+      "支持禁用日期。"
+    ]
+  },
+  "time-picker": {
+    "title": "TimePicker",
+    "subtitle": "时间选择",
+    "category": "数据录入",
+    "order": 200,
+    "description": "选择时间。",
+    "whenToUse": [
+      "需要选择时间时使用。",
+      "支持小时/分钟步长。",
+      "支持格式化。"
+    ]
+  },
+  "number-keyboard": {
+    "title": "NumberKeyboard",
+    "subtitle": "数字键盘",
+    "category": "数据录入",
+    "order": 210,
+    "description": "移动端数字输入键盘。",
+    "whenToUse": [
+      "金额或数量输入。",
+      "支持自定义标题与确认文案。",
+      "支持最大长度。"
+    ]
+  },
+  "passcode-input": {
+    "title": "PasscodeInput",
+    "subtitle": "验证码输入",
+    "category": "数据录入",
+    "order": 220,
+    "description": "移动端验证码输入框。",
+    "whenToUse": [
+      "短信验证码场景。",
+      "自动唤起数字键盘。",
+      "支持分隔与明文样式。"
+    ]
+  },
+  "swipe-action": {
+    "title": "SwipeAction",
+    "subtitle": "滑动操作",
+    "category": "数据录入",
+    "order": 230,
+    "description": "滑动列表项显示操作。",
+    "whenToUse": [
+      "移动端列表操作。",
+      "支持左右操作组。",
+      "支持删除与编辑。"
+    ]
   }
 }

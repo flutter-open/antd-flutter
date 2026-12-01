@@ -148,12 +148,16 @@ import 'image-uploader/basic_image_uploader_demo.dart'
     as demo_image_uploader_basic;
 import 'image-uploader/max_count_image_uploader_demo.dart'
     as demo_image_uploader_max_count;
+import 'form/basic_form_demo.dart' as demo_form_basic;
+import 'form/horizontal_form_demo.dart' as demo_form_horizontal;
 import 'table/basic_table_demo.dart' as demo_table_basic;
 import 'table/pagination_table_demo.dart' as demo_table_pagination;
 import 'table/bordered_table_demo.dart' as demo_table_bordered;
 import 'timeline/basic_timeline_demo.dart' as demo_timeline_basic;
 import 'timeline/color_timeline_demo.dart' as demo_timeline_color;
 import 'timeline/pending_timeline_demo.dart' as demo_timeline_pending;
+import 'date-picker/basic_date_picker_demo.dart' as demo_date_picker_basic;
+import 'date-picker/clear_date_picker_demo.dart' as demo_date_picker_clear;
 import 'skeleton/basic_skeleton_demo.dart' as demo_skeleton_basic;
 import 'skeleton/avatar_skeleton_demo.dart' as demo_skeleton_avatar;
 import 'skeleton/content_skeleton_demo.dart' as demo_skeleton_content;
@@ -167,22 +171,33 @@ import 'collapse/borderless_collapse_demo.dart' as demo_collapse_borderless;
 import 'tab-bar/basic_tab_bar_demo.dart' as demo_tab_bar_basic;
 import 'tab-bar/badge_tab_bar_demo.dart' as demo_tab_bar_badge;
 import 'tab-bar/dot_tab_bar_demo.dart' as demo_tab_bar_dot;
+import 'time-picker/basic_time_picker_demo.dart' as demo_time_picker_basic;
+import 'time-picker/step_time_picker_demo.dart' as demo_time_picker_step;
 import 'watermark/basic_watermark_demo.dart' as demo_watermark_basic;
 import 'watermark/multi_line_watermark_demo.dart' as demo_watermark_multi_line;
 import 'watermark/custom_watermark_demo.dart' as demo_watermark_custom;
 import 'capsule-tabs/basic_capsule_tabs_demo.dart' as demo_capsule_tabs_basic;
 import 'capsule-tabs/disabled_capsule_tabs_demo.dart'
     as demo_capsule_tabs_disabled;
+import 'number-keyboard/basic_number_keyboard_demo.dart'
+    as demo_number_keyboard_basic;
+import 'number-keyboard/confirm_number_keyboard_demo.dart'
+    as demo_number_keyboard_confirm;
 import 'popover/basic_popover_demo.dart' as demo_popover_basic;
 import 'popover/title_popover_demo.dart' as demo_popover_title;
 import 'popover/trigger_popover_demo.dart' as demo_popover_trigger;
 import 'jumbo-tabs/basic_jumbo_tabs_demo.dart' as demo_jumbo_tabs_basic;
 import 'jumbo-tabs/disabled_jumbo_tabs_demo.dart' as demo_jumbo_tabs_disabled;
+import 'passcode-input/basic_passcode_input_demo.dart'
+    as demo_passcode_input_basic;
+import 'passcode-input/separated_passcode_input_demo.dart'
+    as demo_passcode_input_separated;
 import 'tooltip/basic_tooltip_demo.dart' as demo_tooltip_basic;
 import 'tooltip/placement_tooltip_demo.dart' as demo_tooltip_placement;
 import 'tooltip/color_tooltip_demo.dart' as demo_tooltip_color;
 import 'nav-bar/basic_nav_bar_demo.dart' as demo_nav_bar_basic;
 import 'nav-bar/left_nav_bar_demo.dart' as demo_nav_bar_left;
+import 'swipe-action/basic_swipe_action_demo.dart' as demo_swipe_action_basic;
 import 'app-bar/basic_app_bar_demo.dart' as demo_app_bar_basic;
 import 'app-bar/actions_app_bar_demo.dart' as demo_app_bar_actions;
 import 'modal/basic_modal_demo.dart' as demo_modal_basic;
@@ -3839,6 +3854,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'form',
+    title: 'Form',
+    subtitle: '表单',
+    category: '数据录入',
+    order: 180,
+    description: '收集与校验用户输入。',
+    whenToUse: <String>['需要一组输入项时使用。', '支持垂直与水平布局。', '支持必填与自定义校验。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '垂直布局的表单，包含必填校验。',
+        assetPath: AntdDemoAssets.pathFor('form', 'basic'),
+        builder: demo_form_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'horizontal',
+        title: '水平布局',
+        description: '设置 layout 为 horizontal 并控制标签宽度。',
+        assetPath: AntdDemoAssets.pathFor('form', 'horizontal'),
+        builder: demo_form_horizontal.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'controller',
+        type: 'AntFormController?',
+        defaultValue: null,
+        description: '表单控制器。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'initialValues',
+        type: 'Map<String,dynamic>?',
+        defaultValue: null,
+        description: '初始值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'layout',
+        type: 'AntFormLayout',
+        defaultValue: null,
+        description: '布局。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'labelWidth',
+        type: 'double?',
+        defaultValue: null,
+        description: '标签宽度。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onFinish',
+        type: 'Function(Map)?',
+        defaultValue: null,
+        description: '提交成功回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'table',
     title: 'Table',
     subtitle: '表格',
@@ -3993,6 +4070,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'ValueChanged<T>?',
         defaultValue: null,
         description: '点击节点回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'date-picker',
+    title: 'DatePicker',
+    subtitle: '日期选择',
+    category: '数据录入',
+    order: 190,
+    description: '选择日期。',
+    whenToUse: <String>['需要选择日期时使用。', '支持日期格式化与清除。', '支持禁用日期。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '点击选择日期。',
+        assetPath: AntdDemoAssets.pathFor('date-picker', 'basic'),
+        builder: demo_date_picker_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'clear',
+        title: '可清除',
+        description: '开启 allowClear 清除已选日期。',
+        assetPath: AntdDemoAssets.pathFor('date-picker', 'clear'),
+        builder: demo_date_picker_clear.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'DateTime?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'DateTime?',
+        defaultValue: null,
+        description: '默认值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'format',
+        type: 'String?',
+        defaultValue: null,
+        description: '日期格式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'allowClear',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可清除。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabledDate',
+        type: 'bool Function(DateTime)?',
+        defaultValue: null,
+        description: '禁用日期判断。',
         version: null,
       ),
     ],
@@ -4306,6 +4445,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'time-picker',
+    title: 'TimePicker',
+    subtitle: '时间选择',
+    category: '数据录入',
+    order: 200,
+    description: '选择时间。',
+    whenToUse: <String>['需要选择时间时使用。', '支持小时/分钟步长。', '支持格式化。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '点击选择时间。',
+        assetPath: AntdDemoAssets.pathFor('time-picker', 'basic'),
+        builder: demo_time_picker_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'step',
+        title: '步长',
+        description: '设置分钟步长为 15 分钟。',
+        assetPath: AntdDemoAssets.pathFor('time-picker', 'step'),
+        builder: demo_time_picker_step.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'DateTime?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'DateTime?',
+        defaultValue: null,
+        description: '默认值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'hourStep',
+        type: 'int',
+        defaultValue: null,
+        description: '小时步长。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'minuteStep',
+        type: 'int',
+        defaultValue: null,
+        description: '分钟步长。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'format',
+        type: 'String?',
+        defaultValue: null,
+        description: '时间格式。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'watermark',
     title: 'Watermark',
     subtitle: '水印',
@@ -4430,6 +4631,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'number-keyboard',
+    title: 'NumberKeyboard',
+    subtitle: '数字键盘',
+    category: '数据录入',
+    order: 210,
+    description: '移动端数字输入键盘。',
+    whenToUse: <String>['金额或数量输入。', '支持自定义标题与确认文案。', '支持最大长度。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '数字键盘，用于金额或数量输入。',
+        assetPath: AntdDemoAssets.pathFor('number-keyboard', 'basic'),
+        builder: demo_number_keyboard_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'confirm',
+        title: '自定义确认',
+        description: '自定义确认按钮文案与最大长度。',
+        assetPath: AntdDemoAssets.pathFor('number-keyboard', 'confirm'),
+        builder: demo_number_keyboard_confirm.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'String?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'maxLength',
+        type: 'int?',
+        defaultValue: null,
+        description: '最大长度。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'String?',
+        defaultValue: null,
+        description: '标题。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'confirmText',
+        type: 'String',
+        defaultValue: null,
+        description: '确认按钮文案。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'visible',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'popover',
     title: 'Popover',
     subtitle: '气泡卡片',
@@ -4546,6 +4809,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'Widget Function(...)?',
         defaultValue: null,
         description: '内容构建。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'passcode-input',
+    title: 'PasscodeInput',
+    subtitle: '验证码输入',
+    category: '数据录入',
+    order: 220,
+    description: '移动端验证码输入框。',
+    whenToUse: <String>['短信验证码场景。', '自动唤起数字键盘。', '支持分隔与明文样式。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '验证码输入框，自动唤起数字键盘。',
+        assetPath: AntdDemoAssets.pathFor('passcode-input', 'basic'),
+        builder: demo_passcode_input_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'separated',
+        title: '分隔样式',
+        description: '设置 separated 展示独立输入格。',
+        assetPath: AntdDemoAssets.pathFor('passcode-input', 'separated'),
+        builder: demo_passcode_input_separated.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'length',
+        type: 'int',
+        defaultValue: null,
+        description: '验证码长度。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'String?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'separated',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否分隔展示。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'plain',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否明文。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'keyboard',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否唤起键盘。',
         version: null,
       ),
     ],
@@ -4677,6 +5002,54 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'VoidCallback?',
         defaultValue: null,
         description: '返回回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'swipe-action',
+    title: 'SwipeAction',
+    subtitle: '滑动操作',
+    category: '数据录入',
+    order: 230,
+    description: '滑动列表项显示操作。',
+    whenToUse: <String>['移动端列表操作。', '支持左右操作组。', '支持删除与编辑。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '左滑显示操作按钮。',
+        assetPath: AntdDemoAssets.pathFor('swipe-action', 'basic'),
+        builder: demo_swipe_action_basic.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget',
+        defaultValue: null,
+        description: '行内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'rightActions',
+        type: 'List<AntSwipeActionItem>',
+        defaultValue: null,
+        description: '右侧操作。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'leftActions',
+        type: 'List<AntSwipeActionItem>',
+        defaultValue: null,
+        description: '左侧操作。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'closeOnAction',
+        type: 'bool',
+        defaultValue: null,
+        description: '点击后关闭。',
         version: null,
       ),
     ],

@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "maxLength",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "最大长度。"
+  },
+  {
+    "property": "title",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "confirmText",
+    "type": "String",
+    "defaultValue": "确定",
+    "description": "确认按钮文案。"
+  },
+  {
+    "property": "visible",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否显示。"
+  }
+]
