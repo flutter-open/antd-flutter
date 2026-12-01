@@ -1,0 +1,38 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "菜单项列表。"
+  },
+  {
+    "property": "mode",
+    "type": "AntMenuMode",
+    "defaultValue": "inline",
+    "description": "菜单模式。"
+  },
+  {
+    "property": "theme",
+    "type": "AntMenuTheme",
+    "defaultValue": "light",
+    "description": "菜单主题。"
+  },
+  {
+    "property": "selectedKeys",
+    "type": "List<Object>?",
+    "defaultValue": "-",
+    "description": "受控选中项。"
+  },
+  {
+    "property": "defaultOpenKeys",
+    "type": "List<Object>",
+    "defaultValue": "[]",
+    "description": "默认展开的子菜单。"
+  },
+  {
+    "property": "onClick",
+    "type": "ValueChanged<T>?",
+    "defaultValue": "-",
+    "description": "点击菜单项回调。"
+  }
+]

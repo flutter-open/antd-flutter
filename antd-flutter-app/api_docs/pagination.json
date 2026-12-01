@@ -1,0 +1,44 @@
+[
+  {
+    "property": "total",
+    "type": "int",
+    "defaultValue": "0",
+    "description": "总条数。"
+  },
+  {
+    "property": "current",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "受控当前页码。"
+  },
+  {
+    "property": "pageSize",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "受控每页条数。"
+  },
+  {
+    "property": "showSizeChanger",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "显示每页条数切换。"
+  },
+  {
+    "property": "showQuickJumper",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "显示快速跳转。"
+  },
+  {
+    "property": "showTotal",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "显示总条数。"
+  },
+  {
+    "property": "simple",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "简单模式。"
+  }
+]

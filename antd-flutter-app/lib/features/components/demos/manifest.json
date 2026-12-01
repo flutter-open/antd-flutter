@@ -206,5 +206,77 @@
       "支持多列、带边框与垂直布局。",
       "常用于详情页、订单信息等场景。"
     ]
+  },
+  "tabs": {
+    "title": "Tabs",
+    "subtitle": "标签页",
+    "category": "导航",
+    "order": 70,
+    "description": "在同一区域内切换内容。",
+    "whenToUse": [
+      "用于在同一层级的不同内容之间切换。",
+      "页签数量不宜过多，避免横向滚动。",
+      "可编辑页签支持动态增删。"
+    ]
+  },
+  "menu": {
+    "title": "Menu",
+    "subtitle": "导航菜单",
+    "category": "导航",
+    "order": 80,
+    "description": "为页面提供全局性的导航功能。",
+    "whenToUse": [
+      "用于承载页面的全局导航。",
+      "内嵌模式适合侧边栏，水平模式适合顶部导航。",
+      "支持子菜单、分组与暗色主题。"
+    ]
+  },
+  "steps": {
+    "title": "Steps",
+    "subtitle": "步骤条",
+    "category": "导航",
+    "order": 90,
+    "description": "引导用户按照流程完成任务。",
+    "whenToUse": [
+      "任务复杂且需要分步完成时使用。",
+      "展示当前进度与剩余步骤。",
+      "支持水平、垂直与小尺寸。"
+    ]
+  },
+  "pagination": {
+    "title": "Pagination",
+    "subtitle": "分页",
+    "category": "导航",
+    "order": 100,
+    "description": "采用分页的形式分隔长列表。",
+    "whenToUse": [
+      "数据量较大需要分页展示时使用。",
+      "可显示总数、每页条数与快速跳转。",
+      "简单模式适用于空间有限的场景。"
+    ]
+  },
+  "timeline": {
+    "title": "Timeline",
+    "subtitle": "时间轴",
+    "category": "数据展示",
+    "order": 180,
+    "description": "垂直展示的时间流信息。",
+    "whenToUse": [
+      "按时间顺序展示事件。",
+      "可自定义节点颜色与待办节点。",
+      "适合日志、流程记录等场景。"
+    ]
+  },
+  "statistic": {
+    "title": "Statistic",
+    "subtitle": "统计数值",
+    "category": "数据展示",
+    "order": 190,
+    "description": "展示统计数据。",
+    "whenToUse": [
+      "需要突出展示关键数值时使用。",
+      "支持精度、前缀后缀与千分位。",
+      "加载中可展示骨架占位。"
+    ]
   }
 }

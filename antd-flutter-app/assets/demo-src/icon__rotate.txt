@@ -32,10 +32,7 @@ class RotateIconDemo extends StatelessWidget {
               const SizedBox(height: 8),
               Text(
                 '${degree.toInt()}°',
-                style: TextStyle(
-                  fontSize: 12,
-                  color: theme.colorTextTertiary,
-                ),
+                style: TextStyle(fontSize: 12, color: theme.colorTextTertiary),
               ),
             ],
           ),

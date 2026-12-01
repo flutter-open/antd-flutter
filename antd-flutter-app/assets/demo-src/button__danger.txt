@@ -20,11 +20,7 @@ class DangerButtonDemo extends StatelessWidget {
           onTap: () {},
           child: const Text('Primary'),
         ),
-        AntButton(
-          danger: true,
-          onTap: () {},
-          child: const Text('Default'),
-        ),
+        AntButton(danger: true, onTap: () {}, child: const Text('Default')),
         AntButton(
           type: AntButtonType.dashed,
           danger: true,

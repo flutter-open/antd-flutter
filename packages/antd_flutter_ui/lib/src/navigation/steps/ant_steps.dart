@@ -176,6 +176,7 @@ class AntSteps<T> extends StatelessWidget {
           _buildCircle(context, theme, index, stepStatus, canClick),
           const SizedBox(width: 8),
           Flexible(
+            flex: 3,
             child: _buildTitle(
               context,
               theme,
@@ -187,6 +188,7 @@ class AntSteps<T> extends StatelessWidget {
           if (!isLast) ...[
             const SizedBox(width: 8),
             Expanded(
+              flex: 2,
               child: _buildConnector(theme, stepStatus, index: index),
             ),
           ],

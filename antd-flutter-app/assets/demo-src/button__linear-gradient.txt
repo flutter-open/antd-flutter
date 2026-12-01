@@ -71,7 +71,10 @@ class _GradientButtonState extends State<_GradientButton> {
                 : null,
           ),
           child: DefaultTextStyle.merge(
-            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w500),
+            style: const TextStyle(
+              color: Colors.white,
+              fontWeight: FontWeight.w500,
+            ),
             child: IconTheme.merge(
               data: const IconThemeData(color: Colors.white),
               child: widget.child,

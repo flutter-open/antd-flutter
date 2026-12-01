@@ -1,0 +1,38 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "时间轴项列表。"
+  },
+  {
+    "property": "mode",
+    "type": "AntTimelineMode",
+    "defaultValue": "left",
+    "description": "标签位置模式。"
+  },
+  {
+    "property": "pending",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否追加待办节点。"
+  },
+  {
+    "property": "reverse",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否倒序展示。"
+  },
+  {
+    "property": "colorOf",
+    "type": "AntTimelineColor? Function(T)",
+    "defaultValue": "-",
+    "description": "节点颜色提取器。"
+  },
+  {
+    "property": "onTap",
+    "type": "ValueChanged<T>?",
+    "defaultValue": "-",
+    "description": "点击节点回调。"
+  }
+]

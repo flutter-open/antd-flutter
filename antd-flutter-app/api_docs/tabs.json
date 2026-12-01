@@ -1,0 +1,39 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "选项卡项列表。"
+  },
+  {
+    "property": "activeKey",
+    "type": "Object?",
+    "defaultValue": "-",
+    "description": "受控当前激活 key。"
+  },
+  {
+    "property": "type",
+    "type": "AntTabsType",
+    "defaultValue": "line",
+    "description": "页签类型。"
+  },
+  {
+    "property": "tabPosition",
+    "type": "AntTabPosition",
+    "defaultValue": "top",
+    "description": "页签位置。"
+  },
+  {
+    "property": "onChange",
+    "type": "ValueChanged<Object>?",
+    "defaultValue": "-",
+    "description": "切换页签回调。"
+  },
+  {
+    "property": "onEdit",
+    "type": "void Function(T?, AntTabsEditAction)?",
+    "defaultValue": "-",
+    "description": "新增/删除页签回调。",
+    "version": "5.0.0"
+  }
+]

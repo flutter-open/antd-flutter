@@ -39,13 +39,26 @@ import 'flex/wrap_flex_demo.dart' as demo_flex_wrap;
 import 'grid/basic_grid_demo.dart' as demo_grid_basic;
 import 'grid/offset_grid_demo.dart' as demo_grid_offset;
 import 'grid/gutter_grid_demo.dart' as demo_grid_gutter;
+import 'tabs/basic_tabs_demo.dart' as demo_tabs_basic;
+import 'tabs/card_tabs_demo.dart' as demo_tabs_card;
+import 'tabs/editable_tabs_demo.dart' as demo_tabs_editable;
+import 'tabs/position_tabs_demo.dart' as demo_tabs_position;
 import 'layout/basic_layout_demo.dart' as demo_layout_basic;
 import 'layout/sider_layout_demo.dart' as demo_layout_sider;
 import 'layout/collapsible_layout_demo.dart' as demo_layout_collapsible;
+import 'menu/basic_menu_demo.dart' as demo_menu_basic;
+import 'menu/horizontal_menu_demo.dart' as demo_menu_horizontal;
+import 'menu/dark_menu_demo.dart' as demo_menu_dark;
 import 'card/basic_card_demo.dart' as demo_card_basic;
 import 'card/hoverable_card_demo.dart' as demo_card_hoverable;
 import 'card/loading_card_demo.dart' as demo_card_loading;
 import 'card/actions_card_demo.dart' as demo_card_actions;
+import 'steps/basic_steps_demo.dart' as demo_steps_basic;
+import 'steps/vertical_steps_demo.dart' as demo_steps_vertical;
+import 'steps/small_steps_demo.dart' as demo_steps_small;
+import 'pagination/basic_pagination_demo.dart' as demo_pagination_basic;
+import 'pagination/more_pagination_demo.dart' as demo_pagination_more;
+import 'pagination/simple_pagination_demo.dart' as demo_pagination_simple;
 import 'tag/basic_tag_demo.dart' as demo_tag_basic;
 import 'tag/closable_tag_demo.dart' as demo_tag_closable;
 import 'tag/icon_tag_demo.dart' as demo_tag_icon;
@@ -74,6 +87,12 @@ import 'descriptions/bordered_descriptions_demo.dart'
     as demo_descriptions_bordered;
 import 'descriptions/vertical_descriptions_demo.dart'
     as demo_descriptions_vertical;
+import 'timeline/basic_timeline_demo.dart' as demo_timeline_basic;
+import 'timeline/color_timeline_demo.dart' as demo_timeline_color;
+import 'timeline/pending_timeline_demo.dart' as demo_timeline_pending;
+import 'statistic/basic_statistic_demo.dart' as demo_statistic_basic;
+import 'statistic/precision_statistic_demo.dart' as demo_statistic_precision;
+import 'statistic/loading_statistic_demo.dart' as demo_statistic_loading;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -965,6 +984,93 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'tabs',
+    title: 'Tabs',
+    subtitle: '标签页',
+    category: '导航',
+    order: 70,
+    description: '在同一区域内切换内容。',
+    whenToUse: <String>[
+      '用于在同一层级的不同内容之间切换。',
+      '页签数量不宜过多，避免横向滚动。',
+      '可编辑页签支持动态增删。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '通过 items 与 childBuilder 构建选项卡内容。',
+        assetPath: AntdDemoAssets.pathFor('tabs', 'basic'),
+        builder: demo_tabs_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'card',
+        title: '卡片式页签',
+        description: '设置 type 为 card 展示卡片式页签。',
+        assetPath: AntdDemoAssets.pathFor('tabs', 'card'),
+        builder: demo_tabs_card.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'editable',
+        title: '可编辑页签',
+        description: '使用 editableCard 类型动态增加与关闭页签。',
+        assetPath: AntdDemoAssets.pathFor('tabs', 'editable'),
+        builder: demo_tabs_editable.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'position',
+        title: '位置',
+        description: '通过 tabPosition 设置页签在左侧。',
+        assetPath: AntdDemoAssets.pathFor('tabs', 'position'),
+        builder: demo_tabs_position.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '选项卡项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'activeKey',
+        type: 'Object?',
+        defaultValue: null,
+        description: '受控当前激活 key。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'type',
+        type: 'AntTabsType',
+        defaultValue: null,
+        description: '页签类型。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'tabPosition',
+        type: 'AntTabPosition',
+        defaultValue: null,
+        description: '页签位置。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onChange',
+        type: 'ValueChanged<Object>?',
+        defaultValue: null,
+        description: '切换页签回调。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onEdit',
+        type: 'void Function(T?, AntTabsEditAction)?',
+        defaultValue: null,
+        description: '新增/删除页签回调。',
+        version: '5.0.0',
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'layout',
     title: 'Layout',
     subtitle: '布局',
@@ -1054,6 +1160,86 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'double',
         defaultValue: null,
         description: '侧边栏折叠宽度',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'menu',
+    title: 'Menu',
+    subtitle: '导航菜单',
+    category: '导航',
+    order: 80,
+    description: '为页面提供全局性的导航功能。',
+    whenToUse: <String>[
+      '用于承载页面的全局导航。',
+      '内嵌模式适合侧边栏，水平模式适合顶部导航。',
+      '支持子菜单、分组与暗色主题。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '内嵌模式菜单，支持子菜单展开与选中。',
+        assetPath: AntdDemoAssets.pathFor('menu', 'basic'),
+        builder: demo_menu_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'horizontal',
+        title: '水平菜单',
+        description: '设置 mode 为 horizontal 作为顶部导航。',
+        assetPath: AntdDemoAssets.pathFor('menu', 'horizontal'),
+        builder: demo_menu_horizontal.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'dark',
+        title: '暗色菜单',
+        description: '设置 theme 为 dark 使用暗色菜单。',
+        assetPath: AntdDemoAssets.pathFor('menu', 'dark'),
+        builder: demo_menu_dark.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '菜单项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'mode',
+        type: 'AntMenuMode',
+        defaultValue: null,
+        description: '菜单模式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'theme',
+        type: 'AntMenuTheme',
+        defaultValue: null,
+        description: '菜单主题。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'selectedKeys',
+        type: 'List<Object>?',
+        defaultValue: null,
+        description: '受控选中项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultOpenKeys',
+        type: 'List<Object>',
+        defaultValue: null,
+        description: '默认展开的子菜单。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onClick',
+        type: 'ValueChanged<T>?',
+        defaultValue: null,
+        description: '点击菜单项回调。',
         version: null,
       ),
     ],
@@ -1183,6 +1369,169 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'VoidCallback?',
         defaultValue: null,
         description: '点击回调',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'steps',
+    title: 'Steps',
+    subtitle: '步骤条',
+    category: '导航',
+    order: 90,
+    description: '引导用户按照流程完成任务。',
+    whenToUse: <String>['任务复杂且需要分步完成时使用。', '展示当前进度与剩余步骤。', '支持水平、垂直与小尺寸。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '设置 current 展示当前所处的步骤。',
+        assetPath: AntdDemoAssets.pathFor('steps', 'basic'),
+        builder: demo_steps_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'vertical',
+        title: '垂直方向',
+        description: '设置 direction 为 vertical 垂直展示步骤。',
+        assetPath: AntdDemoAssets.pathFor('steps', 'vertical'),
+        builder: demo_steps_vertical.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'small',
+        title: '小尺寸',
+        description: '设置 size 为 small 使用小尺寸步骤条。',
+        assetPath: AntdDemoAssets.pathFor('steps', 'small'),
+        builder: demo_steps_small.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'current',
+        type: 'int',
+        defaultValue: null,
+        description: '当前步骤索引。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '步骤项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'direction',
+        type: 'AntStepsDirection',
+        defaultValue: null,
+        description: '排列方向。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'status',
+        type: 'AntStepsStatus',
+        defaultValue: null,
+        description: '当前步骤状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'AntStepsSize',
+        defaultValue: null,
+        description: '尺寸。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onChange',
+        type: 'ValueChanged<T>?',
+        defaultValue: null,
+        description: '点击切换步骤回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'pagination',
+    title: 'Pagination',
+    subtitle: '分页',
+    category: '导航',
+    order: 100,
+    description: '采用分页的形式分隔长列表。',
+    whenToUse: <String>[
+      '数据量较大需要分页展示时使用。',
+      '可显示总数、每页条数与快速跳转。',
+      '简单模式适用于空间有限的场景。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '基础分页，通过 total 设置总条数。',
+        assetPath: AntdDemoAssets.pathFor('pagination', 'basic'),
+        builder: demo_pagination_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'more',
+        title: '更多分页',
+        description: '显示总数、每页条数切换与快速跳转。',
+        assetPath: AntdDemoAssets.pathFor('pagination', 'more'),
+        builder: demo_pagination_more.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'simple',
+        title: '简单分页',
+        description: '设置 simple 只显示前后按钮和页码。',
+        assetPath: AntdDemoAssets.pathFor('pagination', 'simple'),
+        builder: demo_pagination_simple.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'total',
+        type: 'int',
+        defaultValue: null,
+        description: '总条数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'current',
+        type: 'int?',
+        defaultValue: null,
+        description: '受控当前页码。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'pageSize',
+        type: 'int?',
+        defaultValue: null,
+        description: '受控每页条数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showSizeChanger',
+        type: 'bool',
+        defaultValue: null,
+        description: '显示每页条数切换。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showQuickJumper',
+        type: 'bool',
+        defaultValue: null,
+        description: '显示快速跳转。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showTotal',
+        type: 'bool',
+        defaultValue: null,
+        description: '显示总条数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'simple',
+        type: 'bool',
+        defaultValue: null,
+        description: '简单模式。',
         version: null,
       ),
     ],
@@ -1959,6 +2308,165 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'AntDescriptionsLayout',
         defaultValue: null,
         description: '布局方向',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'timeline',
+    title: 'Timeline',
+    subtitle: '时间轴',
+    category: '数据展示',
+    order: 180,
+    description: '垂直展示的时间流信息。',
+    whenToUse: <String>['按时间顺序展示事件。', '可自定义节点颜色与待办节点。', '适合日志、流程记录等场景。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '基础时间轴，展示事件与时间。',
+        assetPath: AntdDemoAssets.pathFor('timeline', 'basic'),
+        builder: demo_timeline_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'color',
+        title: '颜色',
+        description: '通过 colorOf 设置节点颜色。',
+        assetPath: AntdDemoAssets.pathFor('timeline', 'color'),
+        builder: demo_timeline_color.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'pending',
+        title: '待办节点',
+        description: '设置 pending 在末尾增加待办节点。',
+        assetPath: AntdDemoAssets.pathFor('timeline', 'pending'),
+        builder: demo_timeline_pending.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '时间轴项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'mode',
+        type: 'AntTimelineMode',
+        defaultValue: null,
+        description: '标签位置模式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'pending',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否追加待办节点。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'reverse',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否倒序展示。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'colorOf',
+        type: 'AntTimelineColor? Function(T)',
+        defaultValue: null,
+        description: '节点颜色提取器。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onTap',
+        type: 'ValueChanged<T>?',
+        defaultValue: null,
+        description: '点击节点回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'statistic',
+    title: 'Statistic',
+    subtitle: '统计数值',
+    category: '数据展示',
+    order: 190,
+    description: '展示统计数据。',
+    whenToUse: <String>['需要突出展示关键数值时使用。', '支持精度、前缀后缀与千分位。', '加载中可展示骨架占位。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '展示数值、前缀与后缀。',
+        assetPath: AntdDemoAssets.pathFor('statistic', 'basic'),
+        builder: demo_statistic_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'precision',
+        title: '小数与千分位',
+        description: '通过 precision 控制小数位，默认使用千分位分组。',
+        assetPath: AntdDemoAssets.pathFor('statistic', 'precision'),
+        builder: demo_statistic_precision.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'loading',
+        title: '加载中',
+        description: '设置 loading 展示骨架占位。',
+        assetPath: AntdDemoAssets.pathFor('statistic', 'loading'),
+        builder: demo_statistic_loading.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'String?',
+        defaultValue: null,
+        description: '标题。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'num?',
+        defaultValue: null,
+        description: '数值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'precision',
+        type: 'int?',
+        defaultValue: null,
+        description: '小数位数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'prefix',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '前缀。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'suffix',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '后缀。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'groupSeparator',
+        type: 'String',
+        defaultValue: null,
+        description: '千分位分隔符。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'loading',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否加载中。',
         version: null,
       ),
     ],

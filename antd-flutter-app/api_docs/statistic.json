@@ -1,0 +1,44 @@
+[
+  {
+    "property": "title",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "value",
+    "type": "num?",
+    "defaultValue": "-",
+    "description": "数值。"
+  },
+  {
+    "property": "precision",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "小数位数。"
+  },
+  {
+    "property": "prefix",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "前缀。"
+  },
+  {
+    "property": "suffix",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "后缀。"
+  },
+  {
+    "property": "groupSeparator",
+    "type": "String",
+    "defaultValue": "','",
+    "description": "千分位分隔符。"
+  },
+  {
+    "property": "loading",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否加载中。"
+  }
+]

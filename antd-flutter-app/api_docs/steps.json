@@ -1,0 +1,38 @@
+[
+  {
+    "property": "current",
+    "type": "int",
+    "defaultValue": "0",
+    "description": "当前步骤索引。"
+  },
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "步骤项列表。"
+  },
+  {
+    "property": "direction",
+    "type": "AntStepsDirection",
+    "defaultValue": "horizontal",
+    "description": "排列方向。"
+  },
+  {
+    "property": "status",
+    "type": "AntStepsStatus",
+    "defaultValue": "process",
+    "description": "当前步骤状态。"
+  },
+  {
+    "property": "size",
+    "type": "AntStepsSize",
+    "defaultValue": "normal",
+    "description": "尺寸。"
+  },
+  {
+    "property": "onChange",
+    "type": "ValueChanged<T>?",
+    "defaultValue": "-",
+    "description": "点击切换步骤回调。"
+  }
+]
