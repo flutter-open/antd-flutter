@@ -41,5 +41,15 @@
   "componentsSearchHint": "搜尋元件",
   "componentsTotal": "共 {count} 個元件",
   "componentsSelectHint": "從左側選擇一個元件查看詳情",
-  "componentsEmpty": "沒有符合的元件"
+  "componentsEmpty": "沒有符合的元件",
+  "demoViewSource": "查看原始碼",
+  "demoHideSource": "收合原始碼",
+  "demoFullscreen": "全螢幕",
+  "demoCopyLink": "複製連結",
+  "demoLinkCopied": "連結已複製",
+  "demoApiTitle": "API",
+  "demoNotFound": "元件不存在",
+  "demoEmpty": "該元件尚無 Demo",
+  "demoBackToList": "返回元件列表",
+  "demoClose": "關閉"
 }

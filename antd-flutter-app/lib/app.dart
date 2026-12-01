@@ -46,7 +46,10 @@ class AntdApp extends ConsumerWidget {
         darkTheme: dark.toThemeData(),
         themeMode: mode,
         locale: locale,
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        localizationsDelegates: <LocalizationsDelegate<dynamic>>[
+          AppLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
+        ],
         supportedLocales: AppLocalizations.supportedLocales,
         builder: wrapAntTheme,
         home: const AntdPrivacyDialog(),
@@ -59,7 +62,10 @@ class AntdApp extends ConsumerWidget {
       darkTheme: dark.toThemeData(),
       themeMode: mode,
       locale: locale,
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: <LocalizationsDelegate<dynamic>>[
+        AppLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
+      ],
       supportedLocales: AppLocalizations.supportedLocales,
       routerConfig: router,
       builder: wrapAntTheme,

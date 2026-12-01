@@ -1,7 +1,7 @@
 /// Demo 资产与注册表生成器。
 ///
 /// 唯一事实源：`lib/features/components/demos/<组件>/*.dart`。
-/// 生成物：`demo_registry.g.dart` 与 `assets/demo-src/<组件>/<demo>.txt`。
+/// 生成物：`demo_registry.generated.dart` 与 `assets/demo-src/<组件>__<demo>.txt`。
 ///
 /// 用法：
 ///   dart run tool/gen_demos.dart
@@ -49,7 +49,7 @@ class _DemoSpec {
   final int order;
   final String source;
 
-  String get assetPath => '$assetsRoot/$componentId/$demo.txt';
+  String get assetPath => '$assetsRoot/${componentId}__$demo.txt';
 }
 
 class _ComponentMeta {

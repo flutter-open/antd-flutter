@@ -48,5 +48,15 @@
         "type": "int"
       }
     }
-  }
+  },
+  "demoViewSource": "查看源码",
+  "demoHideSource": "收起源码",
+  "demoFullscreen": "全屏",
+  "demoCopyLink": "复制链接",
+  "demoLinkCopied": "链接已复制",
+  "demoApiTitle": "API",
+  "demoNotFound": "组件不存在",
+  "demoEmpty": "该组件还没有 Demo",
+  "demoBackToList": "返回组件列表",
+  "demoClose": "关闭"
 }

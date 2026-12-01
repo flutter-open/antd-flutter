@@ -31,7 +31,7 @@ class AntdDemoShowcase {
   final String title;
   final String description;
 
-  /// `assets/demo-src/<组件>/<demo>.txt`。
+  /// `assets/demo-src/<组件>__<demo>.txt`（Flutter 资源目录不递归，故扁平存放）。
   final String assetPath;
 
   /// 固定入口 `buildDemo`，由生成器注入。
@@ -62,5 +62,5 @@ class AntdComponentDemo {
 /// Demo 源码资产路径约定。
 abstract final class AntdDemoAssets {
   static String pathFor(String componentId, String demoName) =>
-      'assets/demo-src/$componentId/$demoName.txt';
+      'assets/demo-src/${componentId}__$demoName.txt';
 }

@@ -139,6 +139,36 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get componentsEmpty => '没有匹配的组件';
+
+  @override
+  String get demoViewSource => '查看源码';
+
+  @override
+  String get demoHideSource => '收起源码';
+
+  @override
+  String get demoFullscreen => '全屏';
+
+  @override
+  String get demoCopyLink => '复制链接';
+
+  @override
+  String get demoLinkCopied => '链接已复制';
+
+  @override
+  String get demoApiTitle => 'API';
+
+  @override
+  String get demoNotFound => '组件不存在';
+
+  @override
+  String get demoEmpty => '该组件还没有 Demo';
+
+  @override
+  String get demoBackToList => '返回组件列表';
+
+  @override
+  String get demoClose => '关闭';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -275,4 +305,34 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get componentsEmpty => '沒有符合的元件';
+
+  @override
+  String get demoViewSource => '查看原始碼';
+
+  @override
+  String get demoHideSource => '收合原始碼';
+
+  @override
+  String get demoFullscreen => '全螢幕';
+
+  @override
+  String get demoCopyLink => '複製連結';
+
+  @override
+  String get demoLinkCopied => '連結已複製';
+
+  @override
+  String get demoApiTitle => 'API';
+
+  @override
+  String get demoNotFound => '元件不存在';
+
+  @override
+  String get demoEmpty => '該元件尚無 Demo';
+
+  @override
+  String get demoBackToList => '返回元件列表';
+
+  @override
+  String get demoClose => '關閉';
 }

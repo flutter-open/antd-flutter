@@ -147,4 +147,34 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get componentsEmpty => 'No matching components';
+
+  @override
+  String get demoViewSource => 'View source';
+
+  @override
+  String get demoHideSource => 'Hide source';
+
+  @override
+  String get demoFullscreen => 'Fullscreen';
+
+  @override
+  String get demoCopyLink => 'Copy link';
+
+  @override
+  String get demoLinkCopied => 'Link copied';
+
+  @override
+  String get demoApiTitle => 'API';
+
+  @override
+  String get demoNotFound => 'Component not found';
+
+  @override
+  String get demoEmpty => 'No demos yet';
+
+  @override
+  String get demoBackToList => 'Back to components';
+
+  @override
+  String get demoClose => 'Close';
 }

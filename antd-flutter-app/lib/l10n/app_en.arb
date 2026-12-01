@@ -41,5 +41,15 @@
   "componentsSearchHint": "Search components",
   "componentsTotal": "{count} components",
   "componentsSelectHint": "Select a component on the left to view details",
-  "componentsEmpty": "No matching components"
+  "componentsEmpty": "No matching components",
+  "demoViewSource": "View source",
+  "demoHideSource": "Hide source",
+  "demoFullscreen": "Fullscreen",
+  "demoCopyLink": "Copy link",
+  "demoLinkCopied": "Link copied",
+  "demoApiTitle": "API",
+  "demoNotFound": "Component not found",
+  "demoEmpty": "No demos yet",
+  "demoBackToList": "Back to components",
+  "demoClose": "Close"
 }

@@ -136,66 +136,69 @@ class _ComponentListPaneState extends ConsumerState<ComponentListPane> {
                 int index,
               ) {
                 final List<AntdComponentDemo> items = grouped[category]!;
-                return AntList<AntdComponentDemo>(
-                  items: items,
-                  split: false,
-                  size: AntListSize.small,
-                  keyOf: (AntdComponentDemo item) => item.id,
-                  itemBuilder: (
-                    BuildContext context,
-                    AntdComponentDemo item,
-                    int index,
-                  ) {
-                    final bool selected = item.id == widget.selectedId;
-                    return AntListItem(
-                      onTap: () => AntdNavigator.goComponentDetail(
-                        context,
-                        item.id,
-                      ),
-                      content: AnimatedContainer(
-                        duration: const Duration(milliseconds: 120),
-                        padding: EdgeInsets.symmetric(
-                          horizontal: theme.s(10),
-                          vertical: theme.s(8),
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    for (final AntdComponentDemo item in items)
+                      AntListItem(
+                        onTap: () => AntdNavigator.goComponentDetail(
+                          context,
+                          item.id,
                         ),
-                        decoration: BoxDecoration(
-                          color: selected
-                              ? theme.colorPrimaryBg
-                              : Colors.transparent,
-                          borderRadius:
-                              BorderRadius.circular(theme.borderRadiusSM),
-                        ),
-                        child: Row(
-                          children: <Widget>[
-                            Expanded(
-                              child: Text(
-                                item.title,
-                                style: TextStyle(
-                                  fontSize: theme.font.fontSize,
-                                  fontWeight: selected
-                                      ? FontWeight.w600
-                                      : FontWeight.w400,
-                                  color: selected
-                                      ? theme.colorPrimary
-                                      : theme.colorText,
-                                ),
-                              ),
-                            ),
-                            Text(
-                              '${item.showcases.length}',
-                              style: TextStyle(
-                                fontSize: theme.font.fontSizeSM,
-                                color: theme.colorTextTertiary,
-                              ),
-                            ),
-                          ],
+                        content: _ComponentListTile(
+                          item: item,
+                          selected: item.id == widget.selectedId,
                         ),
                       ),
-                    );
-                  },
+                  ],
                 );
               },
             ),
+        ],
+      ),
+    );
+  }
+}
+
+/// 组件列表中的单个条目。
+class _ComponentListTile extends StatelessWidget {
+  const _ComponentListTile({required this.item, required this.selected});
+
+  final AntdComponentDemo item;
+  final bool selected;
+
+  @override
+  Widget build(BuildContext context) {
+    final AntThemeData theme = AntTheme.of(context);
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 120),
+      padding: EdgeInsets.symmetric(
+        horizontal: theme.s(10),
+        vertical: theme.s(8),
+      ),
+      decoration: BoxDecoration(
+        color: selected ? theme.colorPrimaryBg : Colors.transparent,
+        borderRadius: BorderRadius.circular(theme.borderRadiusSM),
+      ),
+      child: Row(
+        children: <Widget>[
+          Expanded(
+            child: Text(
+              item.title,
+              style: TextStyle(
+                fontSize: theme.font.fontSize,
+                fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
+                color: selected ? theme.colorPrimary : theme.colorText,
+              ),
+            ),
+          ),
+          Text(
+            '${item.showcases.length}',
+            style: TextStyle(
+              fontSize: theme.font.fontSizeSM,
+              color: theme.colorTextTertiary,
+            ),
+          ),
         ],
       ),
     );

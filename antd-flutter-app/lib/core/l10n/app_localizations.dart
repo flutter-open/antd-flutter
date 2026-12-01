@@ -350,6 +350,66 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'没有匹配的组件'**
   String get componentsEmpty;
+
+  /// No description provided for @demoViewSource.
+  ///
+  /// In zh, this message translates to:
+  /// **'查看源码'**
+  String get demoViewSource;
+
+  /// No description provided for @demoHideSource.
+  ///
+  /// In zh, this message translates to:
+  /// **'收起源码'**
+  String get demoHideSource;
+
+  /// No description provided for @demoFullscreen.
+  ///
+  /// In zh, this message translates to:
+  /// **'全屏'**
+  String get demoFullscreen;
+
+  /// No description provided for @demoCopyLink.
+  ///
+  /// In zh, this message translates to:
+  /// **'复制链接'**
+  String get demoCopyLink;
+
+  /// No description provided for @demoLinkCopied.
+  ///
+  /// In zh, this message translates to:
+  /// **'链接已复制'**
+  String get demoLinkCopied;
+
+  /// No description provided for @demoApiTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'API'**
+  String get demoApiTitle;
+
+  /// No description provided for @demoNotFound.
+  ///
+  /// In zh, this message translates to:
+  /// **'组件不存在'**
+  String get demoNotFound;
+
+  /// No description provided for @demoEmpty.
+  ///
+  /// In zh, this message translates to:
+  /// **'该组件还没有 Demo'**
+  String get demoEmpty;
+
+  /// No description provided for @demoBackToList.
+  ///
+  /// In zh, this message translates to:
+  /// **'返回组件列表'**
+  String get demoBackToList;
+
+  /// No description provided for @demoClose.
+  ///
+  /// In zh, this message translates to:
+  /// **'关闭'**
+  String get demoClose;
 }
 
 class _AppLocalizationsDelegate
