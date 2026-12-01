@@ -1,0 +1,50 @@
+[
+  {
+    "property": "src",
+    "description": "图片地址",
+    "type": "String?",
+    "defaultValue": null
+  },
+  {
+    "property": "icon",
+    "description": "图标内容",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "child",
+    "description": "文字内容",
+    "type": "String?",
+    "defaultValue": null
+  },
+  {
+    "property": "shape",
+    "description": "形状",
+    "type": "AntAvatarShape",
+    "defaultValue": "circle"
+  },
+  {
+    "property": "size",
+    "description": "自定义尺寸",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "presetSize",
+    "description": "预设尺寸",
+    "type": "AntAvatarSize?",
+    "defaultValue": null
+  },
+  {
+    "property": "gap",
+    "description": "文字与边缘间距",
+    "type": "double",
+    "defaultValue": "4"
+  },
+  {
+    "property": "backgroundColor",
+    "description": "背景色",
+    "type": "Color?",
+    "defaultValue": null
+  }
+]

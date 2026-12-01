@@ -134,5 +134,41 @@
       "根据信息重要程度选择 info、success、warning、error 类型。",
       "需要承载更多说明或操作时使用 description 与 action。"
     ]
+  },
+  "badge": {
+    "title": "Badge",
+    "subtitle": "徽标数",
+    "category": "数据展示",
+    "order": 120,
+    "description": "图标右上角的圆形徽标数字。",
+    "whenToUse": [
+      "用于展示未读消息数量或状态提醒。",
+      "数量过多时可通过 overflowCount 折叠为 +N。",
+      "需要仅提示有新内容时可使用小红点。"
+    ]
+  },
+  "avatar": {
+    "title": "Avatar",
+    "subtitle": "头像",
+    "category": "数据展示",
+    "order": 130,
+    "description": "用来代表用户或事物。",
+    "whenToUse": [
+      "需要展示用户或事物形象时使用。",
+      "支持文字、图标与图片三种内容形式。",
+      "多个用户可使用头像组折叠展示。"
+    ]
+  },
+  "progress": {
+    "title": "Progress",
+    "subtitle": "进度条",
+    "category": "反馈",
+    "order": 140,
+    "description": "展示操作的当前进度。",
+    "whenToUse": [
+      "需要展示任务或操作的完成进度时使用。",
+      "支持线形与圆形两种展示形式。",
+      "可通过状态区分成功与异常。"
+    ]
   }
 }

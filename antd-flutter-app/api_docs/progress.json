@@ -1,0 +1,56 @@
+[
+  {
+    "property": "type",
+    "description": "进度条类型",
+    "type": "AntProgressType",
+    "defaultValue": "line"
+  },
+  {
+    "property": "percent",
+    "description": "百分比 0~100",
+    "type": "double",
+    "defaultValue": "0"
+  },
+  {
+    "property": "size",
+    "description": "线宽或圆直径",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "strokeWidth",
+    "description": "圆弧粗细",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "strokeColor",
+    "description": "进度颜色",
+    "type": "Color?",
+    "defaultValue": null
+  },
+  {
+    "property": "trailColor",
+    "description": "轨道颜色",
+    "type": "Color?",
+    "defaultValue": null
+  },
+  {
+    "property": "showInfo",
+    "description": "是否显示百分比",
+    "type": "bool",
+    "defaultValue": "true"
+  },
+  {
+    "property": "status",
+    "description": "进度状态",
+    "type": "AntProgressStatus",
+    "defaultValue": "normal"
+  },
+  {
+    "property": "format",
+    "description": "百分比格式化",
+    "type": "String Function(double)?",
+    "defaultValue": null
+  }
+]

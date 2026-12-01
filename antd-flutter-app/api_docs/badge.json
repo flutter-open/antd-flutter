@@ -1,0 +1,62 @@
+[
+  {
+    "property": "count",
+    "description": "徽标数字",
+    "type": "int?",
+    "defaultValue": null
+  },
+  {
+    "property": "dot",
+    "description": "是否只显示红点",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "overflowCount",
+    "description": "最大显示数字",
+    "type": "int",
+    "defaultValue": "99"
+  },
+  {
+    "property": "showZero",
+    "description": "为 0 时是否显示",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "offset",
+    "description": "徽标偏移",
+    "type": "List<double>?",
+    "defaultValue": null
+  },
+  {
+    "property": "color",
+    "description": "自定义徽标颜色",
+    "type": "Color?",
+    "defaultValue": null
+  },
+  {
+    "property": "status",
+    "description": "状态点模式",
+    "type": "AntBadgeStatus?",
+    "defaultValue": null
+  },
+  {
+    "property": "text",
+    "description": "状态点文字",
+    "type": "String?",
+    "defaultValue": null
+  },
+  {
+    "property": "child",
+    "description": "附着内容",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "size",
+    "description": "徽标高度",
+    "type": "double",
+    "defaultValue": "20"
+  }
+]

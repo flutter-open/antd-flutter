@@ -53,6 +53,16 @@ import 'alert/basic_alert_demo.dart' as demo_alert_basic;
 import 'alert/description_alert_demo.dart' as demo_alert_description;
 import 'alert/banner_alert_demo.dart' as demo_alert_banner;
 import 'alert/action_alert_demo.dart' as demo_alert_action;
+import 'badge/basic_badge_demo.dart' as demo_badge_basic;
+import 'badge/status_badge_demo.dart' as demo_badge_status;
+import 'badge/color_badge_demo.dart' as demo_badge_color;
+import 'avatar/basic_avatar_demo.dart' as demo_avatar_basic;
+import 'avatar/size_avatar_demo.dart' as demo_avatar_size;
+import 'avatar/shape_avatar_demo.dart' as demo_avatar_shape;
+import 'avatar/group_avatar_demo.dart' as demo_avatar_group;
+import 'progress/line_progress_demo.dart' as demo_progress_line;
+import 'progress/circle_progress_demo.dart' as demo_progress_circle;
+import 'progress/dynamic_progress_demo.dart' as demo_progress_dynamic;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -1371,6 +1381,316 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'bool',
         defaultValue: null,
         description: '是否显示边框',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'badge',
+    title: 'Badge',
+    subtitle: '徽标数',
+    category: '数据展示',
+    order: 120,
+    description: '图标右上角的圆形徽标数字。',
+    whenToUse: <String>[
+      '用于展示未读消息数量或状态提醒。',
+      '数量过多时可通过 overflowCount 折叠为 +N。',
+      '需要仅提示有新内容时可使用小红点。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '简单的徽标展示，可附着在图标、头像或文字上。',
+        assetPath: AntdDemoAssets.pathFor('badge', 'basic'),
+        builder: demo_badge_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'status',
+        title: '状态点',
+        description: '用不同颜色的状态点表示运行状态。',
+        assetPath: AntdDemoAssets.pathFor('badge', 'status'),
+        builder: demo_badge_status.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'color',
+        title: '自定义颜色',
+        description: '通过 color 自定义徽标背景色。',
+        assetPath: AntdDemoAssets.pathFor('badge', 'color'),
+        builder: demo_badge_color.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'count',
+        type: 'int?',
+        defaultValue: null,
+        description: '徽标数字',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'dot',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否只显示红点',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'overflowCount',
+        type: 'int',
+        defaultValue: null,
+        description: '最大显示数字',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showZero',
+        type: 'bool',
+        defaultValue: null,
+        description: '为 0 时是否显示',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'offset',
+        type: 'List<double>?',
+        defaultValue: null,
+        description: '徽标偏移',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'color',
+        type: 'Color?',
+        defaultValue: null,
+        description: '自定义徽标颜色',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'status',
+        type: 'AntBadgeStatus?',
+        defaultValue: null,
+        description: '状态点模式',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'text',
+        type: 'String?',
+        defaultValue: null,
+        description: '状态点文字',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '附着内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'double',
+        defaultValue: null,
+        description: '徽标高度',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'avatar',
+    title: 'Avatar',
+    subtitle: '头像',
+    category: '数据展示',
+    order: 130,
+    description: '用来代表用户或事物。',
+    whenToUse: <String>[
+      '需要展示用户或事物形象时使用。',
+      '支持文字、图标与图片三种内容形式。',
+      '多个用户可使用头像组折叠展示。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '支持文字、图标与图片三种内容形式。',
+        assetPath: AntdDemoAssets.pathFor('avatar', 'basic'),
+        builder: demo_avatar_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'size',
+        title: '尺寸',
+        description: '支持 large、standard、small 预设与自定义像素尺寸。',
+        assetPath: AntdDemoAssets.pathFor('avatar', 'size'),
+        builder: demo_avatar_size.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'shape',
+        title: '形状',
+        description: '支持圆形与方形两种头像形状。',
+        assetPath: AntdDemoAssets.pathFor('avatar', 'shape'),
+        builder: demo_avatar_shape.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'group',
+        title: '头像组',
+        description: '使用 AntAvatarGroup 展示一组头像，超出数量自动折叠。',
+        assetPath: AntdDemoAssets.pathFor('avatar', 'group'),
+        builder: demo_avatar_group.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'src',
+        type: 'String?',
+        defaultValue: null,
+        description: '图片地址',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'icon',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '图标内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'String?',
+        defaultValue: null,
+        description: '文字内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'shape',
+        type: 'AntAvatarShape',
+        defaultValue: null,
+        description: '形状',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'double?',
+        defaultValue: null,
+        description: '自定义尺寸',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'presetSize',
+        type: 'AntAvatarSize?',
+        defaultValue: null,
+        description: '预设尺寸',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'gap',
+        type: 'double',
+        defaultValue: null,
+        description: '文字与边缘间距',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'backgroundColor',
+        type: 'Color?',
+        defaultValue: null,
+        description: '背景色',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'progress',
+    title: 'Progress',
+    subtitle: '进度条',
+    category: '反馈',
+    order: 140,
+    description: '展示操作的当前进度。',
+    whenToUse: <String>[
+      '需要展示任务或操作的完成进度时使用。',
+      '支持线形与圆形两种展示形式。',
+      '可通过状态区分成功与异常。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'line',
+        title: '线形进度条',
+        description: '通过 percent 展示进度，支持成功与异常状态。',
+        assetPath: AntdDemoAssets.pathFor('progress', 'line'),
+        builder: demo_progress_line.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'circle',
+        title: '圆形进度条',
+        description: '设置 type 为 circle，展示环形进度。',
+        assetPath: AntdDemoAssets.pathFor('progress', 'circle'),
+        builder: demo_progress_circle.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'dynamic',
+        title: '动态进度',
+        description: '结合按钮控制进度变化。',
+        assetPath: AntdDemoAssets.pathFor('progress', 'dynamic'),
+        builder: demo_progress_dynamic.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'type',
+        type: 'AntProgressType',
+        defaultValue: null,
+        description: '进度条类型',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'percent',
+        type: 'double',
+        defaultValue: null,
+        description: '百分比 0~100',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'double?',
+        defaultValue: null,
+        description: '线宽或圆直径',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'strokeWidth',
+        type: 'double?',
+        defaultValue: null,
+        description: '圆弧粗细',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'strokeColor',
+        type: 'Color?',
+        defaultValue: null,
+        description: '进度颜色',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'trailColor',
+        type: 'Color?',
+        defaultValue: null,
+        description: '轨道颜色',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showInfo',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示百分比',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'status',
+        type: 'AntProgressStatus',
+        defaultValue: null,
+        description: '进度状态',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'format',
+        type: 'String Function(double)?',
+        defaultValue: null,
+        description: '百分比格式化',
         version: null,
       ),
     ],
