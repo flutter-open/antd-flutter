@@ -284,6 +284,72 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get themeEditorFocusOutline => '聚焦描边';
+
+  @override
+  String get designTitle => '设计指南';
+
+  @override
+  String get designNavPrinciples => '设计原则';
+
+  @override
+  String get designNavColor => '色彩';
+
+  @override
+  String get designNavTypography => '字体';
+
+  @override
+  String get designNavSpacing => '间距';
+
+  @override
+  String get designNavShadow => '阴影';
+
+  @override
+  String get designPrincipleNaturalTitle => '自然';
+
+  @override
+  String get designPrincipleNaturalDesc => '遵循用户直觉与真实世界的映射，让界面自然、可预期。';
+
+  @override
+  String get designPrincipleCertaintyTitle => '确定性';
+
+  @override
+  String get designPrincipleCertaintyDesc => '每个元素都有明确的目标与反馈，减少用户的猜测成本。';
+
+  @override
+  String get designPrincipleMeaningfulTitle => '意义感';
+
+  @override
+  String get designPrincipleMeaningfulDesc => '设计服务于业务目标，让用户感知到每一步操作的价值。';
+
+  @override
+  String get designPrincipleGrowthTitle => '成长性';
+
+  @override
+  String get designPrincipleGrowthDesc => '为扩展而设计，组件与规范随业务持续演进。';
+
+  @override
+  String get designColorBrand => '品牌色';
+
+  @override
+  String get designColorNeutral => '中性色';
+
+  @override
+  String get designColorCopied => '色值已复制';
+
+  @override
+  String get designBody => '正文';
+
+  @override
+  String get designSecondary => '辅助文字';
+
+  @override
+  String get designShadowCard => '卡片阴影';
+
+  @override
+  String get designShadowPrimary => '一级阴影';
+
+  @override
+  String get designShadowSecondary => '二级阴影';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -565,4 +631,70 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get themeEditorFocusOutline => '聚焦描邊';
+
+  @override
+  String get designTitle => '設計指南';
+
+  @override
+  String get designNavPrinciples => '設計原則';
+
+  @override
+  String get designNavColor => '色彩';
+
+  @override
+  String get designNavTypography => '字體';
+
+  @override
+  String get designNavSpacing => '間距';
+
+  @override
+  String get designNavShadow => '陰影';
+
+  @override
+  String get designPrincipleNaturalTitle => '自然';
+
+  @override
+  String get designPrincipleNaturalDesc => '遵循使用者直覺與真實世界的映射，讓介面自然、可預期。';
+
+  @override
+  String get designPrincipleCertaintyTitle => '確定性';
+
+  @override
+  String get designPrincipleCertaintyDesc => '每個元素都有明確的目標與回饋，減少使用者的猜測成本。';
+
+  @override
+  String get designPrincipleMeaningfulTitle => '意義感';
+
+  @override
+  String get designPrincipleMeaningfulDesc => '設計服務於業務目標，讓使用者感知到每一步操作的價值。';
+
+  @override
+  String get designPrincipleGrowthTitle => '成長性';
+
+  @override
+  String get designPrincipleGrowthDesc => '為擴展而設計，元件與規範隨業務持續演進。';
+
+  @override
+  String get designColorBrand => '品牌色';
+
+  @override
+  String get designColorNeutral => '中性色';
+
+  @override
+  String get designColorCopied => '色值已複製';
+
+  @override
+  String get designBody => '正文';
+
+  @override
+  String get designSecondary => '輔助文字';
+
+  @override
+  String get designShadowCard => '卡片陰影';
+
+  @override
+  String get designShadowPrimary => '一級陰影';
+
+  @override
+  String get designShadowSecondary => '二級陰影';
 }

@@ -295,4 +295,74 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeEditorFocusOutline => 'Focus Outline';
+
+  @override
+  String get designTitle => 'Design Guide';
+
+  @override
+  String get designNavPrinciples => 'Principles';
+
+  @override
+  String get designNavColor => 'Color';
+
+  @override
+  String get designNavTypography => 'Typography';
+
+  @override
+  String get designNavSpacing => 'Spacing';
+
+  @override
+  String get designNavShadow => 'Shadow';
+
+  @override
+  String get designPrincipleNaturalTitle => 'Natural';
+
+  @override
+  String get designPrincipleNaturalDesc =>
+      'Follow intuition and real-world mappings so the interface feels natural and predictable.';
+
+  @override
+  String get designPrincipleCertaintyTitle => 'Certainty';
+
+  @override
+  String get designPrincipleCertaintyDesc =>
+      'Every element has a clear purpose and feedback, reducing guesswork.';
+
+  @override
+  String get designPrincipleMeaningfulTitle => 'Meaningful';
+
+  @override
+  String get designPrincipleMeaningfulDesc =>
+      'Design serves business goals and makes the value of each action visible.';
+
+  @override
+  String get designPrincipleGrowthTitle => 'Growth';
+
+  @override
+  String get designPrincipleGrowthDesc =>
+      'Designed to extend; components and guidelines evolve with the product.';
+
+  @override
+  String get designColorBrand => 'Brand colors';
+
+  @override
+  String get designColorNeutral => 'Neutral colors';
+
+  @override
+  String get designColorCopied => 'Color copied';
+
+  @override
+  String get designBody => 'Body';
+
+  @override
+  String get designSecondary => 'Secondary';
+
+  @override
+  String get designShadowCard => 'Card shadow';
+
+  @override
+  String get designShadowPrimary => 'Primary shadow';
+
+  @override
+  String get designShadowSecondary => 'Secondary shadow';
 }

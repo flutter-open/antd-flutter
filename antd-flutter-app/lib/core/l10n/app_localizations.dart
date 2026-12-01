@@ -638,6 +638,138 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'聚焦描边'**
   String get themeEditorFocusOutline;
+
+  /// No description provided for @designTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'设计指南'**
+  String get designTitle;
+
+  /// No description provided for @designNavPrinciples.
+  ///
+  /// In zh, this message translates to:
+  /// **'设计原则'**
+  String get designNavPrinciples;
+
+  /// No description provided for @designNavColor.
+  ///
+  /// In zh, this message translates to:
+  /// **'色彩'**
+  String get designNavColor;
+
+  /// No description provided for @designNavTypography.
+  ///
+  /// In zh, this message translates to:
+  /// **'字体'**
+  String get designNavTypography;
+
+  /// No description provided for @designNavSpacing.
+  ///
+  /// In zh, this message translates to:
+  /// **'间距'**
+  String get designNavSpacing;
+
+  /// No description provided for @designNavShadow.
+  ///
+  /// In zh, this message translates to:
+  /// **'阴影'**
+  String get designNavShadow;
+
+  /// No description provided for @designPrincipleNaturalTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'自然'**
+  String get designPrincipleNaturalTitle;
+
+  /// No description provided for @designPrincipleNaturalDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'遵循用户直觉与真实世界的映射，让界面自然、可预期。'**
+  String get designPrincipleNaturalDesc;
+
+  /// No description provided for @designPrincipleCertaintyTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'确定性'**
+  String get designPrincipleCertaintyTitle;
+
+  /// No description provided for @designPrincipleCertaintyDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'每个元素都有明确的目标与反馈，减少用户的猜测成本。'**
+  String get designPrincipleCertaintyDesc;
+
+  /// No description provided for @designPrincipleMeaningfulTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'意义感'**
+  String get designPrincipleMeaningfulTitle;
+
+  /// No description provided for @designPrincipleMeaningfulDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'设计服务于业务目标，让用户感知到每一步操作的价值。'**
+  String get designPrincipleMeaningfulDesc;
+
+  /// No description provided for @designPrincipleGrowthTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'成长性'**
+  String get designPrincipleGrowthTitle;
+
+  /// No description provided for @designPrincipleGrowthDesc.
+  ///
+  /// In zh, this message translates to:
+  /// **'为扩展而设计，组件与规范随业务持续演进。'**
+  String get designPrincipleGrowthDesc;
+
+  /// No description provided for @designColorBrand.
+  ///
+  /// In zh, this message translates to:
+  /// **'品牌色'**
+  String get designColorBrand;
+
+  /// No description provided for @designColorNeutral.
+  ///
+  /// In zh, this message translates to:
+  /// **'中性色'**
+  String get designColorNeutral;
+
+  /// No description provided for @designColorCopied.
+  ///
+  /// In zh, this message translates to:
+  /// **'色值已复制'**
+  String get designColorCopied;
+
+  /// No description provided for @designBody.
+  ///
+  /// In zh, this message translates to:
+  /// **'正文'**
+  String get designBody;
+
+  /// No description provided for @designSecondary.
+  ///
+  /// In zh, this message translates to:
+  /// **'辅助文字'**
+  String get designSecondary;
+
+  /// No description provided for @designShadowCard.
+  ///
+  /// In zh, this message translates to:
+  /// **'卡片阴影'**
+  String get designShadowCard;
+
+  /// No description provided for @designShadowPrimary.
+  ///
+  /// In zh, this message translates to:
+  /// **'一级阴影'**
+  String get designShadowPrimary;
+
+  /// No description provided for @designShadowSecondary.
+  ///
+  /// In zh, this message translates to:
+  /// **'二级阴影'**
+  String get designShadowSecondary;
 }
 
 class _AppLocalizationsDelegate
