@@ -643,4 +643,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get upgradeInstall => 'Install update';
+
+  @override
+  String get deferredLoading => 'Loading page…';
+
+  @override
+  String get deferredFailed => 'Failed to load page';
+
+  @override
+  String get deferredFailedHint =>
+      'Check your network and try again, or refresh the page.';
+
+  @override
+  String get deferredRetry => 'Retry';
 }

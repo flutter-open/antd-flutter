@@ -283,5 +283,9 @@
       }
     }
   },
-  "upgradeInstall": "安装更新"
+  "upgradeInstall": "安装更新",
+  "deferredLoading": "页面加载中…",
+  "deferredFailed": "页面加载失败",
+  "deferredFailedHint": "请检查网络后重试，或刷新页面。",
+  "deferredRetry": "重试"
 }

@@ -619,6 +619,18 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get upgradeInstall => '安装更新';
+
+  @override
+  String get deferredLoading => '页面加载中…';
+
+  @override
+  String get deferredFailed => '页面加载失败';
+
+  @override
+  String get deferredFailedHint => '请检查网络后重试，或刷新页面。';
+
+  @override
+  String get deferredRetry => '重试';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -1235,4 +1247,16 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get upgradeInstall => '安裝更新';
+
+  @override
+  String get deferredLoading => '頁面載入中…';
+
+  @override
+  String get deferredFailed => '頁面載入失敗';
+
+  @override
+  String get deferredFailedHint => '請檢查網路後重試，或重新整理頁面。';
+
+  @override
+  String get deferredRetry => '重試';
 }

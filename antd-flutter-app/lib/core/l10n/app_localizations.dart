@@ -1280,6 +1280,30 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'安装更新'**
   String get upgradeInstall;
+
+  /// No description provided for @deferredLoading.
+  ///
+  /// In zh, this message translates to:
+  /// **'页面加载中…'**
+  String get deferredLoading;
+
+  /// No description provided for @deferredFailed.
+  ///
+  /// In zh, this message translates to:
+  /// **'页面加载失败'**
+  String get deferredFailed;
+
+  /// No description provided for @deferredFailedHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'请检查网络后重试，或刷新页面。'**
+  String get deferredFailedHint;
+
+  /// No description provided for @deferredRetry.
+  ///
+  /// In zh, this message translates to:
+  /// **'重试'**
+  String get deferredRetry;
 }
 
 class _AppLocalizationsDelegate

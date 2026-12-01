@@ -276,5 +276,9 @@
       }
     }
   },
-  "upgradeInstall": "安裝更新"
+  "upgradeInstall": "安裝更新",
+  "deferredLoading": "頁面載入中…",
+  "deferredFailed": "頁面載入失敗",
+  "deferredFailedHint": "請檢查網路後重試，或重新整理頁面。",
+  "deferredRetry": "重試"
 }
