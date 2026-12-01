@@ -74,5 +74,41 @@
       "需要设置元素之间的统一间距。",
       "需要在空间不足时自动换行。"
     ]
+  },
+  "grid": {
+    "title": "Grid",
+    "subtitle": "栅格",
+    "category": "布局",
+    "order": 70,
+    "description": "24 栅格系统。",
+    "whenToUse": [
+      "通过栅格系统快速构建响应式页面布局。",
+      "需要控制列宽、列偏移或区块间距时使用。",
+      "配合 AntRow 与 AntCol 组合使用。"
+    ]
+  },
+  "layout": {
+    "title": "Layout",
+    "subtitle": "布局",
+    "category": "布局",
+    "order": 80,
+    "description": "页面的整体结构。",
+    "whenToUse": [
+      "搭建包含顶部、侧边、内容与底部的页面框架。",
+      "需要可折叠的侧边导航时使用 AntLayoutSider。",
+      "内容区域需要自适应填充剩余空间时使用。"
+    ]
+  },
+  "card": {
+    "title": "Card",
+    "subtitle": "卡片",
+    "category": "数据展示",
+    "order": 90,
+    "description": "通用卡片容器。",
+    "whenToUse": [
+      "需要将信息分组展示时使用。",
+      "卡片可承载标题、额外操作、封面与底部操作。",
+      "列表、网格等场景可用卡片组织内容。"
+    ]
   }
 }

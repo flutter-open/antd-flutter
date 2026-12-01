@@ -71,6 +71,7 @@ class AntLayout extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final mainArea = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (header != null) header!,
         if (content != null)

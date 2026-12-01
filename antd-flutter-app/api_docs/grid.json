@@ -1,0 +1,56 @@
+[
+  {
+    "property": "align",
+    "description": "垂直对齐方式",
+    "type": "AntRowAlign",
+    "defaultValue": "top"
+  },
+  {
+    "property": "justify",
+    "description": "水平分布方式",
+    "type": "AntRowJustify",
+    "defaultValue": "start"
+  },
+  {
+    "property": "gutter",
+    "description": "水平间距",
+    "type": "double",
+    "defaultValue": "0"
+  },
+  {
+    "property": "verticalGutter",
+    "description": "垂直间距",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "wrap",
+    "description": "是否换行",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "children",
+    "description": "列元素",
+    "type": "List<Widget>",
+    "defaultValue": "const []"
+  },
+  {
+    "property": "span",
+    "description": "列占位（1-24）",
+    "type": "int?",
+    "defaultValue": null
+  },
+  {
+    "property": "offset",
+    "description": "列左侧偏移（0-24）",
+    "type": "int",
+    "defaultValue": "0"
+  },
+  {
+    "property": "flex",
+    "description": "弹性比例",
+    "type": "double?",
+    "defaultValue": null
+  }
+]

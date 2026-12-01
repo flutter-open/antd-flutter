@@ -1,0 +1,50 @@
+[
+  {
+    "property": "sider",
+    "description": "侧边栏",
+    "type": "AntLayoutSider?",
+    "defaultValue": null
+  },
+  {
+    "property": "header",
+    "description": "顶部区域",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "content",
+    "description": "内容区域",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "footer",
+    "description": "底部区域",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "collapsible",
+    "description": "侧边栏是否可折叠",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "defaultCollapsed",
+    "description": "默认是否折叠",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "width",
+    "description": "侧边栏展开宽度",
+    "type": "double",
+    "defaultValue": "200"
+  },
+  {
+    "property": "collapsedWidth",
+    "description": "侧边栏折叠宽度",
+    "type": "double",
+    "defaultValue": "80"
+  }
+]

@@ -36,6 +36,16 @@ import 'flex/basic_flex_demo.dart' as demo_flex_basic;
 import 'flex/align_flex_demo.dart' as demo_flex_align;
 import 'flex/gap_flex_demo.dart' as demo_flex_gap;
 import 'flex/wrap_flex_demo.dart' as demo_flex_wrap;
+import 'grid/basic_grid_demo.dart' as demo_grid_basic;
+import 'grid/offset_grid_demo.dart' as demo_grid_offset;
+import 'grid/gutter_grid_demo.dart' as demo_grid_gutter;
+import 'layout/basic_layout_demo.dart' as demo_layout_basic;
+import 'layout/sider_layout_demo.dart' as demo_layout_sider;
+import 'layout/collapsible_layout_demo.dart' as demo_layout_collapsible;
+import 'card/basic_card_demo.dart' as demo_card_basic;
+import 'card/hoverable_card_demo.dart' as demo_card_hoverable;
+import 'card/loading_card_demo.dart' as demo_card_loading;
+import 'card/actions_card_demo.dart' as demo_card_actions;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -821,6 +831,330 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'List<Widget>',
         defaultValue: null,
         description: '子元素',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'grid',
+    title: 'Grid',
+    subtitle: '栅格',
+    category: '布局',
+    order: 70,
+    description: '24 栅格系统。',
+    whenToUse: <String>[
+      '通过栅格系统快速构建响应式页面布局。',
+      '需要控制列宽、列偏移或区块间距时使用。',
+      '配合 AntRow 与 AntCol 组合使用。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '使用 24 栅格系统，通过 span 设置列宽。',
+        assetPath: AntdDemoAssets.pathFor('grid', 'basic'),
+        builder: demo_grid_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'offset',
+        title: '左右偏移',
+        description: '通过 offset 设置列左侧的偏移量。',
+        assetPath: AntdDemoAssets.pathFor('grid', 'offset'),
+        builder: demo_grid_offset.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'gutter',
+        title: '区块间隔',
+        description: '通过 gutter 设置列之间的水平间距，verticalGutter 设置换行后的垂直间距。',
+        assetPath: AntdDemoAssets.pathFor('grid', 'gutter'),
+        builder: demo_grid_gutter.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'align',
+        type: 'AntRowAlign',
+        defaultValue: null,
+        description: '垂直对齐方式',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'justify',
+        type: 'AntRowJustify',
+        defaultValue: null,
+        description: '水平分布方式',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'gutter',
+        type: 'double',
+        defaultValue: null,
+        description: '水平间距',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'verticalGutter',
+        type: 'double?',
+        defaultValue: null,
+        description: '垂直间距',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'wrap',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否换行',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'children',
+        type: 'List<Widget>',
+        defaultValue: null,
+        description: '列元素',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'span',
+        type: 'int?',
+        defaultValue: null,
+        description: '列占位（1-24）',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'offset',
+        type: 'int',
+        defaultValue: null,
+        description: '列左侧偏移（0-24）',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'flex',
+        type: 'double?',
+        defaultValue: null,
+        description: '弹性比例',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'layout',
+    title: 'Layout',
+    subtitle: '布局',
+    category: '布局',
+    order: 80,
+    description: '页面的整体结构。',
+    whenToUse: <String>[
+      '搭建包含顶部、侧边、内容与底部的页面框架。',
+      '需要可折叠的侧边导航时使用 AntLayoutSider。',
+      '内容区域需要自适应填充剩余空间时使用。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本结构',
+        description: '典型的页面结构：顶部、内容、底部。',
+        assetPath: AntdDemoAssets.pathFor('layout', 'basic'),
+        builder: demo_layout_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'sider',
+        title: '侧边布局',
+        description: '左侧为侧边栏，右侧为顶部、内容与底部。',
+        assetPath: AntdDemoAssets.pathFor('layout', 'sider'),
+        builder: demo_layout_sider.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'collapsible',
+        title: '可折叠侧边栏',
+        description: '设置 collapsible 后侧边栏底部出现折叠触发器。',
+        assetPath: AntdDemoAssets.pathFor('layout', 'collapsible'),
+        builder: demo_layout_collapsible.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'sider',
+        type: 'AntLayoutSider?',
+        defaultValue: null,
+        description: '侧边栏',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'header',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '顶部区域',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'content',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '内容区域',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'footer',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '底部区域',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'collapsible',
+        type: 'bool',
+        defaultValue: null,
+        description: '侧边栏是否可折叠',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultCollapsed',
+        type: 'bool',
+        defaultValue: null,
+        description: '默认是否折叠',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'width',
+        type: 'double',
+        defaultValue: null,
+        description: '侧边栏展开宽度',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'collapsedWidth',
+        type: 'double',
+        defaultValue: null,
+        description: '侧边栏折叠宽度',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'card',
+    title: 'Card',
+    subtitle: '卡片',
+    category: '数据展示',
+    order: 90,
+    description: '通用卡片容器。',
+    whenToUse: <String>[
+      '需要将信息分组展示时使用。',
+      '卡片可承载标题、额外操作、封面与底部操作。',
+      '列表、网格等场景可用卡片组织内容。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '包含标题、额外操作和内容的卡片。',
+        assetPath: AntdDemoAssets.pathFor('card', 'basic'),
+        builder: demo_card_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'hoverable',
+        title: '悬浮卡片',
+        description: '设置 hoverable 后鼠标悬浮时阴影加深。',
+        assetPath: AntdDemoAssets.pathFor('card', 'hoverable'),
+        builder: demo_card_hoverable.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'loading',
+        title: '加载中',
+        description: '设置 loading 展示骨架占位，数据返回后自动切换。',
+        assetPath: AntdDemoAssets.pathFor('card', 'loading'),
+        builder: demo_card_loading.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'actions',
+        title: '操作栏',
+        description: '通过 actions 与 actionBuilder 自定义底部操作区。',
+        assetPath: AntdDemoAssets.pathFor('card', 'actions'),
+        builder: demo_card_actions.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '卡片标题',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'extra',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '右上角操作区',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget',
+        defaultValue: null,
+        description: '卡片内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'cover',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '封面内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'coverHeight',
+        type: 'double?',
+        defaultValue: null,
+        description: '封面高度',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'actions',
+        type: 'List<T>?',
+        defaultValue: null,
+        description: '底部操作列表',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'actionBuilder',
+        type: 'AntCardActionBuilder<T>?',
+        defaultValue: null,
+        description: '操作项构建器',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'bordered',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示边框',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'hoverable',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可悬浮',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'AntCardSize',
+        defaultValue: null,
+        description: '卡片尺寸',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'loading',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否加载中',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onTap',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '点击回调',
         version: null,
       ),
     ],

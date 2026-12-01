@@ -1,0 +1,44 @@
+# 本地开发：强制使用仓库内 packages/ 下的子包，避免解析 pub.dev 上的发布版本。
+dependency_overrides:
+  antd_calendar:
+    path: ../packages/antd_calendar
+  antd_carousel:
+    path: ../packages/antd_carousel
+  antd_color:
+    path: ../packages/antd_color
+  antd_floating:
+    path: ../packages/antd_floating
+  antd_flutter_ui:
+    path: ../packages/antd_flutter_ui
+  antd_form:
+    path: ../packages/antd_form
+  antd_icons_flutter:
+    path: ../packages/antd_icons_flutter
+  antd_image_viewer:
+    path: ../packages/antd_image_viewer
+  antd_keyboard:
+    path: ../packages/antd_keyboard
+  antd_masonry:
+    path: ../packages/antd_masonry
+  antd_picker:
+    path: ../packages/antd_picker
+  antd_qrcode:
+    path: ../packages/antd_qrcode
+  antd_refresh:
+    path: ../packages/antd_refresh
+  antd_splitter:
+    path: ../packages/antd_splitter
+  antd_swipe_action:
+    path: ../packages/antd_swipe_action
+  antd_table:
+    path: ../packages/antd_table
+  antd_theme:
+    path: ../packages/antd_theme
+  antd_tokens:
+    path: ../packages/antd_tokens
+  antd_transfer:
+    path: ../packages/antd_transfer
+  antd_tree:
+    path: ../packages/antd_tree
+  antd_upload:
+    path: ../packages/antd_upload

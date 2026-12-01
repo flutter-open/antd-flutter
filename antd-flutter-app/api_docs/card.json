@@ -1,0 +1,74 @@
+[
+  {
+    "property": "title",
+    "description": "卡片标题",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "extra",
+    "description": "右上角操作区",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "child",
+    "description": "卡片内容",
+    "type": "Widget",
+    "defaultValue": "required"
+  },
+  {
+    "property": "cover",
+    "description": "封面内容",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "coverHeight",
+    "description": "封面高度",
+    "type": "double?",
+    "defaultValue": null
+  },
+  {
+    "property": "actions",
+    "description": "底部操作列表",
+    "type": "List<T>?",
+    "defaultValue": null
+  },
+  {
+    "property": "actionBuilder",
+    "description": "操作项构建器",
+    "type": "AntCardActionBuilder<T>?",
+    "defaultValue": null
+  },
+  {
+    "property": "bordered",
+    "description": "是否显示边框",
+    "type": "bool",
+    "defaultValue": "true"
+  },
+  {
+    "property": "hoverable",
+    "description": "是否可悬浮",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "size",
+    "description": "卡片尺寸",
+    "type": "AntCardSize",
+    "defaultValue": "standard"
+  },
+  {
+    "property": "loading",
+    "description": "是否加载中",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "onTap",
+    "description": "点击回调",
+    "type": "VoidCallback?",
+    "defaultValue": null
+  }
+]
