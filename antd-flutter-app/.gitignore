@@ -46,3 +46,10 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Android signing secrets
+android/key.properties
+android/app/keystore/
+
+# Icon generation intermediates
+assets/icon/_*.png
