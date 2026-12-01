@@ -111,5 +111,103 @@
   "designSecondary": "Secondary",
   "designShadowCard": "Card shadow",
   "designShadowPrimary": "Primary shadow",
-  "designShadowSecondary": "Secondary shadow"
+  "designShadowSecondary": "Secondary shadow",
+  "issueTitle": "Feedback",
+  "issueSubtitle": "Report component issues and suggestions on GitHub. Maintainers will follow up after submission.",
+  "issueCreate": "New issue",
+  "issueFilterAll": "All components",
+  "issueCountsLoading": "Counting…",
+  "issueCountsFailed": "Count failed",
+  "issueCounts": "{open} open · {closed} closed",
+  "@issueCounts": {
+    "description": "",
+    "placeholders": {
+      "open": {
+        "type": "int"
+      },
+      "closed": {
+        "type": "int"
+      }
+    }
+  },
+  "issueRefresh": "Refresh",
+  "issueOpen": "Open",
+  "issueClosed": "Closed",
+  "issueMeta": "{user} · {date} · {comments} comments",
+  "@issueMeta": {
+    "description": "",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "comments": {
+        "type": "int"
+      }
+    }
+  },
+  "issueEmpty": "No issues yet",
+  "issueLoadFailed": "Failed to load issues",
+  "issueRetry": "Retry",
+  "issueErrorUnauthorized": "Authentication failed. Check that your GitHub token is valid.",
+  "issueErrorRateLimited": "Too many requests. Please try again later.",
+  "issueErrorNetwork": "Network error. Check your connection and retry.",
+  "issueTokenTitle": "Set GitHub token",
+  "issueTokenHint": "The personal access token is stored only in this device’s secure storage and is used to create issues.",
+  "issueTokenPlaceholder": "ghp_xxx",
+  "issueTokenScopeHint": "Requires the public_repo scope to create issues in a public repository.",
+  "issueTokenSave": "Save",
+  "issueTokenRequired": "A token is required to create an issue.",
+  "issueDetailMeta": "Opened by {user} on {date} · {comments} comments",
+  "@issueDetailMeta": {
+    "description": "",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "comments": {
+        "type": "int"
+      }
+    }
+  },
+  "issueOpenInGithub": "Open on GitHub",
+  "issueBodyTitle": "Description",
+  "issueBodyEmpty": "No description provided",
+  "issueCommentsTitle": "Comments ({count})",
+  "@issueCommentsTitle": {
+    "description": "",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "issueCommentsEmpty": "No comments yet",
+  "issueTitlePreview": "[{component}] {summary}",
+  "@issueTitlePreview": {
+    "description": "",
+    "placeholders": {
+      "component": {
+        "type": "String"
+      },
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "issueTitlePreviewEmpty": "Select a component and enter a title",
+  "issueFormComponent": "Component",
+  "issueFormTitle": "Title",
+  "issueFormTitleHint": "Briefly describe the problem",
+  "issueFormBody": "Details",
+  "issueFormBodyHint": "Steps to reproduce, expected result, actual result.",
+  "issueFormLabelHint": "Labels comp:<component> and type:bug are added automatically.",
+  "issueFormRequired": "Please complete all fields.",
+  "issueCancel": "Cancel",
+  "issueSubmit": "Submit"
 }

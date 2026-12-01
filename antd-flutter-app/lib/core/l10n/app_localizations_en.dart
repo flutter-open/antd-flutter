@@ -365,4 +365,142 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get designShadowSecondary => 'Secondary shadow';
+
+  @override
+  String get issueTitle => 'Feedback';
+
+  @override
+  String get issueSubtitle =>
+      'Report component issues and suggestions on GitHub. Maintainers will follow up after submission.';
+
+  @override
+  String get issueCreate => 'New issue';
+
+  @override
+  String get issueFilterAll => 'All components';
+
+  @override
+  String get issueCountsLoading => 'Counting…';
+
+  @override
+  String get issueCountsFailed => 'Count failed';
+
+  @override
+  String issueCounts(int open, int closed) {
+    return '$open open · $closed closed';
+  }
+
+  @override
+  String get issueRefresh => 'Refresh';
+
+  @override
+  String get issueOpen => 'Open';
+
+  @override
+  String get issueClosed => 'Closed';
+
+  @override
+  String issueMeta(String user, String date, int comments) {
+    return '$user · $date · $comments comments';
+  }
+
+  @override
+  String get issueEmpty => 'No issues yet';
+
+  @override
+  String get issueLoadFailed => 'Failed to load issues';
+
+  @override
+  String get issueRetry => 'Retry';
+
+  @override
+  String get issueErrorUnauthorized =>
+      'Authentication failed. Check that your GitHub token is valid.';
+
+  @override
+  String get issueErrorRateLimited =>
+      'Too many requests. Please try again later.';
+
+  @override
+  String get issueErrorNetwork =>
+      'Network error. Check your connection and retry.';
+
+  @override
+  String get issueTokenTitle => 'Set GitHub token';
+
+  @override
+  String get issueTokenHint =>
+      'The personal access token is stored only in this device’s secure storage and is used to create issues.';
+
+  @override
+  String get issueTokenPlaceholder => 'ghp_xxx';
+
+  @override
+  String get issueTokenScopeHint =>
+      'Requires the public_repo scope to create issues in a public repository.';
+
+  @override
+  String get issueTokenSave => 'Save';
+
+  @override
+  String get issueTokenRequired => 'A token is required to create an issue.';
+
+  @override
+  String issueDetailMeta(String user, String date, int comments) {
+    return 'Opened by $user on $date · $comments comments';
+  }
+
+  @override
+  String get issueOpenInGithub => 'Open on GitHub';
+
+  @override
+  String get issueBodyTitle => 'Description';
+
+  @override
+  String get issueBodyEmpty => 'No description provided';
+
+  @override
+  String issueCommentsTitle(int count) {
+    return 'Comments ($count)';
+  }
+
+  @override
+  String get issueCommentsEmpty => 'No comments yet';
+
+  @override
+  String issueTitlePreview(String component, String summary) {
+    return '[$component] $summary';
+  }
+
+  @override
+  String get issueTitlePreviewEmpty => 'Select a component and enter a title';
+
+  @override
+  String get issueFormComponent => 'Component';
+
+  @override
+  String get issueFormTitle => 'Title';
+
+  @override
+  String get issueFormTitleHint => 'Briefly describe the problem';
+
+  @override
+  String get issueFormBody => 'Details';
+
+  @override
+  String get issueFormBodyHint =>
+      'Steps to reproduce, expected result, actual result.';
+
+  @override
+  String get issueFormLabelHint =>
+      'Labels comp:<component> and type:bug are added automatically.';
+
+  @override
+  String get issueFormRequired => 'Please complete all fields.';
+
+  @override
+  String get issueCancel => 'Cancel';
+
+  @override
+  String get issueSubmit => 'Submit';
 }

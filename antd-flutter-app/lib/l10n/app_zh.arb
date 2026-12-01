@@ -118,5 +118,103 @@
   "designSecondary": "辅助文字",
   "designShadowCard": "卡片阴影",
   "designShadowPrimary": "一级阴影",
-  "designShadowSecondary": "二级阴影"
+  "designShadowSecondary": "二级阴影",
+  "issueTitle": "问题反馈",
+  "issueSubtitle": "在 GitHub 上反馈组件问题与建议，提交后由维护者跟进。",
+  "issueCreate": "提交 Issue",
+  "issueFilterAll": "全部组件",
+  "issueCountsLoading": "统计中…",
+  "issueCountsFailed": "统计失败",
+  "issueCounts": "共 {open} 个待处理 · {closed} 个已关闭",
+  "@issueCounts": {
+    "description": "",
+    "placeholders": {
+      "open": {
+        "type": "int"
+      },
+      "closed": {
+        "type": "int"
+      }
+    }
+  },
+  "issueRefresh": "刷新",
+  "issueOpen": "待处理",
+  "issueClosed": "已关闭",
+  "issueMeta": "{user} · {date} · {comments} 条评论",
+  "@issueMeta": {
+    "description": "",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "comments": {
+        "type": "int"
+      }
+    }
+  },
+  "issueEmpty": "暂无 Issue",
+  "issueLoadFailed": "Issue 加载失败",
+  "issueRetry": "重试",
+  "issueErrorUnauthorized": "认证失败，请检查 GitHub Token 是否有效。",
+  "issueErrorRateLimited": "请求过于频繁，请稍后再试。",
+  "issueErrorNetwork": "网络异常，请检查连接后重试。",
+  "issueTokenTitle": "设置 GitHub Token",
+  "issueTokenHint": "Personal Access Token 仅保存在本机安全存储，用于创建 Issue。",
+  "issueTokenPlaceholder": "ghp_xxx",
+  "issueTokenScopeHint": "需要 public_repo 权限（公开仓库可提交 Issue）。",
+  "issueTokenSave": "保存",
+  "issueTokenRequired": "创建 Issue 需要先设置 Token。",
+  "issueDetailMeta": "{user} 创建于 {date} · {comments} 条评论",
+  "@issueDetailMeta": {
+    "description": "",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "comments": {
+        "type": "int"
+      }
+    }
+  },
+  "issueOpenInGithub": "在 GitHub 打开",
+  "issueBodyTitle": "问题描述",
+  "issueBodyEmpty": "未提供描述",
+  "issueCommentsTitle": "评论（{count}）",
+  "@issueCommentsTitle": {
+    "description": "",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "issueCommentsEmpty": "暂无评论",
+  "issueTitlePreview": "[{component}] {summary}",
+  "@issueTitlePreview": {
+    "description": "",
+    "placeholders": {
+      "component": {
+        "type": "String"
+      },
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "issueTitlePreviewEmpty": "请选择组件并填写标题",
+  "issueFormComponent": "所属组件",
+  "issueFormTitle": "问题标题",
+  "issueFormTitleHint": "简要描述问题",
+  "issueFormBody": "问题详情",
+  "issueFormBodyHint": "复现步骤、期望结果、实际结果。",
+  "issueFormLabelHint": "将自动附加 comp:<组件> 与 type:bug 标签。",
+  "issueFormRequired": "请填写完整信息。",
+  "issueCancel": "取消",
+  "issueSubmit": "提交"
 }

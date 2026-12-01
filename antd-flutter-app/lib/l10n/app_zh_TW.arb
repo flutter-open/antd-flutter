@@ -111,5 +111,103 @@
   "designSecondary": "輔助文字",
   "designShadowCard": "卡片陰影",
   "designShadowPrimary": "一級陰影",
-  "designShadowSecondary": "二級陰影"
+  "designShadowSecondary": "二級陰影",
+  "issueTitle": "問題回饋",
+  "issueSubtitle": "在 GitHub 上回饋元件問題與建議，提交後由維護者跟進。",
+  "issueCreate": "提交 Issue",
+  "issueFilterAll": "全部元件",
+  "issueCountsLoading": "統計中…",
+  "issueCountsFailed": "統計失敗",
+  "issueCounts": "共 {open} 個待處理 · {closed} 個已關閉",
+  "@issueCounts": {
+    "description": "",
+    "placeholders": {
+      "open": {
+        "type": "int"
+      },
+      "closed": {
+        "type": "int"
+      }
+    }
+  },
+  "issueRefresh": "重新整理",
+  "issueOpen": "待處理",
+  "issueClosed": "已關閉",
+  "issueMeta": "{user} · {date} · {comments} 則留言",
+  "@issueMeta": {
+    "description": "",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "comments": {
+        "type": "int"
+      }
+    }
+  },
+  "issueEmpty": "暫無 Issue",
+  "issueLoadFailed": "Issue 載入失敗",
+  "issueRetry": "重試",
+  "issueErrorUnauthorized": "驗證失敗，請檢查 GitHub Token 是否有效。",
+  "issueErrorRateLimited": "請求過於頻繁，請稍後再試。",
+  "issueErrorNetwork": "網路異常，請檢查連線後重試。",
+  "issueTokenTitle": "設定 GitHub Token",
+  "issueTokenHint": "Personal Access Token 僅儲存在本機安全儲存，用於建立 Issue。",
+  "issueTokenPlaceholder": "ghp_xxx",
+  "issueTokenScopeHint": "需要 public_repo 權限（公開倉庫可提交 Issue）。",
+  "issueTokenSave": "儲存",
+  "issueTokenRequired": "建立 Issue 需要先設定 Token。",
+  "issueDetailMeta": "{user} 建立於 {date} · {comments} 則留言",
+  "@issueDetailMeta": {
+    "description": "",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "comments": {
+        "type": "int"
+      }
+    }
+  },
+  "issueOpenInGithub": "在 GitHub 開啟",
+  "issueBodyTitle": "問題描述",
+  "issueBodyEmpty": "未提供描述",
+  "issueCommentsTitle": "留言（{count}）",
+  "@issueCommentsTitle": {
+    "description": "",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "issueCommentsEmpty": "暫無留言",
+  "issueTitlePreview": "[{component}] {summary}",
+  "@issueTitlePreview": {
+    "description": "",
+    "placeholders": {
+      "component": {
+        "type": "String"
+      },
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "issueTitlePreviewEmpty": "請選擇元件並填寫標題",
+  "issueFormComponent": "所屬元件",
+  "issueFormTitle": "問題標題",
+  "issueFormTitleHint": "簡要描述問題",
+  "issueFormBody": "問題詳情",
+  "issueFormBodyHint": "重現步驟、預期結果、實際結果。",
+  "issueFormLabelHint": "將自動附加 comp:<元件> 與 type:bug 標籤。",
+  "issueFormRequired": "請填寫完整資訊。",
+  "issueCancel": "取消",
+  "issueSubmit": "提交"
 }

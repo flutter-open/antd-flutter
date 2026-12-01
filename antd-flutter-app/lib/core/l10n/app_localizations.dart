@@ -770,6 +770,246 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'二级阴影'**
   String get designShadowSecondary;
+
+  /// No description provided for @issueTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'问题反馈'**
+  String get issueTitle;
+
+  /// No description provided for @issueSubtitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'在 GitHub 上反馈组件问题与建议，提交后由维护者跟进。'**
+  String get issueSubtitle;
+
+  /// No description provided for @issueCreate.
+  ///
+  /// In zh, this message translates to:
+  /// **'提交 Issue'**
+  String get issueCreate;
+
+  /// No description provided for @issueFilterAll.
+  ///
+  /// In zh, this message translates to:
+  /// **'全部组件'**
+  String get issueFilterAll;
+
+  /// No description provided for @issueCountsLoading.
+  ///
+  /// In zh, this message translates to:
+  /// **'统计中…'**
+  String get issueCountsLoading;
+
+  /// No description provided for @issueCountsFailed.
+  ///
+  /// In zh, this message translates to:
+  /// **'统计失败'**
+  String get issueCountsFailed;
+
+  ///
+  ///
+  /// In zh, this message translates to:
+  /// **'共 {open} 个待处理 · {closed} 个已关闭'**
+  String issueCounts(int open, int closed);
+
+  /// No description provided for @issueRefresh.
+  ///
+  /// In zh, this message translates to:
+  /// **'刷新'**
+  String get issueRefresh;
+
+  /// No description provided for @issueOpen.
+  ///
+  /// In zh, this message translates to:
+  /// **'待处理'**
+  String get issueOpen;
+
+  /// No description provided for @issueClosed.
+  ///
+  /// In zh, this message translates to:
+  /// **'已关闭'**
+  String get issueClosed;
+
+  ///
+  ///
+  /// In zh, this message translates to:
+  /// **'{user} · {date} · {comments} 条评论'**
+  String issueMeta(String user, String date, int comments);
+
+  /// No description provided for @issueEmpty.
+  ///
+  /// In zh, this message translates to:
+  /// **'暂无 Issue'**
+  String get issueEmpty;
+
+  /// No description provided for @issueLoadFailed.
+  ///
+  /// In zh, this message translates to:
+  /// **'Issue 加载失败'**
+  String get issueLoadFailed;
+
+  /// No description provided for @issueRetry.
+  ///
+  /// In zh, this message translates to:
+  /// **'重试'**
+  String get issueRetry;
+
+  /// No description provided for @issueErrorUnauthorized.
+  ///
+  /// In zh, this message translates to:
+  /// **'认证失败，请检查 GitHub Token 是否有效。'**
+  String get issueErrorUnauthorized;
+
+  /// No description provided for @issueErrorRateLimited.
+  ///
+  /// In zh, this message translates to:
+  /// **'请求过于频繁，请稍后再试。'**
+  String get issueErrorRateLimited;
+
+  /// No description provided for @issueErrorNetwork.
+  ///
+  /// In zh, this message translates to:
+  /// **'网络异常，请检查连接后重试。'**
+  String get issueErrorNetwork;
+
+  /// No description provided for @issueTokenTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'设置 GitHub Token'**
+  String get issueTokenTitle;
+
+  /// No description provided for @issueTokenHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'Personal Access Token 仅保存在本机安全存储，用于创建 Issue。'**
+  String get issueTokenHint;
+
+  /// No description provided for @issueTokenPlaceholder.
+  ///
+  /// In zh, this message translates to:
+  /// **'ghp_xxx'**
+  String get issueTokenPlaceholder;
+
+  /// No description provided for @issueTokenScopeHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'需要 public_repo 权限（公开仓库可提交 Issue）。'**
+  String get issueTokenScopeHint;
+
+  /// No description provided for @issueTokenSave.
+  ///
+  /// In zh, this message translates to:
+  /// **'保存'**
+  String get issueTokenSave;
+
+  /// No description provided for @issueTokenRequired.
+  ///
+  /// In zh, this message translates to:
+  /// **'创建 Issue 需要先设置 Token。'**
+  String get issueTokenRequired;
+
+  ///
+  ///
+  /// In zh, this message translates to:
+  /// **'{user} 创建于 {date} · {comments} 条评论'**
+  String issueDetailMeta(String user, String date, int comments);
+
+  /// No description provided for @issueOpenInGithub.
+  ///
+  /// In zh, this message translates to:
+  /// **'在 GitHub 打开'**
+  String get issueOpenInGithub;
+
+  /// No description provided for @issueBodyTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'问题描述'**
+  String get issueBodyTitle;
+
+  /// No description provided for @issueBodyEmpty.
+  ///
+  /// In zh, this message translates to:
+  /// **'未提供描述'**
+  String get issueBodyEmpty;
+
+  ///
+  ///
+  /// In zh, this message translates to:
+  /// **'评论（{count}）'**
+  String issueCommentsTitle(int count);
+
+  /// No description provided for @issueCommentsEmpty.
+  ///
+  /// In zh, this message translates to:
+  /// **'暂无评论'**
+  String get issueCommentsEmpty;
+
+  ///
+  ///
+  /// In zh, this message translates to:
+  /// **'[{component}] {summary}'**
+  String issueTitlePreview(String component, String summary);
+
+  /// No description provided for @issueTitlePreviewEmpty.
+  ///
+  /// In zh, this message translates to:
+  /// **'请选择组件并填写标题'**
+  String get issueTitlePreviewEmpty;
+
+  /// No description provided for @issueFormComponent.
+  ///
+  /// In zh, this message translates to:
+  /// **'所属组件'**
+  String get issueFormComponent;
+
+  /// No description provided for @issueFormTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'问题标题'**
+  String get issueFormTitle;
+
+  /// No description provided for @issueFormTitleHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'简要描述问题'**
+  String get issueFormTitleHint;
+
+  /// No description provided for @issueFormBody.
+  ///
+  /// In zh, this message translates to:
+  /// **'问题详情'**
+  String get issueFormBody;
+
+  /// No description provided for @issueFormBodyHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'复现步骤、期望结果、实际结果。'**
+  String get issueFormBodyHint;
+
+  /// No description provided for @issueFormLabelHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'将自动附加 comp:<组件> 与 type:bug 标签。'**
+  String get issueFormLabelHint;
+
+  /// No description provided for @issueFormRequired.
+  ///
+  /// In zh, this message translates to:
+  /// **'请填写完整信息。'**
+  String get issueFormRequired;
+
+  /// No description provided for @issueCancel.
+  ///
+  /// In zh, this message translates to:
+  /// **'取消'**
+  String get issueCancel;
+
+  /// No description provided for @issueSubmit.
+  ///
+  /// In zh, this message translates to:
+  /// **'提交'**
+  String get issueSubmit;
 }
 
 class _AppLocalizationsDelegate

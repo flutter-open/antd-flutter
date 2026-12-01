@@ -1,0 +1,51 @@
+name: 组件需求
+description: 建议新增组件或增强现有组件能力
+title: "[需求] "
+labels: ["type:feature"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: 相关组件
+      options:
+        - Button
+        - Input
+        - InputNumber
+        - Select
+        - Checkbox
+        - Radio
+        - Switch
+        - Slider
+        - Card
+        - List
+        - Table
+        - Tabs
+        - Modal
+        - Drawer
+        - Message
+        - Notification
+        - Theme
+        - 新组件
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 描述业务场景与要解决的问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的 API / 交互
+      description: 可参考 ant.design 的对应能力
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案
+    validations:
+      required: false

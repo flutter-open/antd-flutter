@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 在线文档与组件示例
+    url: https://flutter-open.github.io/antd-flutter/app/
+    about: 查看组件演示、主题编辑器与设计指南
+  - name: antd_flutter_plus 源码
+    url: https://github.com/flutter-open/antd-flutter
+    about: 查看组件实现与提交记录

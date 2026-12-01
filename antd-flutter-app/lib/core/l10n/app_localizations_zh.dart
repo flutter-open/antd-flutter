@@ -350,6 +350,136 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get designShadowSecondary => '二级阴影';
+
+  @override
+  String get issueTitle => '问题反馈';
+
+  @override
+  String get issueSubtitle => '在 GitHub 上反馈组件问题与建议，提交后由维护者跟进。';
+
+  @override
+  String get issueCreate => '提交 Issue';
+
+  @override
+  String get issueFilterAll => '全部组件';
+
+  @override
+  String get issueCountsLoading => '统计中…';
+
+  @override
+  String get issueCountsFailed => '统计失败';
+
+  @override
+  String issueCounts(int open, int closed) {
+    return '共 $open 个待处理 · $closed 个已关闭';
+  }
+
+  @override
+  String get issueRefresh => '刷新';
+
+  @override
+  String get issueOpen => '待处理';
+
+  @override
+  String get issueClosed => '已关闭';
+
+  @override
+  String issueMeta(String user, String date, int comments) {
+    return '$user · $date · $comments 条评论';
+  }
+
+  @override
+  String get issueEmpty => '暂无 Issue';
+
+  @override
+  String get issueLoadFailed => 'Issue 加载失败';
+
+  @override
+  String get issueRetry => '重试';
+
+  @override
+  String get issueErrorUnauthorized => '认证失败，请检查 GitHub Token 是否有效。';
+
+  @override
+  String get issueErrorRateLimited => '请求过于频繁，请稍后再试。';
+
+  @override
+  String get issueErrorNetwork => '网络异常，请检查连接后重试。';
+
+  @override
+  String get issueTokenTitle => '设置 GitHub Token';
+
+  @override
+  String get issueTokenHint => 'Personal Access Token 仅保存在本机安全存储，用于创建 Issue。';
+
+  @override
+  String get issueTokenPlaceholder => 'ghp_xxx';
+
+  @override
+  String get issueTokenScopeHint => '需要 public_repo 权限（公开仓库可提交 Issue）。';
+
+  @override
+  String get issueTokenSave => '保存';
+
+  @override
+  String get issueTokenRequired => '创建 Issue 需要先设置 Token。';
+
+  @override
+  String issueDetailMeta(String user, String date, int comments) {
+    return '$user 创建于 $date · $comments 条评论';
+  }
+
+  @override
+  String get issueOpenInGithub => '在 GitHub 打开';
+
+  @override
+  String get issueBodyTitle => '问题描述';
+
+  @override
+  String get issueBodyEmpty => '未提供描述';
+
+  @override
+  String issueCommentsTitle(int count) {
+    return '评论（$count）';
+  }
+
+  @override
+  String get issueCommentsEmpty => '暂无评论';
+
+  @override
+  String issueTitlePreview(String component, String summary) {
+    return '[$component] $summary';
+  }
+
+  @override
+  String get issueTitlePreviewEmpty => '请选择组件并填写标题';
+
+  @override
+  String get issueFormComponent => '所属组件';
+
+  @override
+  String get issueFormTitle => '问题标题';
+
+  @override
+  String get issueFormTitleHint => '简要描述问题';
+
+  @override
+  String get issueFormBody => '问题详情';
+
+  @override
+  String get issueFormBodyHint => '复现步骤、期望结果、实际结果。';
+
+  @override
+  String get issueFormLabelHint => '将自动附加 comp:<组件> 与 type:bug 标签。';
+
+  @override
+  String get issueFormRequired => '请填写完整信息。';
+
+  @override
+  String get issueCancel => '取消';
+
+  @override
+  String get issueSubmit => '提交';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -697,4 +827,134 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get designShadowSecondary => '二級陰影';
+
+  @override
+  String get issueTitle => '問題回饋';
+
+  @override
+  String get issueSubtitle => '在 GitHub 上回饋元件問題與建議，提交後由維護者跟進。';
+
+  @override
+  String get issueCreate => '提交 Issue';
+
+  @override
+  String get issueFilterAll => '全部元件';
+
+  @override
+  String get issueCountsLoading => '統計中…';
+
+  @override
+  String get issueCountsFailed => '統計失敗';
+
+  @override
+  String issueCounts(int open, int closed) {
+    return '共 $open 個待處理 · $closed 個已關閉';
+  }
+
+  @override
+  String get issueRefresh => '重新整理';
+
+  @override
+  String get issueOpen => '待處理';
+
+  @override
+  String get issueClosed => '已關閉';
+
+  @override
+  String issueMeta(String user, String date, int comments) {
+    return '$user · $date · $comments 則留言';
+  }
+
+  @override
+  String get issueEmpty => '暫無 Issue';
+
+  @override
+  String get issueLoadFailed => 'Issue 載入失敗';
+
+  @override
+  String get issueRetry => '重試';
+
+  @override
+  String get issueErrorUnauthorized => '驗證失敗，請檢查 GitHub Token 是否有效。';
+
+  @override
+  String get issueErrorRateLimited => '請求過於頻繁，請稍後再試。';
+
+  @override
+  String get issueErrorNetwork => '網路異常，請檢查連線後重試。';
+
+  @override
+  String get issueTokenTitle => '設定 GitHub Token';
+
+  @override
+  String get issueTokenHint => 'Personal Access Token 僅儲存在本機安全儲存，用於建立 Issue。';
+
+  @override
+  String get issueTokenPlaceholder => 'ghp_xxx';
+
+  @override
+  String get issueTokenScopeHint => '需要 public_repo 權限（公開倉庫可提交 Issue）。';
+
+  @override
+  String get issueTokenSave => '儲存';
+
+  @override
+  String get issueTokenRequired => '建立 Issue 需要先設定 Token。';
+
+  @override
+  String issueDetailMeta(String user, String date, int comments) {
+    return '$user 建立於 $date · $comments 則留言';
+  }
+
+  @override
+  String get issueOpenInGithub => '在 GitHub 開啟';
+
+  @override
+  String get issueBodyTitle => '問題描述';
+
+  @override
+  String get issueBodyEmpty => '未提供描述';
+
+  @override
+  String issueCommentsTitle(int count) {
+    return '留言（$count）';
+  }
+
+  @override
+  String get issueCommentsEmpty => '暫無留言';
+
+  @override
+  String issueTitlePreview(String component, String summary) {
+    return '[$component] $summary';
+  }
+
+  @override
+  String get issueTitlePreviewEmpty => '請選擇元件並填寫標題';
+
+  @override
+  String get issueFormComponent => '所屬元件';
+
+  @override
+  String get issueFormTitle => '問題標題';
+
+  @override
+  String get issueFormTitleHint => '簡要描述問題';
+
+  @override
+  String get issueFormBody => '問題詳情';
+
+  @override
+  String get issueFormBodyHint => '重現步驟、預期結果、實際結果。';
+
+  @override
+  String get issueFormLabelHint => '將自動附加 comp:<元件> 與 type:bug 標籤。';
+
+  @override
+  String get issueFormRequired => '請填寫完整資訊。';
+
+  @override
+  String get issueCancel => '取消';
+
+  @override
+  String get issueSubmit => '提交';
 }
