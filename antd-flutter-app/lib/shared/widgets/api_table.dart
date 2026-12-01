@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../features/components/demos/demo_models.dart';
 
-/// 组件 API 文档表：属性、说明、类型、默认值。
+/// 组件 API 文档表：属性、说明、类型、默认值、版本。
 class AntdApiTable extends StatelessWidget {
   const AntdApiTable({super.key, required this.entries});
 
@@ -64,6 +64,20 @@ class AntdApiTable extends StatelessWidget {
           cell: (BuildContext context, AntdApiDocEntry entry, int index) {
             return Text(
               entry.defaultValue ?? '-',
+              style: TextStyle(
+                fontFamily: theme.fontFamilyCode,
+                fontSize: theme.font.fontSizeSM,
+                color: theme.colorTextTertiary,
+              ),
+            );
+          },
+        ),
+        AntTableColumn<AntdApiDocEntry>(
+          title: '版本',
+          width: 90,
+          cell: (BuildContext context, AntdApiDocEntry entry, int index) {
+            return Text(
+              entry.version ?? '-',
               style: TextStyle(
                 fontFamily: theme.fontFamilyCode,
                 fontSize: theme.font.fontSizeSM,

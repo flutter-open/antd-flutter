@@ -656,4 +656,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get deferredRetry => 'Retry';
+
+  @override
+  String get demoWhenToUse => 'When to Use';
+
+  @override
+  String get demoCodeDemos => 'Code Demos';
 }

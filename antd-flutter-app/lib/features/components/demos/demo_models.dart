@@ -7,12 +7,16 @@ class AntdApiDocEntry {
     required this.type,
     this.defaultValue,
     this.description,
+    this.version,
   });
 
   final String property;
   final String type;
   final String? defaultValue;
   final String? description;
+
+  /// 引入版本，例如 `5.21.0`。
+  final String? version;
 }
 
 /// 一个 Demo 的展示信息与源码入口。
@@ -23,7 +27,6 @@ class AntdDemoShowcase {
     required this.description,
     required this.assetPath,
     required this.builder,
-    this.apiDocs = const <AntdApiDocEntry>[],
   });
 
   /// 深链接标识，kebab-case。
@@ -36,8 +39,6 @@ class AntdDemoShowcase {
 
   /// 固定入口 `buildDemo`，由生成器注入。
   final Widget Function(BuildContext context) builder;
-
-  final List<AntdApiDocEntry> apiDocs;
 }
 
 /// 一个组件的文档数据。
@@ -49,14 +50,24 @@ class AntdComponentDemo {
     required this.order,
     required this.showcases,
     this.description = '',
+    this.subtitle = '',
+    this.whenToUse = const <String>[],
+    this.apiDocs = const <AntdApiDocEntry>[],
   });
 
   final String id;
   final String title;
+
+  /// 中文名称，例如「按钮」。
+  final String subtitle;
   final String category;
   final int order;
   final String description;
+
+  /// 文档「何时使用」条目，来自 manifest。
+  final List<String> whenToUse;
   final List<AntdDemoShowcase> showcases;
+  final List<AntdApiDocEntry> apiDocs;
 }
 
 /// Demo 源码资产路径约定。

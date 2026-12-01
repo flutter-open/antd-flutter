@@ -59,12 +59,16 @@ class _ComponentMeta {
     required this.category,
     required this.order,
     required this.description,
+    this.subtitle = '',
+    this.whenToUse = const <String>[],
   });
 
   final String title;
+  final String subtitle;
   final String category;
   final int order;
   final String description;
+  final List<String> whenToUse;
 }
 
 void main(List<String> args) {
@@ -223,9 +227,13 @@ Map<String, _ComponentMeta> _readManifest(List<String> errors) {
       }
       result[key] = _ComponentMeta(
         title: (value['title'] as String?) ?? key,
+        subtitle: (value['subtitle'] as String?) ?? '',
         category: (value['category'] as String?) ?? '其他',
         order: (value['order'] as num?)?.toInt() ?? 100,
         description: (value['description'] as String?) ?? '',
+        whenToUse: ((value['whenToUse'] as List<dynamic>?) ?? <dynamic>[])
+            .map((dynamic item) => item.toString())
+            .toList(),
       );
     });
     return result;
@@ -285,6 +293,8 @@ Map<String, String> _buildExpected(
           category: '其他',
           order: 100,
           description: '',
+          subtitle: '',
+          whenToUse: const <String>[],
         );
 
     for (final _DemoSpec demo in componentDemos) {
@@ -295,20 +305,27 @@ Map<String, String> _buildExpected(
       result[demo.assetPath] = demo.source;
     }
 
+    final List<Map<String, dynamic>> apiDocs = _readApiDocs(
+      componentId,
+      errors,
+    );
     body
       ..writeln('  AntdComponentDemo(')
       ..writeln("    id: ${_str(componentId)},")
       ..writeln('    title: ${_str(meta.title)},')
+      ..writeln('    subtitle: ${_str(meta.subtitle)},')
       ..writeln('    category: ${_str(meta.category)},')
       ..writeln('    order: ${meta.order},')
       ..writeln('    description: ${_str(meta.description)},')
+      ..writeln('    whenToUse: <String>[');
+    for (final String item in meta.whenToUse) {
+      body.writeln('      ${_str(item)},');
+    }
+    body
+      ..writeln('    ],')
       ..writeln('    showcases: <AntdDemoShowcase>[');
 
     for (final _DemoSpec demo in componentDemos) {
-      final List<Map<String, dynamic>> apiDocs = _readApiDocs(
-        componentId,
-        errors,
-      );
       body
         ..writeln('      AntdDemoShowcase(')
         ..writeln('        name: ${_str(demo.demo)},')
@@ -319,29 +336,32 @@ Map<String, String> _buildExpected(
           '${_str(componentId)}, ${_str(demo.demo)}),',
         )
         ..writeln('        builder: ${_importAlias(demo)}.buildDemo,')
-        ..writeln('        apiDocs: <AntdApiDocEntry>[');
-      for (final Map<String, dynamic> entry in apiDocs) {
-        body
-          ..writeln('          AntdApiDocEntry(')
-          ..writeln(
-            '            property: ${_str(entry['property'] as String? ?? '')},',
-          )
-          ..writeln(
-            '            type: ${_str(entry['type'] as String? ?? '')},',
-          )
-          ..writeln(
-            '            defaultValue: ${_strOrNull(entry['default'] as String?)},',
-          )
-          ..writeln(
-            '            description: ${_strOrNull(entry['description'] as String?)},',
-          )
-          ..writeln('          ),');
-      }
-      body
-        ..writeln('        ],')
         ..writeln('      ),');
     }
 
+    body
+      ..writeln('    ],')
+      ..writeln('    apiDocs: <AntdApiDocEntry>[');
+    for (final Map<String, dynamic> entry in apiDocs) {
+      body
+        ..writeln('      AntdApiDocEntry(')
+        ..writeln(
+          '        property: ${_str(entry['property'] as String? ?? '')},',
+        )
+        ..writeln(
+          '        type: ${_str(entry['type'] as String? ?? '')},',
+        )
+        ..writeln(
+          '        defaultValue: ${_strOrNull(entry['default'] as String?)},',
+        )
+        ..writeln(
+          '        description: ${_strOrNull(entry['description'] as String?)},',
+        )
+        ..writeln(
+          '        version: ${_strOrNull(entry['version'] as String?)},',
+        )
+        ..writeln('      ),');
+    }
     body
       ..writeln('    ],')
       ..writeln('  ),');

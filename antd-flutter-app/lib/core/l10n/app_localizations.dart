@@ -1304,6 +1304,18 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'重试'**
   String get deferredRetry;
+
+  /// No description provided for @demoWhenToUse.
+  ///
+  /// In zh, this message translates to:
+  /// **'何时使用'**
+  String get demoWhenToUse;
+
+  /// No description provided for @demoCodeDemos.
+  ///
+  /// In zh, this message translates to:
+  /// **'代码演示'**
+  String get demoCodeDemos;
 }
 
 class _AppLocalizationsDelegate

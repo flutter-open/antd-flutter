@@ -1,38 +1,18 @@
 [
-  {
-    "property": "type",
-    "type": "AntButtonType",
-    "default": "normal",
-    "description": "按钮类型，可选 normal / primary / dashed / link / text。"
-  },
-  {
-    "property": "size",
-    "type": "AntButtonSize",
-    "default": "middle",
-    "description": "按钮尺寸，可选 large / middle / small。"
-  },
-  {
-    "property": "danger",
-    "type": "bool",
-    "default": "false",
-    "description": "是否为危险按钮。"
-  },
-  {
-    "property": "disabled",
-    "type": "bool",
-    "default": "false",
-    "description": "是否禁用按钮。"
-  },
-  {
-    "property": "loading",
-    "type": "bool",
-    "default": "false",
-    "description": "是否显示加载状态。"
-  },
-  {
-    "property": "onTap",
-    "type": "VoidCallback?",
-    "default": "null",
-    "description": "点击按钮时触发的回调。"
-  }
+  {"property":"type","description":"语法糖，设置按钮类型。当设置 variant 与 color 时以后者为准","type":"primary | dashed | link | text | default","default":"default"},
+  {"property":"color","description":"设置按钮的颜色","type":"default | primary | danger | PresetColors","default":"variant=\"solid\" 时为 primary","version":"5.21.0"},
+  {"property":"variant","description":"设置按钮的变体","type":"outlined | dashed | solid | filled | text | link","default":"-","version":"5.21.0"},
+  {"property":"size","description":"设置按钮大小","type":"large | middle | small","default":"middle"},
+  {"property":"shape","description":"设置按钮形状","type":"normal | circle | round | square","default":"normal"},
+  {"property":"icon","description":"设置按钮的图标组件","type":"Widget","default":"-"},
+  {"property":"iconPlacement","description":"设置按钮图标组件的位置","type":"start | end","default":"start","version":"5.17.0"},
+  {"property":"loading","description":"设置按钮载入状态","type":"bool","default":"false"},
+  {"property":"disabled","description":"设置按钮失效状态","type":"bool","default":"false"},
+  {"property":"danger","description":"语法糖，设置危险按钮。当设置 color 时会以后者为准","type":"bool","default":"false"},
+  {"property":"ghost","description":"幽灵属性，使按钮背景透明","type":"bool","default":"false"},
+  {"property":"block","description":"将按钮宽度调整为其父宽度的选项","type":"bool","default":"false"},
+  {"property":"onTap","description":"点击按钮时的回调","type":"VoidCallback","default":"-"},
+  {"property":"autoInsertSpace","description":"自动在两个汉字之间添加空格，可通过该属性关闭","type":"bool","default":"true","version":"5.17.0"},
+  {"property":"href","description":"点击跳转的地址，指定此属性 button 的行为和 a 链接一致","type":"String","default":"-"},
+  {"property":"target","description":"相当于 a 链接的 target 属性，href 存在时生效","type":"String","default":"-"}
 ]

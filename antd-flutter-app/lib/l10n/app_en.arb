@@ -280,5 +280,7 @@
   "deferredLoading": "Loading page…",
   "deferredFailed": "Failed to load page",
   "deferredFailedHint": "Check your network and try again, or refresh the page.",
-  "deferredRetry": "Retry"
+  "deferredRetry": "Retry",
+  "demoWhenToUse": "When to Use",
+  "demoCodeDemos": "Code Demos"
 }
