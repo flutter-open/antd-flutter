@@ -15,6 +15,15 @@ import 'button/disabled_button_demo.dart' as demo_button_disabled;
 import 'button/multiple_button_demo.dart' as demo_button_multiple;
 import 'button/danger_button_demo.dart' as demo_button_danger;
 import 'button/gradient_button_demo.dart' as demo_button_linear_gradient;
+import 'icon/basic_icon_demo.dart' as demo_icon_basic;
+import 'icon/spin_icon_demo.dart' as demo_icon_spin;
+import 'icon/rotate_icon_demo.dart' as demo_icon_rotate;
+import 'icon/two_tone_icon_demo.dart' as demo_icon_two_tone;
+import 'typography/basic_typography_demo.dart' as demo_typography_basic;
+import 'typography/text_link_typography_demo.dart' as demo_typography_text_link;
+import 'typography/copyable_typography_demo.dart' as demo_typography_copyable;
+import 'typography/editable_typography_demo.dart' as demo_typography_editable;
+import 'typography/ellipsis_typography_demo.dart' as demo_typography_ellipsis;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -232,6 +241,264 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'String',
         defaultValue: '-',
         description: '相当于 a 链接的 target 属性，href 存在时生效',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'icon',
+    title: 'Icon',
+    subtitle: '图标',
+    category: '通用',
+    order: 20,
+    description: '语义化的矢量图形。',
+    whenToUse: <String>[
+      '使用图标标识对象、状态或操作，帮助用户快速识别。',
+      '常用图标遵循 Ant Design 图标库，保持语义一致。',
+      '纯装饰性图标可省略 semanticLabel，功能性图标应提供无障碍描述。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '通过 AntdIcon 与 AntIcons 使用语义化矢量图标，可设置尺寸与颜色。',
+        assetPath: AntdDemoAssets.pathFor('icon', 'basic'),
+        builder: demo_icon_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'spin',
+        title: '旋转',
+        description: '通过 RotationTransition 让图标持续旋转，常用于加载状态。',
+        assetPath: AntdDemoAssets.pathFor('icon', 'spin'),
+        builder: demo_icon_spin.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'rotate',
+        title: '旋转角度',
+        description: '通过 Transform.rotate 为图标设置固定旋转角度。',
+        assetPath: AntdDemoAssets.pathFor('icon', 'rotate'),
+        builder: demo_icon_rotate.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'two-tone',
+        title: '双色图标',
+        description: '使用 AntIconsTwotone 渲染双色 SVG 图标，可通过 twoToneColor 调整主色。',
+        assetPath: AntdDemoAssets.pathFor('icon', 'two-tone'),
+        builder: demo_icon_two_tone.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'icon',
+        type: 'Object',
+        defaultValue: '-',
+        description: '图标定义，IconData（TTF）或 String（TwoTone SVG 资产）',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'double',
+        defaultValue: '24',
+        description: '图标尺寸（逻辑像素）',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'color',
+        type: 'Color',
+        defaultValue: '继承 IconTheme',
+        description: '图标颜色，仅 TTF 模式生效',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'twoToneColor',
+        type: 'Color',
+        defaultValue: '-',
+        description: '双色图标主色，仅 TwoTone 模式生效',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'semanticLabel',
+        type: 'String',
+        defaultValue: '-',
+        description: '无障碍语义描述',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'typography',
+    title: 'Typography',
+    subtitle: '排版',
+    category: '通用',
+    order: 30,
+    description: '文本的基本格式。',
+    whenToUse: <String>[
+      '当需要展示标题、段落、列表内容时使用。',
+      '当需要展示文本的复制、编辑、省略能力时使用。',
+      '标题层级用于构建页面的信息结构，避免跳级使用。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基础用法',
+        description: '使用 AntTitle 与 AntParagraph 展示标题和段落，标题支持 h1 到 h5 五个层级。',
+        assetPath: AntdDemoAssets.pathFor('typography', 'basic'),
+        builder: demo_typography_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'text-link',
+        title: '文本与链接',
+        description: '通过 type、code、mark、underline、delete、strong、keyboard、italic 等属性组合出丰富的文本样式。',
+        assetPath: AntdDemoAssets.pathFor('typography', 'text-link'),
+        builder: demo_typography_text_link.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'copyable',
+        title: '可复制',
+        description: '设置 copyable 后文本右侧出现复制按钮，点击即可复制内容。',
+        assetPath: AntdDemoAssets.pathFor('typography', 'copyable'),
+        builder: demo_typography_copyable.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'editable',
+        title: '可编辑',
+        description: '设置 editable 后文本可进入编辑态，桌面端支持编辑与取消。',
+        assetPath: AntdDemoAssets.pathFor('typography', 'editable'),
+        builder: demo_typography_editable.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'ellipsis',
+        title: '省略',
+        description: '使用 ellipsis 配置限制显示行数，支持展开/收起与自定义后缀。',
+        assetPath: AntdDemoAssets.pathFor('typography', 'ellipsis'),
+        builder: demo_typography_ellipsis.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'text',
+        type: 'String?',
+        defaultValue: null,
+        description: '文本内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '自定义子组件',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'type',
+        type: 'AntTypographyType?',
+        defaultValue: null,
+        description: '文本类型：次要、成功、警告、危险',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'copyable',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可复制',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'copyConfig',
+        type: 'AntCopyConfig?',
+        defaultValue: null,
+        description: '复制配置，可自定义复制文本、图标与提示',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'editable',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可编辑',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'editConfig',
+        type: 'AntEditConfig?',
+        defaultValue: null,
+        description: '编辑配置',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'ellipsis',
+        type: 'AntEllipsisConfig?',
+        defaultValue: null,
+        description: '省略配置，支持多行、展开与后缀',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'code',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否用代码样式展示',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'mark',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否添加标记样式',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'underline',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否添加下划线',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'delete',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否添加删除线',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'strong',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否加粗',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'keyboard',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否用键盘样式展示',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'italic',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否斜体',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'selectable',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可选中文本',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onTap',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '点击回调',
         version: null,
       ),
     ],

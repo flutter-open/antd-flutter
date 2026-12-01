@@ -1,0 +1,110 @@
+[
+  {
+    "property": "text",
+    "description": "文本内容",
+    "type": "String?",
+    "defaultValue": null
+  },
+  {
+    "property": "child",
+    "description": "自定义子组件",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "type",
+    "description": "文本类型：次要、成功、警告、危险",
+    "type": "AntTypographyType?",
+    "defaultValue": null
+  },
+  {
+    "property": "disabled",
+    "description": "是否禁用",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "copyable",
+    "description": "是否可复制",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "copyConfig",
+    "description": "复制配置，可自定义复制文本、图标与提示",
+    "type": "AntCopyConfig?",
+    "defaultValue": null
+  },
+  {
+    "property": "editable",
+    "description": "是否可编辑",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "editConfig",
+    "description": "编辑配置",
+    "type": "AntEditConfig?",
+    "defaultValue": null
+  },
+  {
+    "property": "ellipsis",
+    "description": "省略配置，支持多行、展开与后缀",
+    "type": "AntEllipsisConfig?",
+    "defaultValue": null
+  },
+  {
+    "property": "code",
+    "description": "是否用代码样式展示",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "mark",
+    "description": "是否添加标记样式",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "underline",
+    "description": "是否添加下划线",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "delete",
+    "description": "是否添加删除线",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "strong",
+    "description": "是否加粗",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "keyboard",
+    "description": "是否用键盘样式展示",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "italic",
+    "description": "是否斜体",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "selectable",
+    "description": "是否可选中文本",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "onTap",
+    "description": "点击回调",
+    "type": "VoidCallback?",
+    "defaultValue": null
+  }
+]

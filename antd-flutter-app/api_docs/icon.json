@@ -1,0 +1,32 @@
+[
+  {
+    "property": "icon",
+    "description": "图标定义，IconData（TTF）或 String（TwoTone SVG 资产）",
+    "type": "Object",
+    "default": "-"
+  },
+  {
+    "property": "size",
+    "description": "图标尺寸（逻辑像素）",
+    "type": "double",
+    "default": "24"
+  },
+  {
+    "property": "color",
+    "description": "图标颜色，仅 TTF 模式生效",
+    "type": "Color",
+    "default": "继承 IconTheme"
+  },
+  {
+    "property": "twoToneColor",
+    "description": "双色图标主色，仅 TwoTone 模式生效",
+    "type": "Color",
+    "default": "-"
+  },
+  {
+    "property": "semanticLabel",
+    "description": "无障碍语义描述",
+    "type": "String",
+    "default": "-"
+  }
+]
