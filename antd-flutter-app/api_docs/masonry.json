@@ -1,0 +1,26 @@
+[
+  {
+    "property": "columns",
+    "type": "int",
+    "defaultValue": "3",
+    "description": "列数。"
+  },
+  {
+    "property": "responsiveColumns",
+    "type": "AntMasonryResponsive?",
+    "defaultValue": "-",
+    "description": "响应式列数。"
+  },
+  {
+    "property": "gutter",
+    "type": "double",
+    "defaultValue": "0",
+    "description": "水平间距。"
+  },
+  {
+    "property": "verticalGutter",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "垂直间距。"
+  }
+]

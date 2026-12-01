@@ -1,0 +1,32 @@
+[
+  {
+    "property": "child",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "触发元素。"
+  },
+  {
+    "property": "title",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "description",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "描述。"
+  },
+  {
+    "property": "placement",
+    "type": "AntPopconfirmPlacement",
+    "defaultValue": "bottomLeft",
+    "description": "弹出位置。"
+  },
+  {
+    "property": "onConfirm",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "确认回调。"
+  }
+]

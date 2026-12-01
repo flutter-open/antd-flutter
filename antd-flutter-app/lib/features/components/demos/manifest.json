@@ -782,5 +782,101 @@
       "支持左右操作组。",
       "支持删除与编辑。"
     ]
+  },
+  "upload": {
+    "title": "Upload",
+    "subtitle": "上传",
+    "category": "数据录入",
+    "order": 240,
+    "description": "上传文件并展示列表。",
+    "whenToUse": [
+      "需要上传文件时使用。",
+      "支持文件列表与状态。",
+      "支持自定义上传请求。"
+    ]
+  },
+  "transfer": {
+    "title": "Transfer",
+    "subtitle": "穿梭框",
+    "category": "数据录入",
+    "order": 250,
+    "description": "在两个列表之间移动条目。",
+    "whenToUse": [
+      "需要批量选择时使用。",
+      "支持搜索与已选列表。",
+      "支持树形数据。"
+    ]
+  },
+  "tree": {
+    "title": "Tree",
+    "subtitle": "树形控件",
+    "category": "数据展示",
+    "order": 260,
+    "description": "展示层级结构数据。",
+    "whenToUse": [
+      "目录与权限选择。",
+      "支持展开与勾选。",
+      "支持自定义节点。"
+    ]
+  },
+  "cascader": {
+    "title": "Cascader",
+    "subtitle": "级联选择",
+    "category": "数据录入",
+    "order": 270,
+    "description": "逐级选择数据。",
+    "whenToUse": [
+      "省市区等层级数据。",
+      "支持清除与搜索。",
+      "支持自定义字段。"
+    ]
+  },
+  "qr-code": {
+    "title": "QRCode",
+    "subtitle": "二维码",
+    "category": "数据展示",
+    "order": 280,
+    "description": "根据内容生成二维码。",
+    "whenToUse": [
+      "分享链接或文本。",
+      "支持状态与刷新。",
+      "支持自定义颜色。"
+    ]
+  },
+  "masonry": {
+    "title": "Masonry",
+    "subtitle": "瀑布流",
+    "category": "布局",
+    "order": 290,
+    "description": "不等高内容的瀑布流布局。",
+    "whenToUse": [
+      "图片或卡片列表。",
+      "支持固定与响应式列数。",
+      "支持间距配置。"
+    ]
+  },
+  "carousel": {
+    "title": "Carousel",
+    "subtitle": "走马灯",
+    "category": "数据展示",
+    "order": 300,
+    "description": "循环展示多张内容。",
+    "whenToUse": [
+      "首页 Banner。",
+      "支持自动播放与箭头。",
+      "支持垂直方向。"
+    ]
+  },
+  "popconfirm": {
+    "title": "Popconfirm",
+    "subtitle": "气泡确认框",
+    "category": "反馈",
+    "order": 310,
+    "description": "点击元素弹出确认气泡。",
+    "whenToUse": [
+      "二次确认操作。",
+      "支持自定义按钮文案。",
+      "支持弹出位置。"
+    ]
   }
 }

@@ -1,0 +1,32 @@
+[
+  {
+    "property": "dataSource",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "数据源。"
+  },
+  {
+    "property": "childrenOf",
+    "type": "List<T> Function(T)?",
+    "defaultValue": "-",
+    "description": "子节点。"
+  },
+  {
+    "property": "keyOf",
+    "type": "Object Function(T)",
+    "defaultValue": "-",
+    "description": "节点 key。"
+  },
+  {
+    "property": "allowClear",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否可清除。"
+  },
+  {
+    "property": "changeOnSelect",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "选择即触发。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "property": "dataSource",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "数据源。"
+  },
+  {
+    "property": "keyOf",
+    "type": "Object Function(T)",
+    "defaultValue": "-",
+    "description": "唯一 key。"
+  },
+  {
+    "property": "targetKeys",
+    "type": "List<Object>?",
+    "defaultValue": "-",
+    "description": "右侧受控 keys。"
+  },
+  {
+    "property": "defaultTargetKeys",
+    "type": "List<Object>",
+    "defaultValue": "[]",
+    "description": "右侧默认 keys。"
+  }
+]

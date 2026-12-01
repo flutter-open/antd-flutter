@@ -1,0 +1,32 @@
+[
+  {
+    "property": "dataSource",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "树数据。"
+  },
+  {
+    "property": "childrenOf",
+    "type": "List<T> Function(T)?",
+    "defaultValue": "-",
+    "description": "子节点。"
+  },
+  {
+    "property": "checkable",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否可勾选。"
+  },
+  {
+    "property": "defaultExpandAll",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "默认展开全部。"
+  },
+  {
+    "property": "keyOf",
+    "type": "Object Function(T)?",
+    "defaultValue": "-",
+    "description": "节点 key。"
+  }
+]

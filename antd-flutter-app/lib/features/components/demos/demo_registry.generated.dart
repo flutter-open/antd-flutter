@@ -203,15 +203,31 @@ import 'app-bar/actions_app_bar_demo.dart' as demo_app_bar_actions;
 import 'modal/basic_modal_demo.dart' as demo_modal_basic;
 import 'modal/loading_modal_demo.dart' as demo_modal_loading;
 import 'modal/footer_modal_demo.dart' as demo_modal_footer;
+import 'upload/basic_upload_demo.dart' as demo_upload_basic;
+import 'upload/file_list_upload_demo.dart' as demo_upload_file_list;
 import 'drawer/basic_drawer_demo.dart' as demo_drawer_basic;
 import 'drawer/placement_drawer_demo.dart' as demo_drawer_placement;
 import 'drawer/size_drawer_demo.dart' as demo_drawer_size;
 import 'side-bar/basic_side_bar_demo.dart' as demo_side_bar_basic;
 import 'side-bar/badge_side_bar_demo.dart' as demo_side_bar_badge;
+import 'transfer/basic_transfer_demo.dart' as demo_transfer_basic;
+import 'transfer/selected_transfer_demo.dart' as demo_transfer_selected;
 import 'anchor/basic_anchor_demo.dart' as demo_anchor_basic;
 import 'anchor/horizontal_anchor_demo.dart' as demo_anchor_horizontal;
+import 'tree/basic_tree_demo.dart' as demo_tree_basic;
+import 'tree/checkable_tree_demo.dart' as demo_tree_checkable;
 import 'affix/basic_affix_demo.dart' as demo_affix_basic;
 import 'affix/bottom_affix_demo.dart' as demo_affix_bottom;
+import 'cascader/basic_cascader_demo.dart' as demo_cascader_basic;
+import 'cascader/clear_cascader_demo.dart' as demo_cascader_clear;
+import 'qr-code/basic_qr_code_demo.dart' as demo_qr_code_basic;
+import 'qr-code/status_qr_code_demo.dart' as demo_qr_code_status;
+import 'masonry/basic_masonry_demo.dart' as demo_masonry_basic;
+import 'masonry/responsive_masonry_demo.dart' as demo_masonry_responsive;
+import 'carousel/basic_carousel_demo.dart' as demo_carousel_basic;
+import 'carousel/autoplay_carousel_demo.dart' as demo_carousel_autoplay;
+import 'popconfirm/basic_popconfirm_demo.dart' as demo_popconfirm_basic;
+import 'popconfirm/placement_popconfirm_demo.dart' as demo_popconfirm_placement;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -5193,6 +5209,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'upload',
+    title: 'Upload',
+    subtitle: '上传',
+    category: '数据录入',
+    order: 240,
+    description: '上传文件并展示列表。',
+    whenToUse: <String>['需要上传文件时使用。', '支持文件列表与状态。', '支持自定义上传请求。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '点击选择文件并展示上传列表。',
+        assetPath: AntdDemoAssets.pathFor('upload', 'basic'),
+        builder: demo_upload_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'file-list',
+        title: '已上传列表',
+        description: '通过 defaultFileList 展示已有文件。',
+        assetPath: AntdDemoAssets.pathFor('upload', 'file-list'),
+        builder: demo_upload_file_list.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'defaultFileList',
+        type: 'List<AntUploadFile<T>>',
+        defaultValue: null,
+        description: '默认文件列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'listType',
+        type: 'AntUploadListType',
+        defaultValue: null,
+        description: '列表样式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'maxCount',
+        type: 'int?',
+        defaultValue: null,
+        description: '最大数量。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'multiple',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否多选。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onSelectFiles',
+        type: 'Function?',
+        defaultValue: null,
+        description: '选择文件回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'drawer',
     title: 'Drawer',
     subtitle: '抽屉',
@@ -5331,6 +5409,61 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'transfer',
+    title: 'Transfer',
+    subtitle: '穿梭框',
+    category: '数据录入',
+    order: 250,
+    description: '在两个列表之间移动条目。',
+    whenToUse: <String>['需要批量选择时使用。', '支持搜索与已选列表。', '支持树形数据。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '在两个列表之间移动条目。',
+        assetPath: AntdDemoAssets.pathFor('transfer', 'basic'),
+        builder: demo_transfer_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'selected',
+        title: '默认选中',
+        description: '通过 defaultTargetKeys 指定右侧初始条目。',
+        assetPath: AntdDemoAssets.pathFor('transfer', 'selected'),
+        builder: demo_transfer_selected.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'dataSource',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '数据源。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'keyOf',
+        type: 'Object Function(T)',
+        defaultValue: null,
+        description: '唯一 key。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'targetKeys',
+        type: 'List<Object>?',
+        defaultValue: null,
+        description: '右侧受控 keys。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultTargetKeys',
+        type: 'List<Object>',
+        defaultValue: null,
+        description: '右侧默认 keys。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'anchor',
     title: 'Anchor',
     subtitle: '锚点',
@@ -5386,6 +5519,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'tree',
+    title: 'Tree',
+    subtitle: '树形控件',
+    category: '数据展示',
+    order: 260,
+    description: '展示层级结构数据。',
+    whenToUse: <String>['目录与权限选择。', '支持展开与勾选。', '支持自定义节点。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '展示层级树结构。',
+        assetPath: AntdDemoAssets.pathFor('tree', 'basic'),
+        builder: demo_tree_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'checkable',
+        title: '可勾选',
+        description: '开启 checkable 支持多选。',
+        assetPath: AntdDemoAssets.pathFor('tree', 'checkable'),
+        builder: demo_tree_checkable.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'dataSource',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '树数据。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'childrenOf',
+        type: 'List<T> Function(T)?',
+        defaultValue: null,
+        description: '子节点。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'checkable',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可勾选。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultExpandAll',
+        type: 'bool',
+        defaultValue: null,
+        description: '默认展开全部。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'keyOf',
+        type: 'Object Function(T)?',
+        defaultValue: null,
+        description: '节点 key。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'affix',
     title: 'Affix',
     subtitle: '固钉',
@@ -5436,6 +5631,309 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'ValueChanged<bool>?',
         defaultValue: null,
         description: '状态回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'cascader',
+    title: 'Cascader',
+    subtitle: '级联选择',
+    category: '数据录入',
+    order: 270,
+    description: '逐级选择数据。',
+    whenToUse: <String>['省市区等层级数据。', '支持清除与搜索。', '支持自定义字段。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '逐级选择省市区。',
+        assetPath: AntdDemoAssets.pathFor('cascader', 'basic'),
+        builder: demo_cascader_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'clear',
+        title: '可清除',
+        description: '开启 allowClear 清除已选路径。',
+        assetPath: AntdDemoAssets.pathFor('cascader', 'clear'),
+        builder: demo_cascader_clear.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'dataSource',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '数据源。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'childrenOf',
+        type: 'List<T> Function(T)?',
+        defaultValue: null,
+        description: '子节点。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'keyOf',
+        type: 'Object Function(T)',
+        defaultValue: null,
+        description: '节点 key。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'allowClear',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可清除。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'changeOnSelect',
+        type: 'bool',
+        defaultValue: null,
+        description: '选择即触发。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'qr-code',
+    title: 'QRCode',
+    subtitle: '二维码',
+    category: '数据展示',
+    order: 280,
+    description: '根据内容生成二维码。',
+    whenToUse: <String>['分享链接或文本。', '支持状态与刷新。', '支持自定义颜色。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '根据内容生成二维码。',
+        assetPath: AntdDemoAssets.pathFor('qr-code', 'basic'),
+        builder: demo_qr_code_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'status',
+        title: '状态',
+        description: '展示过期与刷新状态。',
+        assetPath: AntdDemoAssets.pathFor('qr-code', 'status'),
+        builder: demo_qr_code_status.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'String',
+        defaultValue: null,
+        description: '二维码内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'double',
+        defaultValue: null,
+        description: '尺寸。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'status',
+        type: 'AntQRCodeStatus',
+        defaultValue: null,
+        description: '状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'color',
+        type: 'Color?',
+        defaultValue: null,
+        description: '前景色。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'bordered',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否带边框。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'masonry',
+    title: 'Masonry',
+    subtitle: '瀑布流',
+    category: '布局',
+    order: 290,
+    description: '不等高内容的瀑布流布局。',
+    whenToUse: <String>['图片或卡片列表。', '支持固定与响应式列数。', '支持间距配置。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '瀑布流布局，自动填充不等高内容。',
+        assetPath: AntdDemoAssets.pathFor('masonry', 'basic'),
+        builder: demo_masonry_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'responsive',
+        title: '响应式列数',
+        description: '根据容器宽度自动调整列数。',
+        assetPath: AntdDemoAssets.pathFor('masonry', 'responsive'),
+        builder: demo_masonry_responsive.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'columns',
+        type: 'int',
+        defaultValue: null,
+        description: '列数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'responsiveColumns',
+        type: 'AntMasonryResponsive?',
+        defaultValue: null,
+        description: '响应式列数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'gutter',
+        type: 'double',
+        defaultValue: null,
+        description: '水平间距。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'verticalGutter',
+        type: 'double?',
+        defaultValue: null,
+        description: '垂直间距。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'carousel',
+    title: 'Carousel',
+    subtitle: '走马灯',
+    category: '数据展示',
+    order: 300,
+    description: '循环展示多张内容。',
+    whenToUse: <String>['首页 Banner。', '支持自动播放与箭头。', '支持垂直方向。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '轮播展示多张内容。',
+        assetPath: AntdDemoAssets.pathFor('carousel', 'basic'),
+        builder: demo_carousel_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'autoplay',
+        title: '自动轮播',
+        description: '开启 autoplay 与无限循环。',
+        assetPath: AntdDemoAssets.pathFor('carousel', 'autoplay'),
+        builder: demo_carousel_autoplay.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'children',
+        type: 'List<Widget>?',
+        defaultValue: null,
+        description: '轮播内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'autoplay',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否自动播放。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'loop',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否循环。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'arrows',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示箭头。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'dots',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示指示点。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'popconfirm',
+    title: 'Popconfirm',
+    subtitle: '气泡确认框',
+    category: '反馈',
+    order: 310,
+    description: '点击元素弹出确认气泡。',
+    whenToUse: <String>['二次确认操作。', '支持自定义按钮文案。', '支持弹出位置。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '点击后弹出确认气泡。',
+        assetPath: AntdDemoAssets.pathFor('popconfirm', 'basic'),
+        builder: demo_popconfirm_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'placement',
+        title: '弹出位置',
+        description: '通过 placement 控制气泡方向。',
+        assetPath: AntdDemoAssets.pathFor('popconfirm', 'placement'),
+        builder: demo_popconfirm_placement.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget',
+        defaultValue: null,
+        description: '触发元素。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'String?',
+        defaultValue: null,
+        description: '标题。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'description',
+        type: 'String?',
+        defaultValue: null,
+        description: '描述。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'placement',
+        type: 'AntPopconfirmPlacement',
+        defaultValue: null,
+        description: '弹出位置。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onConfirm',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '确认回调。',
         version: null,
       ),
     ],

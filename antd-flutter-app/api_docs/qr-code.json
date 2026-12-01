@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "String",
+    "defaultValue": "-",
+    "description": "二维码内容。"
+  },
+  {
+    "property": "size",
+    "type": "double",
+    "defaultValue": "160",
+    "description": "尺寸。"
+  },
+  {
+    "property": "status",
+    "type": "AntQRCodeStatus",
+    "defaultValue": "active",
+    "description": "状态。"
+  },
+  {
+    "property": "color",
+    "type": "Color?",
+    "defaultValue": "-",
+    "description": "前景色。"
+  },
+  {
+    "property": "bordered",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否带边框。"
+  }
+]

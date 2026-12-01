@@ -1,0 +1,32 @@
+[
+  {
+    "property": "children",
+    "type": "List<Widget>?",
+    "defaultValue": "-",
+    "description": "轮播内容。"
+  },
+  {
+    "property": "autoplay",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否自动播放。"
+  },
+  {
+    "property": "loop",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否循环。"
+  },
+  {
+    "property": "arrows",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否显示箭头。"
+  },
+  {
+    "property": "dots",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否显示指示点。"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "property": "defaultFileList",
+    "type": "List<AntUploadFile<T>>",
+    "defaultValue": "[]",
+    "description": "默认文件列表。"
+  },
+  {
+    "property": "listType",
+    "type": "AntUploadListType",
+    "defaultValue": "text",
+    "description": "列表样式。"
+  },
+  {
+    "property": "maxCount",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "最大数量。"
+  },
+  {
+    "property": "multiple",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否多选。"
+  },
+  {
+    "property": "onSelectFiles",
+    "type": "Function?",
+    "defaultValue": "-",
+    "description": "选择文件回调。"
+  }
+]
