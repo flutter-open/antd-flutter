@@ -130,14 +130,14 @@ flutter build web --wasm
 
 - Flutter 3.50 已移除 HTML renderer 与 `--web-renderer` 选项，**不要**再写 `--web-renderer html`
 - `--wasm` 下 deferred import 由 dart2wasm 支持；若某版本构建报错，可去掉 `--wasm` 退回默认 JS 构建验证分包
-- 检查 `build/web/` 中是否生成多个分包文件：JS 构建为 `*.part.js`，wasm 构建为 `*.part.wasm` / `*.mjs`
+- 检查 `build/web/` 中是否生成多个分包文件：**JS 构建**为 `main.dart.js_*.part.js`；**wasm 构建（Flutter 3.50 实测）**只产出单个 `main.dart.wasm`，不会拆分 `*.part.wasm`。因此分包验收以 JS 构建为准，wasm 只验证可启动
 
 ---
 
 ## 验证清单
 
 - [ ] Web 首屏仅加载核心代码，功能页按需加载
-- [ ] `build/web/` 存在多个 deferred 分包（`*.part.js` 或 `*.part.wasm`）
+- [ ] JS 构建 `build/web/` 存在多个 `main.dart.js_*.part.js` deferred 分包（wasm 构建为单模块，不能作为拆分依据）
 - [ ] 首页打开速度明显优于全量加载
 - [ ] 各页面首次打开有 Loading 占位，无白屏
 - [ ] 加载失败显示错误占位且可重试
