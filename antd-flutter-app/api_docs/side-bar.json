@@ -1,0 +1,20 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "导航项。"
+  },
+  {
+    "property": "defaultActiveKey",
+    "type": "Object?",
+    "defaultValue": "-",
+    "description": "默认选中。"
+  },
+  {
+    "property": "badgeTextOf",
+    "type": "String? Function(T)?",
+    "defaultValue": "-",
+    "description": "角标文字。"
+  }
+]

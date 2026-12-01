@@ -1,0 +1,32 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "标签项。"
+  },
+  {
+    "property": "defaultActiveKey",
+    "type": "Object?",
+    "defaultValue": "-",
+    "description": "默认选中。"
+  },
+  {
+    "property": "iconBuilder",
+    "type": "Widget Function(...)?",
+    "defaultValue": "-",
+    "description": "图标构建。"
+  },
+  {
+    "property": "badgeTextOf",
+    "type": "String? Function(T)?",
+    "defaultValue": "-",
+    "description": "角标文字。"
+  },
+  {
+    "property": "badgeDotOf",
+    "type": "bool Function(T)?",
+    "defaultValue": "-",
+    "description": "红点判断。"
+  }
+]

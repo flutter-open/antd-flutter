@@ -1,0 +1,26 @@
+[
+  {
+    "property": "title",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "标题。"
+  },
+  {
+    "property": "leading",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "左侧内容。"
+  },
+  {
+    "property": "actions",
+    "type": "List<Widget>?",
+    "defaultValue": "-",
+    "description": "右侧操作。"
+  },
+  {
+    "property": "automaticallyImplyLeading",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "自动显示返回。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "property": "child",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "固定内容。"
+  },
+  {
+    "property": "offsetTop",
+    "type": "double?",
+    "defaultValue": "0",
+    "description": "顶部偏移。"
+  },
+  {
+    "property": "offsetBottom",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "底部偏移。"
+  },
+  {
+    "property": "onChange",
+    "type": "ValueChanged<bool>?",
+    "defaultValue": "-",
+    "description": "状态回调。"
+  }
+]

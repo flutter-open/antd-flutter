@@ -1,0 +1,20 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "标签项。"
+  },
+  {
+    "property": "descriptionBuilder",
+    "type": "Widget Function(...)?",
+    "defaultValue": "-",
+    "description": "描述构建。"
+  },
+  {
+    "property": "childBuilder",
+    "type": "Widget Function(...)?",
+    "defaultValue": "-",
+    "description": "内容构建。"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "property": "child",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "标题内容。"
+  },
+  {
+    "property": "back",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否显示返回。"
+  },
+  {
+    "property": "left",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "左侧内容。"
+  },
+  {
+    "property": "right",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "右侧内容。"
+  },
+  {
+    "property": "onBack",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "返回回调。"
+  }
+]

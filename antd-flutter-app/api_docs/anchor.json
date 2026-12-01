@@ -1,0 +1,26 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "锚点项。"
+  },
+  {
+    "property": "direction",
+    "type": "AntAnchorDirection",
+    "defaultValue": "vertical",
+    "description": "方向。"
+  },
+  {
+    "property": "onClick",
+    "type": "ValueChanged<T>?",
+    "defaultValue": "-",
+    "description": "点击回调。"
+  },
+  {
+    "property": "targetKeys",
+    "type": "Set<Object>",
+    "defaultValue": "{}",
+    "description": "目标 key。"
+  }
+]

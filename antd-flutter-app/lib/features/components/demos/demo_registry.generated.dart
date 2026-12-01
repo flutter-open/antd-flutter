@@ -164,21 +164,39 @@ import 'statistic/loading_statistic_demo.dart' as demo_statistic_loading;
 import 'collapse/basic_collapse_demo.dart' as demo_collapse_basic;
 import 'collapse/accordion_collapse_demo.dart' as demo_collapse_accordion;
 import 'collapse/borderless_collapse_demo.dart' as demo_collapse_borderless;
+import 'tab-bar/basic_tab_bar_demo.dart' as demo_tab_bar_basic;
+import 'tab-bar/badge_tab_bar_demo.dart' as demo_tab_bar_badge;
+import 'tab-bar/dot_tab_bar_demo.dart' as demo_tab_bar_dot;
 import 'watermark/basic_watermark_demo.dart' as demo_watermark_basic;
 import 'watermark/multi_line_watermark_demo.dart' as demo_watermark_multi_line;
 import 'watermark/custom_watermark_demo.dart' as demo_watermark_custom;
+import 'capsule-tabs/basic_capsule_tabs_demo.dart' as demo_capsule_tabs_basic;
+import 'capsule-tabs/disabled_capsule_tabs_demo.dart'
+    as demo_capsule_tabs_disabled;
 import 'popover/basic_popover_demo.dart' as demo_popover_basic;
 import 'popover/title_popover_demo.dart' as demo_popover_title;
 import 'popover/trigger_popover_demo.dart' as demo_popover_trigger;
+import 'jumbo-tabs/basic_jumbo_tabs_demo.dart' as demo_jumbo_tabs_basic;
+import 'jumbo-tabs/disabled_jumbo_tabs_demo.dart' as demo_jumbo_tabs_disabled;
 import 'tooltip/basic_tooltip_demo.dart' as demo_tooltip_basic;
 import 'tooltip/placement_tooltip_demo.dart' as demo_tooltip_placement;
 import 'tooltip/color_tooltip_demo.dart' as demo_tooltip_color;
+import 'nav-bar/basic_nav_bar_demo.dart' as demo_nav_bar_basic;
+import 'nav-bar/left_nav_bar_demo.dart' as demo_nav_bar_left;
+import 'app-bar/basic_app_bar_demo.dart' as demo_app_bar_basic;
+import 'app-bar/actions_app_bar_demo.dart' as demo_app_bar_actions;
 import 'modal/basic_modal_demo.dart' as demo_modal_basic;
 import 'modal/loading_modal_demo.dart' as demo_modal_loading;
 import 'modal/footer_modal_demo.dart' as demo_modal_footer;
 import 'drawer/basic_drawer_demo.dart' as demo_drawer_basic;
 import 'drawer/placement_drawer_demo.dart' as demo_drawer_placement;
 import 'drawer/size_drawer_demo.dart' as demo_drawer_size;
+import 'side-bar/basic_side_bar_demo.dart' as demo_side_bar_basic;
+import 'side-bar/badge_side_bar_demo.dart' as demo_side_bar_badge;
+import 'anchor/basic_anchor_demo.dart' as demo_anchor_basic;
+import 'anchor/horizontal_anchor_demo.dart' as demo_anchor_horizontal;
+import 'affix/basic_affix_demo.dart' as demo_affix_basic;
+import 'affix/bottom_affix_demo.dart' as demo_affix_bottom;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -4219,6 +4237,75 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'tab-bar',
+    title: 'TabBar',
+    subtitle: '底部标签栏',
+    category: '导航',
+    order: 200,
+    description: '移动端底部标签导航。',
+    whenToUse: <String>['一级页面切换时使用。', '支持图标、角标与红点。', '支持安全区适配。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '底部标签栏，用于一级页面切换。',
+        assetPath: AntdDemoAssets.pathFor('tab-bar', 'basic'),
+        builder: demo_tab_bar_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'badge',
+        title: '带角标',
+        description: '通过 badgeTextOf 展示未读数量。',
+        assetPath: AntdDemoAssets.pathFor('tab-bar', 'badge'),
+        builder: demo_tab_bar_badge.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'dot',
+        title: '红点',
+        description: '通过 badgeDotOf 展示红点。',
+        assetPath: AntdDemoAssets.pathFor('tab-bar', 'dot'),
+        builder: demo_tab_bar_dot.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '标签项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultActiveKey',
+        type: 'Object?',
+        defaultValue: null,
+        description: '默认选中。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'iconBuilder',
+        type: 'Widget Function(...)?',
+        defaultValue: null,
+        description: '图标构建。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'badgeTextOf',
+        type: 'String? Function(T)?',
+        defaultValue: null,
+        description: '角标文字。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'badgeDotOf',
+        type: 'bool Function(T)?',
+        defaultValue: null,
+        description: '红点判断。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'watermark',
     title: 'Watermark',
     subtitle: '水印',
@@ -4290,6 +4377,54 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'double',
         defaultValue: null,
         description: '透明度。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'capsule-tabs',
+    title: 'CapsuleTabs',
+    subtitle: '胶囊标签页',
+    category: '导航',
+    order: 210,
+    description: '胶囊风格的标签页。',
+    whenToUse: <String>['选项数量较少时使用。', '适合移动端分类切换。', '支持禁用选项。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '胶囊风格的标签页。',
+        assetPath: AntdDemoAssets.pathFor('capsule-tabs', 'basic'),
+        builder: demo_capsule_tabs_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'disabled',
+        title: '禁用选项',
+        description: '通过 disabledOf 禁用指定标签。',
+        assetPath: AntdDemoAssets.pathFor('capsule-tabs', 'disabled'),
+        builder: demo_capsule_tabs_disabled.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '标签项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'childBuilder',
+        type: 'Widget Function(...)?',
+        defaultValue: null,
+        description: '内容构建。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabledOf',
+        type: 'bool Function(T)?',
+        defaultValue: null,
+        description: '禁用判断。',
         version: null,
       ),
     ],
@@ -4368,6 +4503,54 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'jumbo-tabs',
+    title: 'JumboTabs',
+    subtitle: '大号标签页',
+    category: '导航',
+    order: 220,
+    description: '带描述的大号标签页。',
+    whenToUse: <String>['需要展示更多说明时使用。', '适合设置页分类。', '支持禁用选项。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '大号标签页，带描述信息。',
+        assetPath: AntdDemoAssets.pathFor('jumbo-tabs', 'basic'),
+        builder: demo_jumbo_tabs_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'disabled',
+        title: '禁用选项',
+        description: '禁用部分标签页。',
+        assetPath: AntdDemoAssets.pathFor('jumbo-tabs', 'disabled'),
+        builder: demo_jumbo_tabs_disabled.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '标签项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'descriptionBuilder',
+        type: 'Widget Function(...)?',
+        defaultValue: null,
+        description: '描述构建。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'childBuilder',
+        type: 'Widget Function(...)?',
+        defaultValue: null,
+        description: '内容构建。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'tooltip',
     title: 'Tooltip',
     subtitle: '文字提示',
@@ -4432,6 +4615,123 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'bool',
         defaultValue: null,
         description: '是否显示箭头。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'nav-bar',
+    title: 'NavBar',
+    subtitle: '导航栏',
+    category: '导航',
+    order: 230,
+    description: '页面内的导航栏。',
+    whenToUse: <String>['需要返回与标题时使用。', '支持左右自定义。', '可关闭返回按钮。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '页面级导航栏，支持返回与右侧操作。',
+        assetPath: AntdDemoAssets.pathFor('nav-bar', 'basic'),
+        builder: demo_nav_bar_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'left',
+        title: '左右自定义',
+        description: '通过 left 与 right 自定义两侧内容。',
+        assetPath: AntdDemoAssets.pathFor('nav-bar', 'left'),
+        builder: demo_nav_bar_left.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget',
+        defaultValue: null,
+        description: '标题内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'back',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示返回。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'left',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '左侧内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'right',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '右侧内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onBack',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '返回回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'app-bar',
+    title: 'AppBar',
+    subtitle: '应用栏',
+    category: '导航',
+    order: 240,
+    description: '顶部应用栏。',
+    whenToUse: <String>['展示页面标题与操作。', '支持多个操作图标。', '支持自定义左侧内容。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '顶部应用栏，展示标题与操作。',
+        assetPath: AntdDemoAssets.pathFor('app-bar', 'basic'),
+        builder: demo_app_bar_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'actions',
+        title: '多个操作',
+        description: '右侧按顺序排列多个操作图标。',
+        assetPath: AntdDemoAssets.pathFor('app-bar', 'actions'),
+        builder: demo_app_bar_actions.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '标题。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'leading',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '左侧内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'actions',
+        type: 'List<Widget>?',
+        defaultValue: null,
+        description: '右侧操作。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'automaticallyImplyLeading',
+        type: 'bool',
+        defaultValue: null,
+        description: '自动显示返回。',
         version: null,
       ),
     ],
@@ -4605,6 +4905,164 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'Widget?',
         defaultValue: null,
         description: '底部操作区。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'side-bar',
+    title: 'SideBar',
+    subtitle: '侧边导航',
+    category: '导航',
+    order: 250,
+    description: '侧边分类导航。',
+    whenToUse: <String>['页面内分类切换。', '支持角标。', '适合移动端侧栏。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '侧边导航，用于页面内分类切换。',
+        assetPath: AntdDemoAssets.pathFor('side-bar', 'basic'),
+        builder: demo_side_bar_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'badge',
+        title: '带角标',
+        description: '通过 badgeTextOf 展示数量。',
+        assetPath: AntdDemoAssets.pathFor('side-bar', 'badge'),
+        builder: demo_side_bar_badge.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '导航项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultActiveKey',
+        type: 'Object?',
+        defaultValue: null,
+        description: '默认选中。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'badgeTextOf',
+        type: 'String? Function(T)?',
+        defaultValue: null,
+        description: '角标文字。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'anchor',
+    title: 'Anchor',
+    subtitle: '锚点',
+    category: '导航',
+    order: 260,
+    description: '长页面的锚点导航。',
+    whenToUse: <String>['页面内容较长时使用。', '支持水平与垂直方向。', '支持滚动联动。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '锚点导航，用于长页面定位。',
+        assetPath: AntdDemoAssets.pathFor('anchor', 'basic'),
+        builder: demo_anchor_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'horizontal',
+        title: '水平方向',
+        description: '设置 direction 为 horizontal。',
+        assetPath: AntdDemoAssets.pathFor('anchor', 'horizontal'),
+        builder: demo_anchor_horizontal.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '锚点项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'direction',
+        type: 'AntAnchorDirection',
+        defaultValue: null,
+        description: '方向。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onClick',
+        type: 'ValueChanged<T>?',
+        defaultValue: null,
+        description: '点击回调。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'targetKeys',
+        type: 'Set<Object>',
+        defaultValue: null,
+        description: '目标 key。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'affix',
+    title: 'Affix',
+    subtitle: '固钉',
+    category: '导航',
+    order: 270,
+    description: '滚动时固定内容。',
+    whenToUse: <String>['需要固定操作区时使用。', '支持顶部与底部固定。', '可监听固定状态。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '滚动时把内容固定在视口顶部。',
+        assetPath: AntdDemoAssets.pathFor('affix', 'basic'),
+        builder: demo_affix_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'bottom',
+        title: '固定在底部',
+        description: '设置 offsetBottom 固定在视口底部。',
+        assetPath: AntdDemoAssets.pathFor('affix', 'bottom'),
+        builder: demo_affix_bottom.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget',
+        defaultValue: null,
+        description: '固定内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'offsetTop',
+        type: 'double?',
+        defaultValue: null,
+        description: '顶部偏移。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'offsetBottom',
+        type: 'double?',
+        defaultValue: null,
+        description: '底部偏移。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onChange',
+        type: 'ValueChanged<bool>?',
+        defaultValue: null,
+        description: '状态回调。',
         version: null,
       ),
     ],

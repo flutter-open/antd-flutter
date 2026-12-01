@@ -614,5 +614,101 @@
       "支持数量与列数限制。",
       "支持删除与预览。"
     ]
+  },
+  "tab-bar": {
+    "title": "TabBar",
+    "subtitle": "底部标签栏",
+    "category": "导航",
+    "order": 200,
+    "description": "移动端底部标签导航。",
+    "whenToUse": [
+      "一级页面切换时使用。",
+      "支持图标、角标与红点。",
+      "支持安全区适配。"
+    ]
+  },
+  "capsule-tabs": {
+    "title": "CapsuleTabs",
+    "subtitle": "胶囊标签页",
+    "category": "导航",
+    "order": 210,
+    "description": "胶囊风格的标签页。",
+    "whenToUse": [
+      "选项数量较少时使用。",
+      "适合移动端分类切换。",
+      "支持禁用选项。"
+    ]
+  },
+  "jumbo-tabs": {
+    "title": "JumboTabs",
+    "subtitle": "大号标签页",
+    "category": "导航",
+    "order": 220,
+    "description": "带描述的大号标签页。",
+    "whenToUse": [
+      "需要展示更多说明时使用。",
+      "适合设置页分类。",
+      "支持禁用选项。"
+    ]
+  },
+  "nav-bar": {
+    "title": "NavBar",
+    "subtitle": "导航栏",
+    "category": "导航",
+    "order": 230,
+    "description": "页面内的导航栏。",
+    "whenToUse": [
+      "需要返回与标题时使用。",
+      "支持左右自定义。",
+      "可关闭返回按钮。"
+    ]
+  },
+  "app-bar": {
+    "title": "AppBar",
+    "subtitle": "应用栏",
+    "category": "导航",
+    "order": 240,
+    "description": "顶部应用栏。",
+    "whenToUse": [
+      "展示页面标题与操作。",
+      "支持多个操作图标。",
+      "支持自定义左侧内容。"
+    ]
+  },
+  "side-bar": {
+    "title": "SideBar",
+    "subtitle": "侧边导航",
+    "category": "导航",
+    "order": 250,
+    "description": "侧边分类导航。",
+    "whenToUse": [
+      "页面内分类切换。",
+      "支持角标。",
+      "适合移动端侧栏。"
+    ]
+  },
+  "anchor": {
+    "title": "Anchor",
+    "subtitle": "锚点",
+    "category": "导航",
+    "order": 260,
+    "description": "长页面的锚点导航。",
+    "whenToUse": [
+      "页面内容较长时使用。",
+      "支持水平与垂直方向。",
+      "支持滚动联动。"
+    ]
+  },
+  "affix": {
+    "title": "Affix",
+    "subtitle": "固钉",
+    "category": "导航",
+    "order": 270,
+    "description": "滚动时固定内容。",
+    "whenToUse": [
+      "需要固定操作区时使用。",
+      "支持顶部与底部固定。",
+      "可监听固定状态。"
+    ]
   }
 }

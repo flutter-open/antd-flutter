@@ -1,0 +1,20 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "标签项。"
+  },
+  {
+    "property": "childBuilder",
+    "type": "Widget Function(...)?",
+    "defaultValue": "-",
+    "description": "内容构建。"
+  },
+  {
+    "property": "disabledOf",
+    "type": "bool Function(T)?",
+    "defaultValue": "-",
+    "description": "禁用判断。"
+  }
+]
