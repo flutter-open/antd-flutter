@@ -177,4 +177,122 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get demoClose => 'Close';
+
+  @override
+  String get themeEditorTitle => 'Theme Editor';
+
+  @override
+  String get themeEditorSubtitle =>
+      'Edit seed tokens; changes apply to the global theme and preview instantly.';
+
+  @override
+  String get themeEditorGlobal => 'Global';
+
+  @override
+  String get themeEditorTabColor => 'Color';
+
+  @override
+  String get themeEditorTabSize => 'Size';
+
+  @override
+  String get themeEditorTabStyle => 'Style';
+
+  @override
+  String get themeEditorColorPrimary => 'Brand Color';
+
+  @override
+  String get themeEditorColorSuccess => 'Success Color';
+
+  @override
+  String get themeEditorColorWarning => 'Warning Color';
+
+  @override
+  String get themeEditorColorError => 'Error Color';
+
+  @override
+  String get themeEditorColorInfo => 'Info Color';
+
+  @override
+  String get themeEditorColorLink => 'Link Color';
+
+  @override
+  String get themeEditorColorTextBase => 'Text Base';
+
+  @override
+  String get themeEditorColorBgBase => 'Background Base';
+
+  @override
+  String get themeEditorFontSize => 'Font Size';
+
+  @override
+  String get themeEditorBorderRadius => 'Border Radius';
+
+  @override
+  String get themeEditorControlHeight => 'Control Height';
+
+  @override
+  String get themeEditorSizeUnit => 'Size Unit';
+
+  @override
+  String get themeEditorLineWidth => 'Line Width';
+
+  @override
+  String get themeEditorWireframe => 'Wireframe';
+
+  @override
+  String get themeEditorFontFamily => 'Font Family';
+
+  @override
+  String get themeEditorReset => 'Reset';
+
+  @override
+  String get themeEditorExport => 'Export';
+
+  @override
+  String get themeEditorExportTitle => 'Export theme config';
+
+  @override
+  String get themeEditorExportHint =>
+      'The JSON below matches AntSeedToken fields and can be passed to ConfigProvider.';
+
+  @override
+  String get themeEditorCopyJson => 'Copy JSON';
+
+  @override
+  String get themeEditorCopied => 'Copied to clipboard';
+
+  @override
+  String get themeEditorPreview => 'Preview';
+
+  @override
+  String get themeEditorLight => 'Light';
+
+  @override
+  String get themeEditorDark => 'Dark';
+
+  @override
+  String get themeEditorPreviewCard => 'Components';
+
+  @override
+  String get themeEditorPreviewParagraph =>
+      'Sample text for previewing font size, line height and text color.';
+
+  @override
+  String get themeEditorPreviewForm => 'Form & Feedback';
+
+  @override
+  String get themeEditorPreviewInput => 'Type something';
+
+  @override
+  String get themeEditorPreviewSwitch => 'Switch';
+
+  @override
+  String get themeEditorPreviewAlert =>
+      'Saved. The theme is applied instantly.';
+
+  @override
+  String get themeEditorColorShadow => 'Shadow Color';
+
+  @override
+  String get themeEditorFocusOutline => 'Focus Outline';
 }

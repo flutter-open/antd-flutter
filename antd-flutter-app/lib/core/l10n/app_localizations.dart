@@ -410,6 +410,234 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'关闭'**
   String get demoClose;
+
+  /// No description provided for @themeEditorTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'主题编辑器'**
+  String get themeEditorTitle;
+
+  /// No description provided for @themeEditorSubtitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'编辑 Seed Token，实时作用于全局主题与预览区。'**
+  String get themeEditorSubtitle;
+
+  /// No description provided for @themeEditorGlobal.
+  ///
+  /// In zh, this message translates to:
+  /// **'全局'**
+  String get themeEditorGlobal;
+
+  /// No description provided for @themeEditorTabColor.
+  ///
+  /// In zh, this message translates to:
+  /// **'色彩'**
+  String get themeEditorTabColor;
+
+  /// No description provided for @themeEditorTabSize.
+  ///
+  /// In zh, this message translates to:
+  /// **'尺寸'**
+  String get themeEditorTabSize;
+
+  /// No description provided for @themeEditorTabStyle.
+  ///
+  /// In zh, this message translates to:
+  /// **'风格'**
+  String get themeEditorTabStyle;
+
+  /// No description provided for @themeEditorColorPrimary.
+  ///
+  /// In zh, this message translates to:
+  /// **'品牌色'**
+  String get themeEditorColorPrimary;
+
+  /// No description provided for @themeEditorColorSuccess.
+  ///
+  /// In zh, this message translates to:
+  /// **'成功色'**
+  String get themeEditorColorSuccess;
+
+  /// No description provided for @themeEditorColorWarning.
+  ///
+  /// In zh, this message translates to:
+  /// **'警告色'**
+  String get themeEditorColorWarning;
+
+  /// No description provided for @themeEditorColorError.
+  ///
+  /// In zh, this message translates to:
+  /// **'错误色'**
+  String get themeEditorColorError;
+
+  /// No description provided for @themeEditorColorInfo.
+  ///
+  /// In zh, this message translates to:
+  /// **'信息色'**
+  String get themeEditorColorInfo;
+
+  /// No description provided for @themeEditorColorLink.
+  ///
+  /// In zh, this message translates to:
+  /// **'链接色'**
+  String get themeEditorColorLink;
+
+  /// No description provided for @themeEditorColorTextBase.
+  ///
+  /// In zh, this message translates to:
+  /// **'文本基色'**
+  String get themeEditorColorTextBase;
+
+  /// No description provided for @themeEditorColorBgBase.
+  ///
+  /// In zh, this message translates to:
+  /// **'背景基色'**
+  String get themeEditorColorBgBase;
+
+  /// No description provided for @themeEditorFontSize.
+  ///
+  /// In zh, this message translates to:
+  /// **'基础字号'**
+  String get themeEditorFontSize;
+
+  /// No description provided for @themeEditorBorderRadius.
+  ///
+  /// In zh, this message translates to:
+  /// **'基础圆角'**
+  String get themeEditorBorderRadius;
+
+  /// No description provided for @themeEditorControlHeight.
+  ///
+  /// In zh, this message translates to:
+  /// **'控件高度'**
+  String get themeEditorControlHeight;
+
+  /// No description provided for @themeEditorSizeUnit.
+  ///
+  /// In zh, this message translates to:
+  /// **'尺寸单元'**
+  String get themeEditorSizeUnit;
+
+  /// No description provided for @themeEditorLineWidth.
+  ///
+  /// In zh, this message translates to:
+  /// **'线宽'**
+  String get themeEditorLineWidth;
+
+  /// No description provided for @themeEditorWireframe.
+  ///
+  /// In zh, this message translates to:
+  /// **'线框风格'**
+  String get themeEditorWireframe;
+
+  /// No description provided for @themeEditorFontFamily.
+  ///
+  /// In zh, this message translates to:
+  /// **'字体族'**
+  String get themeEditorFontFamily;
+
+  /// No description provided for @themeEditorReset.
+  ///
+  /// In zh, this message translates to:
+  /// **'重置'**
+  String get themeEditorReset;
+
+  /// No description provided for @themeEditorExport.
+  ///
+  /// In zh, this message translates to:
+  /// **'导出配置'**
+  String get themeEditorExport;
+
+  /// No description provided for @themeEditorExportTitle.
+  ///
+  /// In zh, this message translates to:
+  /// **'导出主题配置'**
+  String get themeEditorExportTitle;
+
+  /// No description provided for @themeEditorExportHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'以下 JSON 与 AntSeedToken 字段一致，可直接用于 ConfigProvider。'**
+  String get themeEditorExportHint;
+
+  /// No description provided for @themeEditorCopyJson.
+  ///
+  /// In zh, this message translates to:
+  /// **'复制 JSON'**
+  String get themeEditorCopyJson;
+
+  /// No description provided for @themeEditorCopied.
+  ///
+  /// In zh, this message translates to:
+  /// **'已复制到剪贴板'**
+  String get themeEditorCopied;
+
+  /// No description provided for @themeEditorPreview.
+  ///
+  /// In zh, this message translates to:
+  /// **'预览'**
+  String get themeEditorPreview;
+
+  /// No description provided for @themeEditorLight.
+  ///
+  /// In zh, this message translates to:
+  /// **'亮色'**
+  String get themeEditorLight;
+
+  /// No description provided for @themeEditorDark.
+  ///
+  /// In zh, this message translates to:
+  /// **'暗色'**
+  String get themeEditorDark;
+
+  /// No description provided for @themeEditorPreviewCard.
+  ///
+  /// In zh, this message translates to:
+  /// **'组件预览'**
+  String get themeEditorPreviewCard;
+
+  /// No description provided for @themeEditorPreviewParagraph.
+  ///
+  /// In zh, this message translates to:
+  /// **'这是一段用于预览字号、行高与文本颜色的示例文字。'**
+  String get themeEditorPreviewParagraph;
+
+  /// No description provided for @themeEditorPreviewForm.
+  ///
+  /// In zh, this message translates to:
+  /// **'表单与反馈'**
+  String get themeEditorPreviewForm;
+
+  /// No description provided for @themeEditorPreviewInput.
+  ///
+  /// In zh, this message translates to:
+  /// **'请输入内容'**
+  String get themeEditorPreviewInput;
+
+  /// No description provided for @themeEditorPreviewSwitch.
+  ///
+  /// In zh, this message translates to:
+  /// **'开关'**
+  String get themeEditorPreviewSwitch;
+
+  /// No description provided for @themeEditorPreviewAlert.
+  ///
+  /// In zh, this message translates to:
+  /// **'操作成功，主题已即时生效。'**
+  String get themeEditorPreviewAlert;
+
+  /// No description provided for @themeEditorColorShadow.
+  ///
+  /// In zh, this message translates to:
+  /// **'阴影色'**
+  String get themeEditorColorShadow;
+
+  /// No description provided for @themeEditorFocusOutline.
+  ///
+  /// In zh, this message translates to:
+  /// **'聚焦描边'**
+  String get themeEditorFocusOutline;
 }
 
 class _AppLocalizationsDelegate

@@ -169,6 +169,121 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get demoClose => '关闭';
+
+  @override
+  String get themeEditorTitle => '主题编辑器';
+
+  @override
+  String get themeEditorSubtitle => '编辑 Seed Token，实时作用于全局主题与预览区。';
+
+  @override
+  String get themeEditorGlobal => '全局';
+
+  @override
+  String get themeEditorTabColor => '色彩';
+
+  @override
+  String get themeEditorTabSize => '尺寸';
+
+  @override
+  String get themeEditorTabStyle => '风格';
+
+  @override
+  String get themeEditorColorPrimary => '品牌色';
+
+  @override
+  String get themeEditorColorSuccess => '成功色';
+
+  @override
+  String get themeEditorColorWarning => '警告色';
+
+  @override
+  String get themeEditorColorError => '错误色';
+
+  @override
+  String get themeEditorColorInfo => '信息色';
+
+  @override
+  String get themeEditorColorLink => '链接色';
+
+  @override
+  String get themeEditorColorTextBase => '文本基色';
+
+  @override
+  String get themeEditorColorBgBase => '背景基色';
+
+  @override
+  String get themeEditorFontSize => '基础字号';
+
+  @override
+  String get themeEditorBorderRadius => '基础圆角';
+
+  @override
+  String get themeEditorControlHeight => '控件高度';
+
+  @override
+  String get themeEditorSizeUnit => '尺寸单元';
+
+  @override
+  String get themeEditorLineWidth => '线宽';
+
+  @override
+  String get themeEditorWireframe => '线框风格';
+
+  @override
+  String get themeEditorFontFamily => '字体族';
+
+  @override
+  String get themeEditorReset => '重置';
+
+  @override
+  String get themeEditorExport => '导出配置';
+
+  @override
+  String get themeEditorExportTitle => '导出主题配置';
+
+  @override
+  String get themeEditorExportHint =>
+      '以下 JSON 与 AntSeedToken 字段一致，可直接用于 ConfigProvider。';
+
+  @override
+  String get themeEditorCopyJson => '复制 JSON';
+
+  @override
+  String get themeEditorCopied => '已复制到剪贴板';
+
+  @override
+  String get themeEditorPreview => '预览';
+
+  @override
+  String get themeEditorLight => '亮色';
+
+  @override
+  String get themeEditorDark => '暗色';
+
+  @override
+  String get themeEditorPreviewCard => '组件预览';
+
+  @override
+  String get themeEditorPreviewParagraph => '这是一段用于预览字号、行高与文本颜色的示例文字。';
+
+  @override
+  String get themeEditorPreviewForm => '表单与反馈';
+
+  @override
+  String get themeEditorPreviewInput => '请输入内容';
+
+  @override
+  String get themeEditorPreviewSwitch => '开关';
+
+  @override
+  String get themeEditorPreviewAlert => '操作成功，主题已即时生效。';
+
+  @override
+  String get themeEditorColorShadow => '阴影色';
+
+  @override
+  String get themeEditorFocusOutline => '聚焦描边';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -335,4 +450,119 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get demoClose => '關閉';
+
+  @override
+  String get themeEditorTitle => '主題編輯器';
+
+  @override
+  String get themeEditorSubtitle => '編輯 Seed Token，即時作用於全域主題與預覽區。';
+
+  @override
+  String get themeEditorGlobal => '全域';
+
+  @override
+  String get themeEditorTabColor => '色彩';
+
+  @override
+  String get themeEditorTabSize => '尺寸';
+
+  @override
+  String get themeEditorTabStyle => '風格';
+
+  @override
+  String get themeEditorColorPrimary => '品牌色';
+
+  @override
+  String get themeEditorColorSuccess => '成功色';
+
+  @override
+  String get themeEditorColorWarning => '警告色';
+
+  @override
+  String get themeEditorColorError => '錯誤色';
+
+  @override
+  String get themeEditorColorInfo => '資訊色';
+
+  @override
+  String get themeEditorColorLink => '連結色';
+
+  @override
+  String get themeEditorColorTextBase => '文字基色';
+
+  @override
+  String get themeEditorColorBgBase => '背景基色';
+
+  @override
+  String get themeEditorFontSize => '基礎字號';
+
+  @override
+  String get themeEditorBorderRadius => '基礎圓角';
+
+  @override
+  String get themeEditorControlHeight => '控件高度';
+
+  @override
+  String get themeEditorSizeUnit => '尺寸單元';
+
+  @override
+  String get themeEditorLineWidth => '線寬';
+
+  @override
+  String get themeEditorWireframe => '線框風格';
+
+  @override
+  String get themeEditorFontFamily => '字體族';
+
+  @override
+  String get themeEditorReset => '重置';
+
+  @override
+  String get themeEditorExport => '匯出配置';
+
+  @override
+  String get themeEditorExportTitle => '匯出主題配置';
+
+  @override
+  String get themeEditorExportHint =>
+      '以下 JSON 與 AntSeedToken 欄位一致，可直接用於 ConfigProvider。';
+
+  @override
+  String get themeEditorCopyJson => '複製 JSON';
+
+  @override
+  String get themeEditorCopied => '已複製到剪貼簿';
+
+  @override
+  String get themeEditorPreview => '預覽';
+
+  @override
+  String get themeEditorLight => '亮色';
+
+  @override
+  String get themeEditorDark => '暗色';
+
+  @override
+  String get themeEditorPreviewCard => '元件預覽';
+
+  @override
+  String get themeEditorPreviewParagraph => '這是一段用於預覽字號、行高與文字顏色的範例文字。';
+
+  @override
+  String get themeEditorPreviewForm => '表單與回饋';
+
+  @override
+  String get themeEditorPreviewInput => '請輸入內容';
+
+  @override
+  String get themeEditorPreviewSwitch => '開關';
+
+  @override
+  String get themeEditorPreviewAlert => '操作成功，主題已即時生效。';
+
+  @override
+  String get themeEditorColorShadow => '陰影色';
+
+  @override
+  String get themeEditorFocusOutline => '聚焦描邊';
 }
