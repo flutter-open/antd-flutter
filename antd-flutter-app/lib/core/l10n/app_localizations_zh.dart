@@ -125,6 +125,20 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get homeQuickIssueDesc => '提交缺陷或组件需求';
+
+  @override
+  String get componentsSearchHint => '搜索组件';
+
+  @override
+  String componentsTotal(int count) {
+    return '共 $count 个组件';
+  }
+
+  @override
+  String get componentsSelectHint => '从左侧选择一个组件查看详情';
+
+  @override
+  String get componentsEmpty => '没有匹配的组件';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -247,4 +261,18 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get homeQuickIssueDesc => '提交缺陷或元件需求';
+
+  @override
+  String get componentsSearchHint => '搜尋元件';
+
+  @override
+  String componentsTotal(int count) {
+    return '共 $count 個元件';
+  }
+
+  @override
+  String get componentsSelectHint => '從左側選擇一個元件查看詳情';
+
+  @override
+  String get componentsEmpty => '沒有符合的元件';
 }

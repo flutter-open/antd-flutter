@@ -37,5 +37,9 @@
   "homeQuickDesign": "Design guide",
   "homeQuickDesignDesc": "Colors, typography, spacing and shadows",
   "homeQuickIssue": "Report an issue",
-  "homeQuickIssueDesc": "File a bug or request a component"
+  "homeQuickIssueDesc": "File a bug or request a component",
+  "componentsSearchHint": "Search components",
+  "componentsTotal": "{count} components",
+  "componentsSelectHint": "Select a component on the left to view details",
+  "componentsEmpty": "No matching components"
 }

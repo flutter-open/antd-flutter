@@ -37,5 +37,16 @@
   "homeQuickDesign": "设计指南",
   "homeQuickDesignDesc": "颜色、字体、间距与阴影规范",
   "homeQuickIssue": "问题反馈",
-  "homeQuickIssueDesc": "提交缺陷或组件需求"
+  "homeQuickIssueDesc": "提交缺陷或组件需求",
+  "componentsSearchHint": "搜索组件",
+  "componentsTotal": "共 {count} 个组件",
+  "componentsSelectHint": "从左侧选择一个组件查看详情",
+  "componentsEmpty": "没有匹配的组件",
+  "@componentsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

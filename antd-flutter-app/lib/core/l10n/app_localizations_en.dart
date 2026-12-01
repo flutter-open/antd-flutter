@@ -132,4 +132,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeQuickIssueDesc => 'File a bug or request a component';
+
+  @override
+  String get componentsSearchHint => 'Search components';
+
+  @override
+  String componentsTotal(int count) {
+    return '$count components';
+  }
+
+  @override
+  String get componentsSelectHint =>
+      'Select a component on the left to view details';
+
+  @override
+  String get componentsEmpty => 'No matching components';
 }

@@ -37,5 +37,9 @@
   "homeQuickDesign": "設計指南",
   "homeQuickDesignDesc": "顏色、字體、間距與陰影規範",
   "homeQuickIssue": "問題回饋",
-  "homeQuickIssueDesc": "提交缺陷或元件需求"
+  "homeQuickIssueDesc": "提交缺陷或元件需求",
+  "componentsSearchHint": "搜尋元件",
+  "componentsTotal": "共 {count} 個元件",
+  "componentsSelectHint": "從左側選擇一個元件查看詳情",
+  "componentsEmpty": "沒有符合的元件"
 }

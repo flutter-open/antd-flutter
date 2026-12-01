@@ -13,14 +13,14 @@ import 'dart:convert';
 import 'dart:io';
 
 const String demosDir = 'lib/features/components/demos';
-const String registryPath = '$demosDir/demo_registry.g.dart';
+const String registryPath = '$demosDir/demo_registry.generated.dart';
 const String assetsRoot = 'assets/demo-src';
 const String apiDocsDir = 'api_docs';
 
 const Set<String> _ignoredFiles = <String>{
   'demo_models.dart',
   'demo_registry.dart',
-  'demo_registry.g.dart',
+  'demo_registry.generated.dart',
   'manifest.json',
   'component_demo_page.dart',
 };

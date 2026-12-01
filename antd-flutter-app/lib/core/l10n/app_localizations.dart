@@ -326,6 +326,30 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'提交缺陷或组件需求'**
   String get homeQuickIssueDesc;
+
+  /// No description provided for @componentsSearchHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'搜索组件'**
+  String get componentsSearchHint;
+
+  /// No description provided for @componentsTotal.
+  ///
+  /// In zh, this message translates to:
+  /// **'共 {count} 个组件'**
+  String componentsTotal(int count);
+
+  /// No description provided for @componentsSelectHint.
+  ///
+  /// In zh, this message translates to:
+  /// **'从左侧选择一个组件查看详情'**
+  String get componentsSelectHint;
+
+  /// No description provided for @componentsEmpty.
+  ///
+  /// In zh, this message translates to:
+  /// **'没有匹配的组件'**
+  String get componentsEmpty;
 }
 
 class _AppLocalizationsDelegate
