@@ -270,55 +270,69 @@ class _Principles extends StatelessWidget {
         l10n.designPrincipleGrowthDesc,
       ),
     ];
-    return Wrap(
-      spacing: theme.s(16),
-      runSpacing: theme.s(16),
-      children: <Widget>[
-        for (final (IconData icon, String title, String desc) in items)
-          SizedBox(
-            width: 300,
-            child: AntCard(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: <Widget>[
-                  Container(
-                    width: 40,
-                    height: 40,
-                    decoration: BoxDecoration(
-                      color: theme.colorPrimaryBg,
-                      borderRadius: BorderRadius.circular(theme.borderRadius),
-                    ),
-                    child: Center(
-                      child: AntdIcon(
-                        icon,
-                        color: theme.colorPrimary,
-                        size: 20,
+    return LayoutBuilder(
+      builder: (BuildContext context, BoxConstraints constraints) {
+        final double spacing = theme.s(16);
+        final int columns = constraints.maxWidth >= 900
+            ? 3
+            : constraints.maxWidth >= 600
+            ? 2
+            : 1;
+        final double cardWidth =
+            (constraints.maxWidth - spacing * (columns - 1)) / columns;
+        return Wrap(
+          spacing: spacing,
+          runSpacing: spacing,
+          children: <Widget>[
+            for (final (IconData icon, String title, String desc) in items)
+              SizedBox(
+                width: cardWidth,
+                child: AntCard(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Container(
+                        width: 40,
+                        height: 40,
+                        decoration: BoxDecoration(
+                          color: theme.colorPrimaryBg,
+                          borderRadius: BorderRadius.circular(
+                            theme.borderRadius,
+                          ),
+                        ),
+                        child: Center(
+                          child: AntdIcon(
+                            icon,
+                            color: theme.colorPrimary,
+                            size: 20,
+                          ),
+                        ),
                       ),
-                    ),
+                      SizedBox(height: theme.s(12)),
+                      Text(
+                        title,
+                        style: TextStyle(
+                          fontSize: theme.font.fontSizeLG,
+                          fontWeight: FontWeight.w600,
+                          color: theme.colorText,
+                        ),
+                      ),
+                      SizedBox(height: theme.s(6)),
+                      Text(
+                        desc,
+                        style: TextStyle(
+                          fontSize: theme.font.fontSizeSM,
+                          height: 1.7,
+                          color: theme.colorTextSecondary,
+                        ),
+                      ),
+                    ],
                   ),
-                  SizedBox(height: theme.s(12)),
-                  Text(
-                    title,
-                    style: TextStyle(
-                      fontSize: theme.font.fontSizeLG,
-                      fontWeight: FontWeight.w600,
-                      color: theme.colorText,
-                    ),
-                  ),
-                  SizedBox(height: theme.s(6)),
-                  Text(
-                    desc,
-                    style: TextStyle(
-                      fontSize: theme.font.fontSizeSM,
-                      height: 1.7,
-                      color: theme.colorTextSecondary,
-                    ),
-                  ),
-                ],
+                ),
               ),
-            ),
-          ),
-      ],
+          ],
+        );
+      },
     );
   }
 }

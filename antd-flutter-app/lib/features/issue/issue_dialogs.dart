@@ -21,10 +21,7 @@ String githubErrorText(AppLocalizations l10n, Object error) {
 }
 
 /// 请求用户输入 PAT；保存成功后返回 token。
-Future<String?> promptGithubToken(
-  BuildContext context,
-  WidgetRef ref,
-) async {
+Future<String?> promptGithubToken(BuildContext context, WidgetRef ref) async {
   final AppLocalizations l10n = AppLocalizations.of(context)!;
   final AntThemeData theme = AntTheme.of(context);
   final TextEditingController controller = TextEditingController();

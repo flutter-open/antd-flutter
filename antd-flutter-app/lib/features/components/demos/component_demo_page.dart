@@ -88,9 +88,9 @@ class _ComponentDemoPageState extends State<ComponentDemoPage> {
 
   @override
   Widget build(BuildContext context) {
-    final AntdComponentDemo? component =
-        antdComponentDemos.where((AntdComponentDemo item) => item.id == widget.id)
-            .firstOrNull;
+    final AntdComponentDemo? component = antdComponentDemos
+        .where((AntdComponentDemo item) => item.id == widget.id)
+        .firstOrNull;
     return ComponentsSplitView(
       list: ComponentListPane(selectedId: widget.id),
       detail: _buildDetail(context, component),
@@ -228,10 +228,14 @@ class _DemoSectionState extends State<_DemoSection> {
     Navigator.of(context, rootNavigator: true).push<void>(
       PageRouteBuilder<void>(
         opaque: true,
-        pageBuilder: (BuildContext context, Animation<double> animation,
-            Animation<double> secondaryAnimation) {
-          return _FullscreenDemo(showcase: widget.showcase);
-        },
+        pageBuilder:
+            (
+              BuildContext context,
+              Animation<double> animation,
+              Animation<double> secondaryAnimation,
+            ) {
+              return _FullscreenDemo(showcase: widget.showcase);
+            },
       ),
     );
   }
@@ -246,9 +250,7 @@ class _DemoSectionState extends State<_DemoSection> {
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(theme.borderRadiusLG),
         border: Border.all(
-          color: widget.highlighted
-              ? theme.colorPrimary
-              : Colors.transparent,
+          color: widget.highlighted ? theme.colorPrimary : Colors.transparent,
         ),
       ),
       child: Column(
@@ -328,7 +330,8 @@ class _DemoSectionState extends State<_DemoSection> {
                     padding: EdgeInsets.only(top: theme.s(8)),
                     child: AntdCodeBlock(
                       assetPath: widget.showcase.assetPath,
-                      title: '${widget.componentId}/${widget.showcase.name}.dart',
+                      title:
+                          '${widget.componentId}/${widget.showcase.name}.dart',
                     ),
                   )
                 : const SizedBox.shrink(),

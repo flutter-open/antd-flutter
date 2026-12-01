@@ -70,7 +70,9 @@ class IssueList extends _$IssueList {
 @riverpod
 Future<GithubIssueCounts> issueCounts(Ref ref) {
   final String? componentId = ref.watch(issueFilterProvider);
-  return ref.watch(githubApiClientProvider).issueCounts(componentId: componentId);
+  return ref
+      .watch(githubApiClientProvider)
+      .issueCounts(componentId: componentId);
 }
 
 /// 详情 + 评论。

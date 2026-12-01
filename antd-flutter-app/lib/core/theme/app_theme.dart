@@ -1,7 +1,8 @@
 import 'package:antd_flutter_plus/antd_flutter_plus.dart';
 
 /// 亮色主题数据：种子经组件库派生链生成完整 token。
-AntThemeData buildLightTheme(AntSeedToken seed) => AntThemeData.light(seed: seed);
+AntThemeData buildLightTheme(AntSeedToken seed) =>
+    AntThemeData.light(seed: seed);
 
 /// 暗色主题数据。
 AntThemeData buildDarkTheme(AntSeedToken seed) => AntThemeData.dark(seed: seed);

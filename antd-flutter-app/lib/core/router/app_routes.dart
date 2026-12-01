@@ -17,5 +17,6 @@ abstract final class AntdRoutes {
 
   static String componentDetail(String id) => '$components/$id';
 
-  static String componentDemo(String id, String demo) => '$components/$id/$demo';
+  static String componentDemo(String id, String demo) =>
+      '$components/$id/$demo';
 }

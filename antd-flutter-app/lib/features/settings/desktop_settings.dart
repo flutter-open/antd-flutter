@@ -13,33 +13,30 @@ class DesktopSettings extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context)!;
     final AntThemeData theme = AntTheme.of(context);
-    final AsyncValue<AntdWindowSettings> settings =
-        ref.watch(antdWindowSettingsProvider);
+    final AsyncValue<AntdWindowSettings> settings = ref.watch(
+      antdWindowSettingsProvider,
+    );
     return settings.when(
       loading: () => const Padding(
         padding: EdgeInsets.all(12),
         child: Center(child: AntSpin()),
       ),
-      error: (Object error, StackTrace stack) => Text(
-        '$error',
-        style: TextStyle(color: theme.colorError),
-      ),
+      error: (Object error, StackTrace stack) =>
+          Text('$error', style: TextStyle(color: theme.colorError)),
       data: (AntdWindowSettings data) {
         final List<_Preset> presets = <_Preset>[
-          _Preset('compact', l10n.settingsPresetCompact,
-              const Size(960, 600)),
-          _Preset('default', l10n.settingsPresetDefault,
-              AntdWindowManager.defaultSize),
-          _Preset('wide', l10n.settingsPresetWide,
-              const Size(1600, 1000)),
+          _Preset('compact', l10n.settingsPresetCompact, const Size(960, 600)),
+          _Preset(
+            'default',
+            l10n.settingsPresetDefault,
+            AntdWindowManager.defaultSize,
+          ),
+          _Preset('wide', l10n.settingsPresetWide, const Size(1600, 1000)),
           if (data.screenSize != null)
             _Preset(
               'fit',
               l10n.settingsPresetFit,
-              Size(
-                data.screenSize!.width * 0.9,
-                data.screenSize!.height * 0.9,
-              ),
+              Size(data.screenSize!.width * 0.9, data.screenSize!.height * 0.9),
             ),
         ];
         return Column(

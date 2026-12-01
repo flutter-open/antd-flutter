@@ -20,5 +20,6 @@ class AntdPrivacyNotifier extends Notifier<bool> {
   }
 }
 
-final antdPrivacyAgreedProvider =
-    NotifierProvider<AntdPrivacyNotifier, bool>(AntdPrivacyNotifier.new);
+final antdPrivacyAgreedProvider = NotifierProvider<AntdPrivacyNotifier, bool>(
+  AntdPrivacyNotifier.new,
+);

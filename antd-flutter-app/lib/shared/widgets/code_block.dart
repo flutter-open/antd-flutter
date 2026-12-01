@@ -91,7 +91,9 @@ class _AntdCodeBlockState extends State<AntdCodeBlock> {
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
                 color: theme.colorFillTertiary,
-                borderRadius: BorderRadius.circular(theme.radius.borderRadiusLG),
+                borderRadius: BorderRadius.circular(
+                  theme.radius.borderRadiusLG,
+                ),
               ),
               child: SingleChildScrollView(
                 scrollDirection: Axis.horizontal,

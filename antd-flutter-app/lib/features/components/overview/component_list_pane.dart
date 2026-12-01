@@ -55,7 +55,8 @@ class _ComponentListPaneState extends ConsumerState<ComponentListPane> {
     final Map<String, List<AntdComponentDemo>> grouped =
         <String, List<AntdComponentDemo>>{};
     for (final AntdComponentDemo component in matched) {
-      grouped.putIfAbsent(component.category, () => <AntdComponentDemo>[])
+      grouped
+          .putIfAbsent(component.category, () => <AntdComponentDemo>[])
           .add(component);
     }
     final List<String> categories = grouped.keys.toList()
@@ -87,9 +88,7 @@ class _ComponentListPaneState extends ConsumerState<ComponentListPane> {
             value: query,
             placeholder: l10n.componentsSearchHint,
             onChange: (String value) {
-              ref
-                  .read(componentSearchQueryProvider.notifier)
-                  .setQuery(value);
+              ref.read(componentSearchQueryProvider.notifier).setQuery(value);
             },
             onClear: () {
               ref.read(componentSearchQueryProvider.notifier).setQuery('');
@@ -116,11 +115,7 @@ class _ComponentListPaneState extends ConsumerState<ComponentListPane> {
               defaultActiveKey: categories,
               bordered: false,
               size: AntCollapseSize.small,
-              labelBuilder: (
-                BuildContext context,
-                String category,
-                int index,
-              ) {
+              labelBuilder: (BuildContext context, String category, int index) {
                 return Text(
                   category,
                   style: TextStyle(
@@ -130,21 +125,15 @@ class _ComponentListPaneState extends ConsumerState<ComponentListPane> {
                   ),
                 );
               },
-              childBuilder: (
-                BuildContext context,
-                String category,
-                int index,
-              ) {
+              childBuilder: (BuildContext context, String category, int index) {
                 final List<AntdComponentDemo> items = grouped[category]!;
                 return Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
                     for (final AntdComponentDemo item in items)
                       AntListItem(
-                        onTap: () => AntdNavigator.goComponentDetail(
-                          context,
-                          item.id,
-                        ),
+                        onTap: () =>
+                            AntdNavigator.goComponentDetail(context, item.id),
                         content: _ComponentListTile(
                           item: item,
                           selected: item.id == widget.selectedId,

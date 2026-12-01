@@ -14,8 +14,7 @@ class AntdUpgradeManager {
   Future<String> downloadAsset(
     AntdReleaseAsset asset,
     void Function(int received, int total) onProgress,
-  ) =>
-      Future<String>.error(UnsupportedError('Web 不支持下载安装包'));
+  ) => Future<String>.error(UnsupportedError('Web 不支持下载安装包'));
 
   Future<void> installPackage(String path) =>
       Future<void>.error(UnsupportedError('Web 不支持安装'));

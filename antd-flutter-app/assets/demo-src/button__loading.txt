@@ -20,11 +20,7 @@ class LoadingButtonDemo extends StatelessWidget {
           onTap: () {},
           child: const Text('提交中'),
         ),
-        AntButton(
-          loading: true,
-          onTap: () {},
-          child: const Text('加载中'),
-        ),
+        AntButton(loading: true, onTap: () {}, child: const Text('加载中')),
         AntButton(
           type: AntButtonType.primary,
           disabled: true,

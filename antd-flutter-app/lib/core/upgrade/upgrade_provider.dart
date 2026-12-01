@@ -82,18 +82,18 @@ class AntdUpgradeDownload extends _$AntdUpgradeDownload {
     final AntdUpgradeManager manager = ref.read(upgradeManagerProvider);
     state = AntdDownloadState(downloading: true, assetName: asset.name);
     try {
-      final String path = await manager.downloadAsset(
-        asset,
-        (int received, int total) {
-          state = AntdDownloadState(
-            downloading: true,
-            progress: total > 0 ? received / total : 0,
-            received: received,
-            total: total,
-            assetName: asset.name,
-          );
-        },
-      );
+      final String path = await manager.downloadAsset(asset, (
+        int received,
+        int total,
+      ) {
+        state = AntdDownloadState(
+          downloading: true,
+          progress: total > 0 ? received / total : 0,
+          received: received,
+          total: total,
+          assetName: asset.name,
+        );
+      });
       state = AntdDownloadState(
         progress: 1,
         received: state.total,

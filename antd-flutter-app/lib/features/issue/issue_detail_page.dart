@@ -27,10 +27,7 @@ class IssueDetailPage extends ConsumerWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
-            _DetailHeader(
-              number: number,
-              htmlUrl: detail.value?.issue.htmlUrl,
-            ),
+            _DetailHeader(number: number, htmlUrl: detail.value?.issue.htmlUrl),
             Expanded(
               child: detail.when(
                 loading: () => const Center(child: AntSpin()),
@@ -236,7 +233,11 @@ class _CommentCard extends StatelessWidget {
         children: <Widget>[
           Row(
             children: <Widget>[
-              AntdIcon(AntIcons.userOutlined, size: 14, color: theme.colorTextTertiary),
+              AntdIcon(
+                AntIcons.userOutlined,
+                size: 14,
+                color: theme.colorTextTertiary,
+              ),
               SizedBox(width: theme.s(6)),
               Text(
                 comment.userLogin,

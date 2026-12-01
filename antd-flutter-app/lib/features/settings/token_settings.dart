@@ -49,9 +49,8 @@ class _TokenSettingsState extends ConsumerState<TokenSettings> {
               ),
             ),
             TextButton(
-              onPressed: () => launchUrl(
-                Uri.parse('https://github.com/settings/tokens'),
-              ),
+              onPressed: () =>
+                  launchUrl(Uri.parse('https://github.com/settings/tokens')),
               child: Text(l10n.settingsTokenLink),
             ),
           ],

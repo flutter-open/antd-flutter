@@ -19,8 +19,7 @@ Future<void> main() async {
   await AntdDeepLinkManager.instance.init();
 
   final router = createAppRouter(
-    initialLocation:
-        AntdWebUrlManager.consumeRedirectPath() ?? AntdRoutes.home,
+    initialLocation: AntdWebUrlManager.consumeRedirectPath() ?? AntdRoutes.home,
   );
   AntdDeepLinkManager.instance.bindRouter(router);
 

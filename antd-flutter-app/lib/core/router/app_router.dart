@@ -19,96 +19,94 @@ Page<void> _deferredPage(
   GoRouterState state,
   Future<void> Function() load,
   Widget Function() builder,
-) =>
-    NoTransitionPage<void>(
-      key: state.pageKey,
-      child: DeferredPage(load: load, builder: builder),
-    );
+) => NoTransitionPage<void>(
+  key: state.pageKey,
+  child: DeferredPage(load: load, builder: builder),
+);
 
 /// 由 main.dart 调用，initialLocation 支持 Web 404 重定向恢复。
-GoRouter createAppRouter({String initialLocation = AntdRoutes.home}) => GoRouter(
-      initialLocation: initialLocation,
+GoRouter createAppRouter({
+  String initialLocation = AntdRoutes.home,
+}) => GoRouter(
+  initialLocation: initialLocation,
+  routes: [
+    ShellRoute(
+      builder: (context, state, child) => AppShell(child: child),
       routes: [
-        ShellRoute(
-          builder: (context, state, child) => AppShell(child: child),
+        GoRoute(path: AntdRoutes.home, builder: (_, _) => const HomePage()),
+        GoRoute(
+          path: AntdRoutes.components,
+          pageBuilder: (BuildContext context, GoRouterState state) =>
+              _deferredPage(
+                state,
+                components_page.loadLibrary,
+                () => components_page.ComponentsOverviewPage(),
+              ),
           routes: [
-            GoRoute(path: AntdRoutes.home, builder: (_, _) => const HomePage()),
             GoRoute(
-              path: AntdRoutes.components,
-              pageBuilder: (BuildContext context, GoRouterState state) =>
+              path: AntdRoutes.componentIdSegment,
+              pageBuilder: (BuildContext context, GoRouterState s) =>
                   _deferredPage(
-                    state,
-                    components_page.loadLibrary,
-                    () => components_page.ComponentsOverviewPage(),
+                    s,
+                    component_demo_page.loadLibrary,
+                    () => component_demo_page.ComponentDemoPage(
+                      id: s.pathParameters[AntdRoutes.paramComponentId]!,
+                    ),
                   ),
               routes: [
                 GoRoute(
-                  path: AntdRoutes.componentIdSegment,
+                  path: AntdRoutes.componentDemoSegment,
                   pageBuilder: (BuildContext context, GoRouterState s) =>
                       _deferredPage(
                         s,
                         component_demo_page.loadLibrary,
                         () => component_demo_page.ComponentDemoPage(
                           id: s.pathParameters[AntdRoutes.paramComponentId]!,
+                          demo: s.pathParameters[AntdRoutes.paramDemoName],
                         ),
                       ),
-                  routes: [
-                    GoRoute(
-                      path: AntdRoutes.componentDemoSegment,
-                      pageBuilder:
-                          (BuildContext context, GoRouterState s) =>
-                              _deferredPage(
-                                s,
-                                component_demo_page.loadLibrary,
-                                () => component_demo_page.ComponentDemoPage(
-                                  id: s.pathParameters[
-                                      AntdRoutes.paramComponentId]!,
-                                  demo: s.pathParameters[
-                                      AntdRoutes.paramDemoName],
-                                ),
-                              ),
-                    ),
-                  ],
                 ),
               ],
             ),
-            GoRoute(
-              path: AntdRoutes.theme,
-              pageBuilder: (BuildContext context, GoRouterState state) =>
-                  _deferredPage(
-                    state,
-                    theme_editor_page.loadLibrary,
-                    () => theme_editor_page.ThemeEditorPage(),
-                  ),
-            ),
-            GoRoute(
-              path: AntdRoutes.design,
-              pageBuilder: (BuildContext context, GoRouterState state) =>
-                  _deferredPage(
-                    state,
-                    design_page.loadLibrary,
-                    () => design_page.DesignPage(),
-                  ),
-            ),
-            GoRoute(
-              path: AntdRoutes.issue,
-              pageBuilder: (BuildContext context, GoRouterState state) =>
-                  _deferredPage(
-                    state,
-                    issue_page.loadLibrary,
-                    () => issue_page.IssuePage(),
-                  ),
-            ),
-            GoRoute(
-              path: AntdRoutes.settings,
-              pageBuilder: (BuildContext context, GoRouterState state) =>
-                  _deferredPage(
-                    state,
-                    settings_page.loadLibrary,
-                    () => settings_page.SettingsPage(),
-                  ),
-            ),
           ],
         ),
+        GoRoute(
+          path: AntdRoutes.theme,
+          pageBuilder: (BuildContext context, GoRouterState state) =>
+              _deferredPage(
+                state,
+                theme_editor_page.loadLibrary,
+                () => theme_editor_page.ThemeEditorPage(),
+              ),
+        ),
+        GoRoute(
+          path: AntdRoutes.design,
+          pageBuilder: (BuildContext context, GoRouterState state) =>
+              _deferredPage(
+                state,
+                design_page.loadLibrary,
+                () => design_page.DesignPage(),
+              ),
+        ),
+        GoRoute(
+          path: AntdRoutes.issue,
+          pageBuilder: (BuildContext context, GoRouterState state) =>
+              _deferredPage(
+                state,
+                issue_page.loadLibrary,
+                () => issue_page.IssuePage(),
+              ),
+        ),
+        GoRoute(
+          path: AntdRoutes.settings,
+          pageBuilder: (BuildContext context, GoRouterState state) =>
+              _deferredPage(
+                state,
+                settings_page.loadLibrary,
+                () => settings_page.SettingsPage(),
+              ),
+        ),
       ],
-    );
+    ),
+  ],
+);

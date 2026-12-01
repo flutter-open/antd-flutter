@@ -36,7 +36,8 @@ class AntdApp extends ConsumerWidget {
       );
     }
 
-    final isMobile = !kIsWeb &&
+    final isMobile =
+        !kIsWeb &&
         (defaultTargetPlatform == TargetPlatform.android ||
             defaultTargetPlatform == TargetPlatform.iOS);
     if (isMobile && !privacyAgreed) {

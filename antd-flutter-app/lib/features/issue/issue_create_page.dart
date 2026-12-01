@@ -147,16 +147,22 @@ class _IssueCreatePageState extends ConsumerState<IssueCreatePage> {
                         ),
                         decoration: InputDecoration(
                           hintText: l10n.issueFormBodyHint,
-                          hintStyle: TextStyle(color: theme.colorTextPlaceholder),
+                          hintStyle: TextStyle(
+                            color: theme.colorTextPlaceholder,
+                          ),
                           filled: true,
                           fillColor: theme.colorBgContainer,
                           contentPadding: EdgeInsets.all(theme.s(12)),
                           enabledBorder: OutlineInputBorder(
-                            borderRadius: BorderRadius.circular(theme.borderRadius),
+                            borderRadius: BorderRadius.circular(
+                              theme.borderRadius,
+                            ),
                             borderSide: BorderSide(color: theme.colorBorder),
                           ),
                           focusedBorder: OutlineInputBorder(
-                            borderRadius: BorderRadius.circular(theme.borderRadius),
+                            borderRadius: BorderRadius.circular(
+                              theme.borderRadius,
+                            ),
                             borderSide: BorderSide(color: theme.colorPrimary),
                           ),
                         ),

@@ -27,8 +27,9 @@ const Set<String> _ignoredFiles = <String>{
 
 final RegExp _metaPattern = RegExp(r'^//\s*@(\w+):\s*(.*)$');
 final RegExp _kebabPattern = RegExp(r'^[a-z0-9]+(?:-[a-z0-9]+)*$');
-final RegExp _buildDemoPattern =
-    RegExp(r'Widget\s+buildDemo\s*\(\s*BuildContext\s+\w+\s*\)');
+final RegExp _buildDemoPattern = RegExp(
+  r'Widget\s+buildDemo\s*\(\s*BuildContext\s+\w+\s*\)',
+);
 
 class _DemoSpec {
   _DemoSpec({
@@ -116,18 +117,17 @@ List<_DemoSpec> _collectDemos(List<String> errors) {
   final List<_DemoSpec> demos = <_DemoSpec>[];
   final Map<String, Set<String>> seen = <String, Set<String>>{};
 
-  final List<File> files = root
-      .listSync(recursive: true)
-      .whereType<File>()
-      .where((File file) => file.path.endsWith('.dart'))
-      .where((File file) => !_ignoredFiles.contains(_baseName(file.path)))
-      .toList()
-    ..sort((File a, File b) => a.path.compareTo(b.path));
+  final List<File> files =
+      root
+          .listSync(recursive: true)
+          .whereType<File>()
+          .where((File file) => file.path.endsWith('.dart'))
+          .where((File file) => !_ignoredFiles.contains(_baseName(file.path)))
+          .toList()
+        ..sort((File a, File b) => a.path.compareTo(b.path));
 
   for (final File file in files) {
-    final String relative = _relative(file.path).substring(
-      '$demosDir/'.length,
-    );
+    final String relative = _relative(file.path).substring('$demosDir/'.length);
     final List<String> segments = relative.split('/');
     if (segments.length < 2) {
       continue;
@@ -168,8 +168,10 @@ List<_DemoSpec> _collectDemos(List<String> errors) {
       continue;
     }
 
-    final Set<String> componentSeen =
-        seen.putIfAbsent(componentId, () => <String>{});
+    final Set<String> componentSeen = seen.putIfAbsent(
+      componentId,
+      () => <String>{},
+    );
     if (!componentSeen.add(demo)) {
       errors.add('$relative：组件 $componentId 内 @demo "$demo" 重复');
       continue;
@@ -276,7 +278,8 @@ Map<String, String> _buildExpected(
         }
         return a.demo.compareTo(b.demo);
       });
-    final _ComponentMeta meta = manifest[componentId] ??
+    final _ComponentMeta meta =
+        manifest[componentId] ??
         _ComponentMeta(
           title: _titleCase(componentId),
           category: '其他',
@@ -302,8 +305,10 @@ Map<String, String> _buildExpected(
       ..writeln('    showcases: <AntdDemoShowcase>[');
 
     for (final _DemoSpec demo in componentDemos) {
-      final List<Map<String, dynamic>> apiDocs =
-          _readApiDocs(componentId, errors);
+      final List<Map<String, dynamic>> apiDocs = _readApiDocs(
+        componentId,
+        errors,
+      );
       body
         ..writeln('      AntdDemoShowcase(')
         ..writeln('        name: ${_str(demo.demo)},')
@@ -318,8 +323,12 @@ Map<String, String> _buildExpected(
       for (final Map<String, dynamic> entry in apiDocs) {
         body
           ..writeln('          AntdApiDocEntry(')
-          ..writeln('            property: ${_str(entry['property'] as String? ?? '')},')
-          ..writeln('            type: ${_str(entry['type'] as String? ?? '')},')
+          ..writeln(
+            '            property: ${_str(entry['property'] as String? ?? '')},',
+          )
+          ..writeln(
+            '            type: ${_str(entry['type'] as String? ?? '')},',
+          )
           ..writeln(
             '            defaultValue: ${_strOrNull(entry['default'] as String?)},',
           )
@@ -340,9 +349,7 @@ Map<String, String> _buildExpected(
 
   body.writeln('];');
 
-  result[registryPath] = _formatDart(
-    '${registry.toString()}$imports\n$body',
-  );
+  result[registryPath] = _formatDart('${registry.toString()}$imports\n$body');
   return result;
 }
 
@@ -431,8 +438,10 @@ String _formatDart(String content) {
   try {
     final File file = File('${temp.path}/registry.dart');
     file.writeAsStringSync(content);
-    final ProcessResult result =
-        Process.runSync('dart', <String>['format', file.path]);
+    final ProcessResult result = Process.runSync('dart', <String>[
+      'format',
+      file.path,
+    ]);
     if (result.exitCode != 0) {
       throw StateError('dart format 失败：${result.stderr}');
     }
@@ -456,8 +465,10 @@ String _relative(String path) =>
 
 String _titleCase(String value) => value
     .split('-')
-    .map((String part) =>
-        part.isEmpty ? part : '${part[0].toUpperCase()}${part.substring(1)}')
+    .map(
+      (String part) =>
+          part.isEmpty ? part : '${part[0].toUpperCase()}${part.substring(1)}',
+    )
     .join(' ');
 
 String _str(String value) => "'${_escape(value)}'";

@@ -20,12 +20,11 @@ class AntdWindowSettings {
     Size? currentSize,
     Size? screenSize,
     bool? rememberSize,
-  }) =>
-      AntdWindowSettings(
-        currentSize: currentSize ?? this.currentSize,
-        screenSize: screenSize ?? this.screenSize,
-        rememberSize: rememberSize ?? this.rememberSize,
-      );
+  }) => AntdWindowSettings(
+    currentSize: currentSize ?? this.currentSize,
+    screenSize: screenSize ?? this.screenSize,
+    rememberSize: rememberSize ?? this.rememberSize,
+  );
 }
 
 @riverpod
@@ -97,11 +96,13 @@ class AntdWindowSettingsNotifier extends _$AntdWindowSettingsNotifier {
       return;
     }
     final Size size = await AntdWindowManager.currentSize();
-    final AntdWindowSettings current = state.value ?? const AntdWindowSettings(
-      currentSize: AntdWindowManager.defaultSize,
-      screenSize: null,
-      rememberSize: false,
-    );
+    final AntdWindowSettings current =
+        state.value ??
+        const AntdWindowSettings(
+          currentSize: AntdWindowManager.defaultSize,
+          screenSize: null,
+          rememberSize: false,
+        );
     state = AsyncData(current.copyWith(currentSize: size));
   }
 }

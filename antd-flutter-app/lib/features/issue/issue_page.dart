@@ -51,7 +51,10 @@ class _IssuePageState extends ConsumerState<IssuePage> {
     final String? filter = ref.watch(issueFilterProvider);
     final AsyncValue<List<GithubIssue>> issues = ref.watch(issueListProvider);
     final List<AntdComponentDemo> components = antdComponentDemos;
-    final List<String> options = <String>['all', ...components.map((AntdComponentDemo e) => e.id)];
+    final List<String> options = <String>[
+      'all',
+      ...components.map((AntdComponentDemo e) => e.id),
+    ];
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -110,15 +113,15 @@ class _IssuePageState extends ConsumerState<IssuePage> {
                   labelOf: (String value) => value == 'all'
                       ? l10n.issueFilterAll
                       : components
-                          .firstWhere((AntdComponentDemo e) => e.id == value)
-                          .title,
+                            .firstWhere((AntdComponentDemo e) => e.id == value)
+                            .title,
                   onChange: (String? value) {
                     if (value == null) {
                       return;
                     }
-                    ref.read(issueFilterProvider.notifier).select(
-                          value == 'all' ? null : value,
-                        );
+                    ref
+                        .read(issueFilterProvider.notifier)
+                        .select(value == 'all' ? null : value);
                   },
                 ),
               ),

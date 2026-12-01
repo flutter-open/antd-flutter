@@ -26,8 +26,8 @@ class AntdLocale extends _$AntdLocale {
     final value = locale == null
         ? 'system'
         : locale.countryCode == null
-            ? locale.languageCode
-            : '${locale.languageCode}_${locale.countryCode}';
+        ? locale.languageCode
+        : '${locale.languageCode}_${locale.countryCode}';
     await prefs.setString(prefsKey, value);
   }
 }

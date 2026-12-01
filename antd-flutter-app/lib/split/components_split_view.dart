@@ -12,7 +12,8 @@ class ComponentsSplitView extends StatelessWidget {
   Widget build(BuildContext context) {
     final data = AntResponsive.of(context);
     final isWide = AntBreakpoints.isUp(context, AntBreakpoint.xl);
-    final foldableNarrow = data.foldState == AntFoldState.folded ||
+    final foldableNarrow =
+        data.foldState == AntFoldState.folded ||
         data.foldState == AntFoldState.halfOpened;
 
     if (!isWide || foldableNarrow) {
@@ -29,9 +30,7 @@ class ComponentsSplitView extends StatelessWidget {
           resizable: true,
           child: list,
         ),
-        AntSplitterPanel(
-          child: detail ?? const ComponentDetailPlaceholder(),
-        ),
+        AntSplitterPanel(child: detail ?? const ComponentDetailPlaceholder()),
       ],
     );
   }

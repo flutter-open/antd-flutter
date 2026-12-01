@@ -19,8 +19,9 @@ class UpgradeSection extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context)!;
     final AntThemeData theme = AntTheme.of(context);
-    final AsyncValue<AntdUpgradeResult?> check =
-        ref.watch(antdUpgradeCheckProvider);
+    final AsyncValue<AntdUpgradeResult?> check = ref.watch(
+      antdUpgradeCheckProvider,
+    );
     final AntdDownloadState download = ref.watch(antdUpgradeDownloadProvider);
     final bool ios = !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
     return Column(
@@ -105,14 +106,19 @@ class UpgradeSection extends ConsumerWidget {
     if (!context.mounted) {
       return;
     }
-    final AsyncValue<AntdUpgradeResult?> state =
-        ref.read(antdUpgradeCheckProvider);
+    final AsyncValue<AntdUpgradeResult?> state = ref.read(
+      antdUpgradeCheckProvider,
+    );
     final AntdUpgradeResult? result = state.value;
     if (result == null) {
       return;
     }
     if (!result.hasUpdate) {
-      AntMessage.show(context, Text(l10n.upgradeLatest), type: AntMessageType.success);
+      AntMessage.show(
+        context,
+        Text(l10n.upgradeLatest),
+        type: AntMessageType.success,
+      );
       return;
     }
     final AntdReleaseAsset? asset = result.asset;
@@ -153,8 +159,7 @@ class UpgradeSection extends ConsumerWidget {
               )
             else
               TextButton(
-                onPressed: () =>
-                    launchUrl(Uri.parse(result.release.htmlUrl)),
+                onPressed: () => launchUrl(Uri.parse(result.release.htmlUrl)),
                 child: Text(l10n.upgradeGoRelease),
               ),
           ],

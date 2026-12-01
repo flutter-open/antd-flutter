@@ -195,9 +195,22 @@ jobs:
         working-directory: packages/antd_tokens/example
         run: flutter build web --release --base-href /${{ github.event.repository.name }}/tokens/
 
+      - name: Install app dependencies
+        working-directory: antd-flutter-app
+        run: flutter pub get
+
+      - name: Verify generated demo assets
+        working-directory: antd-flutter-app
+        run: ./scripts/sync_demos.sh --check
+
+      - name: Build app web (release)
+        working-directory: antd-flutter-app
+        run: flutter build web --release --wasm --tree-shake-icons --base-href /${{ github.event.repository.name }}/app/
+
       - name: Merge sites into Pages artifact
         run: |
           mkdir -p site/icons site/qr_code site/refresh site/swipe_action site/splitter site/image_viewer site/upload site/picker site/form site/tree site/carousel site/masonry site/floating site/keyboard site/table site/transfer site/calendar site/color site/theme site/tokens
+          mkdir -p site/app
           cp -r example/build/web/* site/
           cp -r packages/antd_icons_flutter/example/build/web/* site/icons/
           cp -r packages/antd_qrcode/example/build/web/* site/qr_code/
@@ -219,6 +232,9 @@ jobs:
           cp -r packages/antd_color/example/build/web/* site/color/
           cp -r packages/antd_theme/example/build/web/* site/theme/
           cp -r packages/antd_tokens/example/build/web/* site/tokens/
+          cp -r antd-flutter-app/build/web/* site/app/
+          cp antd-flutter-app/docs/privacy.html site/app/privacy.html
+          cp antd-flutter-app/docs/404.html site/app/404.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

@@ -27,7 +27,7 @@ class ThemeEditorPage extends ConsumerWidget {
           return ListView(
             padding: EdgeInsets.all(theme.s(16)),
             children: <Widget>[
-              editor,
+              SizedBox(height: 620, child: editor),
               SizedBox(height: theme.s(24)),
               SizedBox(height: 560, child: preview),
             ],

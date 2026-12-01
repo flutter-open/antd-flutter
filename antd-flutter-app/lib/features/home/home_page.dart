@@ -253,7 +253,11 @@ class _FeatureCard extends StatelessWidget {
               borderRadius: BorderRadius.circular(theme.borderRadiusLG),
             ),
             child: Center(
-              child: AntdIcon(feature.icon, size: 20, color: theme.colorPrimary),
+              child: AntdIcon(
+                feature.icon,
+                size: 20,
+                color: theme.colorPrimary,
+              ),
             ),
           ),
           SizedBox(height: theme.s(16)),
@@ -322,10 +326,7 @@ class _QuickEntries extends StatelessWidget {
             span: span,
             child: Padding(
               padding: EdgeInsets.only(bottom: wide ? 0 : 0),
-              child: _QuickCard(
-                entry: entries[i],
-                onTap: callbacks[i],
-              ),
+              child: _QuickCard(entry: entries[i], onTap: callbacks[i]),
             ),
           ),
       ],

@@ -54,11 +54,7 @@ class AntdUpgradeManager {
   ) async {
     final dir = await getTemporaryDirectory();
     final String path = '${dir.path}/${asset.name}';
-    await _dio.download(
-      asset.downloadUrl,
-      path,
-      onReceiveProgress: onProgress,
-    );
+    await _dio.download(asset.downloadUrl, path, onReceiveProgress: onProgress);
     return path;
   }
 

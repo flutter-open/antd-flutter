@@ -85,48 +85,50 @@ class SettingsPage extends ConsumerWidget {
                   children: <Widget>[
                     FutureBuilder<PackageInfo>(
                       future: PackageInfo.fromPlatform(),
-                      builder: (
-                        BuildContext context,
-                        AsyncSnapshot<PackageInfo> snapshot,
-                      ) {
-                        final String version =
-                            snapshot.data?.version ?? '—';
-                        return Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: <Widget>[
-                            if (!kIsWeb)
-                              UpgradeSection(currentVersion: version)
-                            else
-                              _AboutRow(
-                                label: l10n.settingsVersion,
-                                value: version,
-                              ),
-                            SizedBox(height: theme.s(10)),
-                            _AboutRow(
-                              label: l10n.settingsAntdVersion,
-                              value: _antdVersion,
-                            ),
-                            SizedBox(height: theme.s(10)),
-                            _AboutRow(
-                              label: l10n.settingsComponentCount,
-                              value: '${antdComponentDemos.length}',
-                            ),
-                            SizedBox(height: theme.s(10)),
-                            _LinkRow(
-                              label: l10n.settingsRepo,
-                              value: 'github.com/${AntdGithubConstants.owner}/'
-                                  '${AntdGithubConstants.repo}',
-                              url: AntdGithubConstants.baseUrl,
-                            ),
-                            SizedBox(height: theme.s(10)),
-                            _LinkRow(
-                              label: l10n.settingsPrivacy,
-                              value: l10n.settingsView,
-                              url: AntdGithubConstants.privacyPolicyUrl,
-                            ),
-                          ],
-                        );
-                      },
+                      builder:
+                          (
+                            BuildContext context,
+                            AsyncSnapshot<PackageInfo> snapshot,
+                          ) {
+                            final String version =
+                                snapshot.data?.version ?? '—';
+                            return Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: <Widget>[
+                                if (!kIsWeb)
+                                  UpgradeSection(currentVersion: version)
+                                else
+                                  _AboutRow(
+                                    label: l10n.settingsVersion,
+                                    value: version,
+                                  ),
+                                SizedBox(height: theme.s(10)),
+                                _AboutRow(
+                                  label: l10n.settingsAntdVersion,
+                                  value: _antdVersion,
+                                ),
+                                SizedBox(height: theme.s(10)),
+                                _AboutRow(
+                                  label: l10n.settingsComponentCount,
+                                  value: '${antdComponentDemos.length}',
+                                ),
+                                SizedBox(height: theme.s(10)),
+                                _LinkRow(
+                                  label: l10n.settingsRepo,
+                                  value:
+                                      'github.com/${AntdGithubConstants.owner}/'
+                                      '${AntdGithubConstants.repo}',
+                                  url: AntdGithubConstants.baseUrl,
+                                ),
+                                SizedBox(height: theme.s(10)),
+                                _LinkRow(
+                                  label: l10n.settingsPrivacy,
+                                  value: l10n.settingsView,
+                                  url: AntdGithubConstants.privacyPolicyUrl,
+                                ),
+                              ],
+                            );
+                          },
                     ),
                   ],
                 ),
@@ -160,13 +162,11 @@ class _ThemeModeControl extends ConsumerWidget {
         _ => l10n.themeSystem,
       },
       onChange: (String value) {
-        ref.read(antdThemeModeProvider.notifier).setMode(
-              switch (value) {
-                'light' => ThemeMode.light,
-                'dark' => ThemeMode.dark,
-                _ => ThemeMode.system,
-              },
-            );
+        ref.read(antdThemeModeProvider.notifier).setMode(switch (value) {
+          'light' => ThemeMode.light,
+          'dark' => ThemeMode.dark,
+          _ => ThemeMode.system,
+        });
       },
     );
   }
@@ -182,8 +182,8 @@ class _LocaleControl extends ConsumerWidget {
     final String value = locale == null
         ? 'system'
         : locale.countryCode == null
-            ? locale.languageCode
-            : '${locale.languageCode}_${locale.countryCode}';
+        ? locale.languageCode
+        : '${locale.languageCode}_${locale.countryCode}';
     return AntSegmented<String>(
       value: value,
       options: const <String>['system', 'zh', 'zh_TW', 'en'],
@@ -194,14 +194,12 @@ class _LocaleControl extends ConsumerWidget {
         _ => l10n.languageSystem,
       },
       onChange: (String value) {
-        ref.read(antdLocaleProvider.notifier).setLocale(
-              switch (value) {
-                'zh' => const Locale('zh'),
-                'zh_TW' => const Locale('zh', 'TW'),
-                'en' => const Locale('en'),
-                _ => null,
-              },
-            );
+        ref.read(antdLocaleProvider.notifier).setLocale(switch (value) {
+          'zh' => const Locale('zh'),
+          'zh_TW' => const Locale('zh', 'TW'),
+          'en' => const Locale('en'),
+          _ => null,
+        });
       },
     );
   }
@@ -254,7 +252,9 @@ class _SettingRow extends StatelessWidget {
             ),
           ),
         ),
-        Flexible(child: Align(alignment: Alignment.centerLeft, child: child)),
+        Flexible(
+          child: Align(alignment: Alignment.centerLeft, child: child),
+        ),
       ],
     );
   }
@@ -295,11 +295,7 @@ class _AboutRow extends StatelessWidget {
 }
 
 class _LinkRow extends StatelessWidget {
-  const _LinkRow({
-    required this.label,
-    required this.value,
-    required this.url,
-  });
+  const _LinkRow({required this.label, required this.value, required this.url});
 
   final String label;
   final String value;

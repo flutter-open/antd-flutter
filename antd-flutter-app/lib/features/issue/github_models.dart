@@ -14,22 +14,28 @@ class GithubIssue {
   });
 
   factory GithubIssue.fromJson(Map<String, dynamic> json) {
-    final List<dynamic> rawLabels = json['labels'] as List<dynamic>? ?? <dynamic>[];
+    final List<dynamic> rawLabels =
+        json['labels'] as List<dynamic>? ?? <dynamic>[];
     return GithubIssue(
       number: json['number'] as int,
       title: json['title'] as String? ?? '',
       body: json['body'] as String? ?? '',
       state: json['state'] as String? ?? 'open',
       labels: rawLabels
-          .map((dynamic e) => (e as Map<String, dynamic>)['name'] as String? ?? '')
+          .map(
+            (dynamic e) => (e as Map<String, dynamic>)['name'] as String? ?? '',
+          )
           .where((String e) => e.isNotEmpty)
           .toList(growable: false),
       userLogin:
-          (json['user'] as Map<String, dynamic>?)?['login'] as String? ?? 'unknown',
+          (json['user'] as Map<String, dynamic>?)?['login'] as String? ??
+          'unknown',
       createdAt:
-          DateTime.tryParse(json['created_at'] as String? ?? '') ?? DateTime.now(),
+          DateTime.tryParse(json['created_at'] as String? ?? '') ??
+          DateTime.now(),
       updatedAt:
-          DateTime.tryParse(json['updated_at'] as String? ?? '') ?? DateTime.now(),
+          DateTime.tryParse(json['updated_at'] as String? ?? '') ??
+          DateTime.now(),
       comments: json['comments'] as int? ?? 0,
       htmlUrl: json['html_url'] as String? ?? '',
     );
@@ -71,10 +77,12 @@ class GithubComment {
   factory GithubComment.fromJson(Map<String, dynamic> json) => GithubComment(
     id: json['id'] as int,
     userLogin:
-        (json['user'] as Map<String, dynamic>?)?['login'] as String? ?? 'unknown',
+        (json['user'] as Map<String, dynamic>?)?['login'] as String? ??
+        'unknown',
     body: json['body'] as String? ?? '',
     createdAt:
-        DateTime.tryParse(json['created_at'] as String? ?? '') ?? DateTime.now(),
+        DateTime.tryParse(json['created_at'] as String? ?? '') ??
+        DateTime.now(),
   );
 
   final int id;
