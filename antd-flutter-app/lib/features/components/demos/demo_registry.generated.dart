@@ -46,6 +46,13 @@ import 'card/basic_card_demo.dart' as demo_card_basic;
 import 'card/hoverable_card_demo.dart' as demo_card_hoverable;
 import 'card/loading_card_demo.dart' as demo_card_loading;
 import 'card/actions_card_demo.dart' as demo_card_actions;
+import 'tag/basic_tag_demo.dart' as demo_tag_basic;
+import 'tag/closable_tag_demo.dart' as demo_tag_closable;
+import 'tag/icon_tag_demo.dart' as demo_tag_icon;
+import 'alert/basic_alert_demo.dart' as demo_alert_basic;
+import 'alert/description_alert_demo.dart' as demo_alert_description;
+import 'alert/banner_alert_demo.dart' as demo_alert_banner;
+import 'alert/action_alert_demo.dart' as demo_alert_action;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -1155,6 +1162,215 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'VoidCallback?',
         defaultValue: null,
         description: '点击回调',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'tag',
+    title: 'Tag',
+    subtitle: '标签',
+    category: '数据展示',
+    order: 100,
+    description: '进行标记和分类的小标签。',
+    whenToUse: <String>[
+      '用于标记事物的属性和维度。',
+      '用于对内容进行分类或筛选。',
+      '状态标签可用颜色区分成功、处理中、警告与错误。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '使用预设颜色区分标签状态，也可以设置自定义颜色。',
+        assetPath: AntdDemoAssets.pathFor('tag', 'basic'),
+        builder: demo_tag_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'closable',
+        title: '可关闭',
+        description: '设置 closable 后标签右侧出现关闭按钮。',
+        assetPath: AntdDemoAssets.pathFor('tag', 'closable'),
+        builder: demo_tag_closable.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'icon',
+        title: '带图标',
+        description: '通过 icon 在标签文字前添加图标。',
+        assetPath: AntdDemoAssets.pathFor('tag', 'icon'),
+        builder: demo_tag_icon.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'String',
+        defaultValue: null,
+        description: '标签内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'color',
+        type: 'AntTagColor?',
+        defaultValue: null,
+        description: '预设颜色',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'customColor',
+        type: 'Color?',
+        defaultValue: null,
+        description: '自定义颜色',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'bordered',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示边框',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'closable',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可关闭',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onClose',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '关闭回调',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'icon',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '前置图标',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'padding',
+        type: 'EdgeInsets?',
+        defaultValue: null,
+        description: '自定义内边距',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'alert',
+    title: 'Alert',
+    subtitle: '警告提示',
+    category: '反馈',
+    order: 110,
+    description: '页面中展示的警告信息。',
+    whenToUse: <String>[
+      '需要向用户展示需要关注的信息时使用。',
+      '根据信息重要程度选择 info、success、warning、error 类型。',
+      '需要承载更多说明或操作时使用 description 与 action。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '四种语义类型的提示，可通过 showIcon 显示图标。',
+        assetPath: AntdDemoAssets.pathFor('alert', 'basic'),
+        builder: demo_alert_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'description',
+        title: '带描述',
+        description: '通过 description 展示更详细的辅助说明。',
+        assetPath: AntdDemoAssets.pathFor('alert', 'description'),
+        builder: demo_alert_description.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'banner',
+        title: '顶部公告',
+        description: '设置 banner 后作为顶部公告展示，无边框与圆角。',
+        assetPath: AntdDemoAssets.pathFor('alert', 'banner'),
+        builder: demo_alert_banner.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'action',
+        title: '操作',
+        description: '通过 action 添加操作按钮，closable 支持关闭。',
+        assetPath: AntdDemoAssets.pathFor('alert', 'action'),
+        builder: demo_alert_action.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'type',
+        type: 'AntAlertType',
+        defaultValue: null,
+        description: '语义类型',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'message',
+        type: 'String',
+        defaultValue: null,
+        description: '提示内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'description',
+        type: 'String?',
+        defaultValue: null,
+        description: '辅助描述',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'closable',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可关闭',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onClose',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '关闭回调',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showIcon',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示图标',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'icon',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '自定义图标',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'action',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '操作区',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'banner',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否顶部公告样式',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'bordered',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示边框',
         version: null,
       ),
     ],

@@ -1,0 +1,50 @@
+[
+  {
+    "property": "child",
+    "description": "标签内容",
+    "type": "String",
+    "defaultValue": "required"
+  },
+  {
+    "property": "color",
+    "description": "预设颜色",
+    "type": "AntTagColor?",
+    "defaultValue": null
+  },
+  {
+    "property": "customColor",
+    "description": "自定义颜色",
+    "type": "Color?",
+    "defaultValue": null
+  },
+  {
+    "property": "bordered",
+    "description": "是否显示边框",
+    "type": "bool",
+    "defaultValue": "true"
+  },
+  {
+    "property": "closable",
+    "description": "是否可关闭",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "onClose",
+    "description": "关闭回调",
+    "type": "VoidCallback?",
+    "defaultValue": null
+  },
+  {
+    "property": "icon",
+    "description": "前置图标",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "padding",
+    "description": "自定义内边距",
+    "type": "EdgeInsets?",
+    "defaultValue": null
+  }
+]

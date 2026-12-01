@@ -1,0 +1,62 @@
+[
+  {
+    "property": "type",
+    "description": "语义类型",
+    "type": "AntAlertType",
+    "defaultValue": "info"
+  },
+  {
+    "property": "message",
+    "description": "提示内容",
+    "type": "String",
+    "defaultValue": "required"
+  },
+  {
+    "property": "description",
+    "description": "辅助描述",
+    "type": "String?",
+    "defaultValue": null
+  },
+  {
+    "property": "closable",
+    "description": "是否可关闭",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "onClose",
+    "description": "关闭回调",
+    "type": "VoidCallback?",
+    "defaultValue": null
+  },
+  {
+    "property": "showIcon",
+    "description": "是否显示图标",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "icon",
+    "description": "自定义图标",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "action",
+    "description": "操作区",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "banner",
+    "description": "是否顶部公告样式",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "bordered",
+    "description": "是否显示边框",
+    "type": "bool",
+    "defaultValue": "true"
+  }
+]

@@ -110,5 +110,29 @@
       "卡片可承载标题、额外操作、封面与底部操作。",
       "列表、网格等场景可用卡片组织内容。"
     ]
+  },
+  "tag": {
+    "title": "Tag",
+    "subtitle": "标签",
+    "category": "数据展示",
+    "order": 100,
+    "description": "进行标记和分类的小标签。",
+    "whenToUse": [
+      "用于标记事物的属性和维度。",
+      "用于对内容进行分类或筛选。",
+      "状态标签可用颜色区分成功、处理中、警告与错误。"
+    ]
+  },
+  "alert": {
+    "title": "Alert",
+    "subtitle": "警告提示",
+    "category": "反馈",
+    "order": 110,
+    "description": "页面中展示的警告信息。",
+    "whenToUse": [
+      "需要向用户展示需要关注的信息时使用。",
+      "根据信息重要程度选择 info、success、warning、error 类型。",
+      "需要承载更多说明或操作时使用 description 与 action。"
+    ]
   }
 }
