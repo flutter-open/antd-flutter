@@ -1,0 +1,8 @@
+{
+  "button": {
+    "title": "Button",
+    "category": "通用",
+    "description": "按钮用于开始一个即时操作。",
+    "order": 10
+  }
+}

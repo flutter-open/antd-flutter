@@ -1,0 +1,38 @@
+[
+  {
+    "property": "type",
+    "type": "AntButtonType",
+    "default": "normal",
+    "description": "按钮类型，可选 normal / primary / dashed / link / text。"
+  },
+  {
+    "property": "size",
+    "type": "AntButtonSize",
+    "default": "middle",
+    "description": "按钮尺寸，可选 large / middle / small。"
+  },
+  {
+    "property": "danger",
+    "type": "bool",
+    "default": "false",
+    "description": "是否为危险按钮。"
+  },
+  {
+    "property": "disabled",
+    "type": "bool",
+    "default": "false",
+    "description": "是否禁用按钮。"
+  },
+  {
+    "property": "loading",
+    "type": "bool",
+    "default": "false",
+    "description": "是否显示加载状态。"
+  },
+  {
+    "property": "onTap",
+    "type": "VoidCallback?",
+    "default": "null",
+    "description": "点击按钮时触发的回调。"
+  }
+]
