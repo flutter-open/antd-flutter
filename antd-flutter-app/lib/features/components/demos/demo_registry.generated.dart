@@ -15,10 +15,19 @@ import 'button/disabled_button_demo.dart' as demo_button_disabled;
 import 'button/multiple_button_demo.dart' as demo_button_multiple;
 import 'button/danger_button_demo.dart' as demo_button_danger;
 import 'button/gradient_button_demo.dart' as demo_button_linear_gradient;
+import 'input/basic_input_demo.dart' as demo_input_basic;
+import 'input/size_input_demo.dart' as demo_input_size;
+import 'input/status_input_demo.dart' as demo_input_status;
 import 'icon/basic_icon_demo.dart' as demo_icon_basic;
 import 'icon/spin_icon_demo.dart' as demo_icon_spin;
 import 'icon/rotate_icon_demo.dart' as demo_icon_rotate;
 import 'icon/two_tone_icon_demo.dart' as demo_icon_two_tone;
+import 'select/basic_select_demo.dart' as demo_select_basic;
+import 'select/search_select_demo.dart' as demo_select_search;
+import 'select/multiple_select_demo.dart' as demo_select_multiple;
+import 'checkbox/basic_checkbox_demo.dart' as demo_checkbox_basic;
+import 'checkbox/group_checkbox_demo.dart' as demo_checkbox_group;
+import 'checkbox/disabled_checkbox_demo.dart' as demo_checkbox_disabled;
 import 'typography/basic_typography_demo.dart' as demo_typography_basic;
 import 'typography/text_link_typography_demo.dart' as demo_typography_text_link;
 import 'typography/copyable_typography_demo.dart' as demo_typography_copyable;
@@ -27,15 +36,24 @@ import 'typography/ellipsis_typography_demo.dart' as demo_typography_ellipsis;
 import 'divider/basic_divider_demo.dart' as demo_divider_basic;
 import 'divider/with_text_divider_demo.dart' as demo_divider_with_text;
 import 'divider/vertical_divider_demo.dart' as demo_divider_vertical;
+import 'radio/basic_radio_demo.dart' as demo_radio_basic;
+import 'radio/group_radio_demo.dart' as demo_radio_group;
+import 'radio/button_radio_demo.dart' as demo_radio_button;
 import 'space/basic_space_demo.dart' as demo_space_basic;
 import 'space/vertical_space_demo.dart' as demo_space_vertical;
 import 'space/size_space_demo.dart' as demo_space_size;
 import 'space/split_space_demo.dart' as demo_space_split;
 import 'space/wrap_space_demo.dart' as demo_space_wrap;
+import 'switch/basic_switch_demo.dart' as demo_switch_basic;
+import 'switch/text_switch_demo.dart' as demo_switch_text;
+import 'switch/loading_switch_demo.dart' as demo_switch_loading;
 import 'flex/basic_flex_demo.dart' as demo_flex_basic;
 import 'flex/align_flex_demo.dart' as demo_flex_align;
 import 'flex/gap_flex_demo.dart' as demo_flex_gap;
 import 'flex/wrap_flex_demo.dart' as demo_flex_wrap;
+import 'slider/basic_slider_demo.dart' as demo_slider_basic;
+import 'slider/marks_slider_demo.dart' as demo_slider_marks;
+import 'slider/disabled_slider_demo.dart' as demo_slider_disabled;
 import 'grid/basic_grid_demo.dart' as demo_grid_basic;
 import 'grid/offset_grid_demo.dart' as demo_grid_offset;
 import 'grid/gutter_grid_demo.dart' as demo_grid_gutter;
@@ -333,6 +351,96 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'input',
+    title: 'Input',
+    subtitle: '输入框',
+    category: '数据录入',
+    order: 10,
+    description: '通过键盘输入内容。',
+    whenToUse: <String>['需要用户输入文本时使用。', '支持前缀、清除、字数与状态。', '提供大、中、小三种尺寸。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '带前缀图标与清除按钮的输入框。',
+        assetPath: AntdDemoAssets.pathFor('input', 'basic'),
+        builder: demo_input_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'size',
+        title: '三种尺寸',
+        description: '通过 size 设置大、中、小三种尺寸。',
+        assetPath: AntdDemoAssets.pathFor('input', 'size'),
+        builder: demo_input_size.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'status',
+        title: '状态',
+        description: '支持错误、警告与禁用状态。',
+        assetPath: AntdDemoAssets.pathFor('input', 'status'),
+        builder: demo_input_status.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'String?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'String?',
+        defaultValue: null,
+        description: '非受控初始值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'placeholder',
+        type: 'String?',
+        defaultValue: null,
+        description: '占位文本。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'AntInputSize',
+        defaultValue: null,
+        description: '尺寸。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'status',
+        type: 'AntInputStatus',
+        defaultValue: null,
+        description: '校验状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'allowClear',
+        type: 'bool',
+        defaultValue: null,
+        description: '显示清除按钮。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'prefix',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '前缀。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'icon',
     title: 'Icon',
     subtitle: '图标',
@@ -408,6 +516,158 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'String',
         defaultValue: '-',
         description: '无障碍语义描述',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'select',
+    title: 'Select',
+    subtitle: '选择器',
+    category: '数据录入',
+    order: 20,
+    description: '从选项中选择一个或多个值。',
+    whenToUse: <String>['选项较多时使用下拉选择。', '支持搜索、清除与多选。', '可自定义选项渲染。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '基础单选选择器。',
+        assetPath: AntdDemoAssets.pathFor('select', 'basic'),
+        builder: demo_select_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'search',
+        title: '可搜索与清除',
+        description: '开启 showSearch 与 allowClear。',
+        assetPath: AntdDemoAssets.pathFor('select', 'search'),
+        builder: demo_select_search.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'multiple',
+        title: '多选',
+        description: '设置 mode 为 multiple 支持多选。',
+        assetPath: AntdDemoAssets.pathFor('select', 'multiple'),
+        builder: demo_select_multiple.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'options',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '选项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'T?',
+        defaultValue: null,
+        description: '受控选中值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'T?',
+        defaultValue: null,
+        description: '非受控初始值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'mode',
+        type: 'AntSelectMode',
+        defaultValue: null,
+        description: '选择模式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showSearch',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可搜索。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'allowClear',
+        type: 'bool',
+        defaultValue: null,
+        description: '显示清除按钮。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onChange',
+        type: 'ValueChanged<T?>?',
+        defaultValue: null,
+        description: '选中变化回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'checkbox',
+    title: 'Checkbox',
+    subtitle: '复选框',
+    category: '数据录入',
+    order: 30,
+    description: '在一组选项中选择多个。',
+    whenToUse: <String>['需要多选时使用。', '支持半选与禁用状态。', '可通过 CheckboxGroup 统一管理。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '基础复选框与半选状态。',
+        assetPath: AntdDemoAssets.pathFor('checkbox', 'basic'),
+        builder: demo_checkbox_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'group',
+        title: '复选框组',
+        description: '通过 AntCheckboxGroup 管理一组选项。',
+        assetPath: AntdDemoAssets.pathFor('checkbox', 'group'),
+        builder: demo_checkbox_group.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'disabled',
+        title: '禁用',
+        description: '禁用状态不可交互。',
+        assetPath: AntdDemoAssets.pathFor('checkbox', 'disabled'),
+        builder: demo_checkbox_disabled.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'checked',
+        type: 'bool?',
+        defaultValue: null,
+        description: '受控选中状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultChecked',
+        type: 'bool',
+        defaultValue: null,
+        description: '非受控初始状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'indeterminate',
+        type: 'bool',
+        defaultValue: null,
+        description: '半选状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget',
+        defaultValue: null,
+        description: '标签内容。',
         version: null,
       ),
     ],
@@ -713,6 +973,75 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'radio',
+    title: 'Radio',
+    subtitle: '单选框',
+    category: '数据录入',
+    order: 40,
+    description: '在一组选项中选择一个。',
+    whenToUse: <String>['多个互斥选项中选择一个。', '按钮样式适合紧凑的选项组。', '支持禁用状态。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '基础单选框。',
+        assetPath: AntdDemoAssets.pathFor('radio', 'basic'),
+        builder: demo_radio_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'group',
+        title: '单选组',
+        description: '通过 AntRadioGroup 管理一组选项。',
+        assetPath: AntdDemoAssets.pathFor('radio', 'group'),
+        builder: demo_radio_group.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'button',
+        title: '按钮样式',
+        description: '设置 optionType 为 button 使用按钮样式。',
+        assetPath: AntdDemoAssets.pathFor('radio', 'button'),
+        builder: demo_radio_button.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'checked',
+        type: 'bool?',
+        defaultValue: null,
+        description: '受控选中状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultChecked',
+        type: 'bool',
+        defaultValue: null,
+        description: '非受控初始状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget',
+        defaultValue: null,
+        description: '标签内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'dynamic',
+        defaultValue: null,
+        description: '组内标识值。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'space',
     title: 'Space',
     subtitle: '间距',
@@ -807,6 +1136,82 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'switch',
+    title: 'Switch',
+    subtitle: '开关',
+    category: '数据录入',
+    order: 50,
+    description: '切换两种状态。',
+    whenToUse: <String>['用于开启/关闭某个设置。', '可附带文字说明。', '支持加载与禁用状态。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '基础开关。',
+        assetPath: AntdDemoAssets.pathFor('switch', 'basic'),
+        builder: demo_switch_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'text',
+        title: '带文字',
+        description: '通过 checkedChildren 与 unCheckedChildren 显示文案。',
+        assetPath: AntdDemoAssets.pathFor('switch', 'text'),
+        builder: demo_switch_text.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'loading',
+        title: '加载与禁用',
+        description: '加载中与禁用状态不可切换。',
+        assetPath: AntdDemoAssets.pathFor('switch', 'loading'),
+        builder: demo_switch_loading.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'checked',
+        type: 'bool?',
+        defaultValue: null,
+        description: '受控选中状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultChecked',
+        type: 'bool',
+        defaultValue: null,
+        description: '非受控初始状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'loading',
+        type: 'bool',
+        defaultValue: null,
+        description: '加载状态。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'checkedChildren',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '选中时显示内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onChange',
+        type: 'ValueChanged<bool>?',
+        defaultValue: null,
+        description: '变化回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'flex',
     title: 'Flex',
     subtitle: '弹性布局',
@@ -896,6 +1301,89 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'List<Widget>',
         defaultValue: null,
         description: '子元素',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'slider',
+    title: 'Slider',
+    subtitle: '滑动输入条',
+    category: '数据录入',
+    order: 60,
+    description: '通过滑动选择数值。',
+    whenToUse: <String>['在连续或离散区间内选择数值。', '可显示刻度与当前值。', '支持禁用与固定步长。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '基础滑动条。',
+        assetPath: AntdDemoAssets.pathFor('slider', 'basic'),
+        builder: demo_slider_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'marks',
+        title: '带刻度',
+        description: '通过 marks 显示刻度标记。',
+        assetPath: AntdDemoAssets.pathFor('slider', 'marks'),
+        builder: demo_slider_marks.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'disabled',
+        title: '禁用与步长',
+        description: '禁用状态及固定步长。',
+        assetPath: AntdDemoAssets.pathFor('slider', 'disabled'),
+        builder: demo_slider_disabled.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'double?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'double',
+        defaultValue: null,
+        description: '非受控初始值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'min',
+        type: 'double',
+        defaultValue: null,
+        description: '最小值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'max',
+        type: 'double',
+        defaultValue: null,
+        description: '最大值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'step',
+        type: 'double',
+        defaultValue: null,
+        description: '步长。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'marks',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '刻度标记。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用。',
         version: null,
       ),
     ],

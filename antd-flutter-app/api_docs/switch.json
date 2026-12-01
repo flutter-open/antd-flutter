@@ -1,0 +1,38 @@
+[
+  {
+    "property": "checked",
+    "type": "bool?",
+    "defaultValue": "-",
+    "description": "受控选中状态。"
+  },
+  {
+    "property": "defaultChecked",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "非受控初始状态。"
+  },
+  {
+    "property": "disabled",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否禁用。"
+  },
+  {
+    "property": "loading",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "加载状态。"
+  },
+  {
+    "property": "checkedChildren",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "选中时显示内容。"
+  },
+  {
+    "property": "onChange",
+    "type": "ValueChanged<bool>?",
+    "defaultValue": "-",
+    "description": "变化回调。"
+  }
+]

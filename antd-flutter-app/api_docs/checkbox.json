@@ -1,0 +1,32 @@
+[
+  {
+    "property": "checked",
+    "type": "bool?",
+    "defaultValue": "-",
+    "description": "受控选中状态。"
+  },
+  {
+    "property": "defaultChecked",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "非受控初始状态。"
+  },
+  {
+    "property": "indeterminate",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "半选状态。"
+  },
+  {
+    "property": "disabled",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否禁用。"
+  },
+  {
+    "property": "child",
+    "type": "Widget",
+    "defaultValue": "-",
+    "description": "标签内容。"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "property": "options",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "选项列表。"
+  },
+  {
+    "property": "value",
+    "type": "T?",
+    "defaultValue": "-",
+    "description": "受控选中值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "T?",
+    "defaultValue": "-",
+    "description": "非受控初始值。"
+  },
+  {
+    "property": "mode",
+    "type": "AntSelectMode",
+    "defaultValue": "single",
+    "description": "选择模式。"
+  },
+  {
+    "property": "showSearch",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否可搜索。"
+  },
+  {
+    "property": "allowClear",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "显示清除按钮。"
+  },
+  {
+    "property": "onChange",
+    "type": "ValueChanged<T?>?",
+    "defaultValue": "-",
+    "description": "选中变化回调。"
+  }
+]

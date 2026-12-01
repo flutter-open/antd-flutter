@@ -1,0 +1,50 @@
+[
+  {
+    "property": "value",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "非受控初始值。"
+  },
+  {
+    "property": "placeholder",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "占位文本。"
+  },
+  {
+    "property": "size",
+    "type": "AntInputSize",
+    "defaultValue": "middle",
+    "description": "尺寸。"
+  },
+  {
+    "property": "status",
+    "type": "AntInputStatus",
+    "defaultValue": "normal",
+    "description": "校验状态。"
+  },
+  {
+    "property": "allowClear",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "显示清除按钮。"
+  },
+  {
+    "property": "prefix",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "前缀。"
+  },
+  {
+    "property": "disabled",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否禁用。"
+  }
+]

@@ -350,5 +350,77 @@
       "支持四个方向滑出。",
       "可自定义宽度与底部操作。"
     ]
+  },
+  "input": {
+    "title": "Input",
+    "subtitle": "输入框",
+    "category": "数据录入",
+    "order": 10,
+    "description": "通过键盘输入内容。",
+    "whenToUse": [
+      "需要用户输入文本时使用。",
+      "支持前缀、清除、字数与状态。",
+      "提供大、中、小三种尺寸。"
+    ]
+  },
+  "select": {
+    "title": "Select",
+    "subtitle": "选择器",
+    "category": "数据录入",
+    "order": 20,
+    "description": "从选项中选择一个或多个值。",
+    "whenToUse": [
+      "选项较多时使用下拉选择。",
+      "支持搜索、清除与多选。",
+      "可自定义选项渲染。"
+    ]
+  },
+  "checkbox": {
+    "title": "Checkbox",
+    "subtitle": "复选框",
+    "category": "数据录入",
+    "order": 30,
+    "description": "在一组选项中选择多个。",
+    "whenToUse": [
+      "需要多选时使用。",
+      "支持半选与禁用状态。",
+      "可通过 CheckboxGroup 统一管理。"
+    ]
+  },
+  "radio": {
+    "title": "Radio",
+    "subtitle": "单选框",
+    "category": "数据录入",
+    "order": 40,
+    "description": "在一组选项中选择一个。",
+    "whenToUse": [
+      "多个互斥选项中选择一个。",
+      "按钮样式适合紧凑的选项组。",
+      "支持禁用状态。"
+    ]
+  },
+  "switch": {
+    "title": "Switch",
+    "subtitle": "开关",
+    "category": "数据录入",
+    "order": 50,
+    "description": "切换两种状态。",
+    "whenToUse": [
+      "用于开启/关闭某个设置。",
+      "可附带文字说明。",
+      "支持加载与禁用状态。"
+    ]
+  },
+  "slider": {
+    "title": "Slider",
+    "subtitle": "滑动输入条",
+    "category": "数据录入",
+    "order": 60,
+    "description": "通过滑动选择数值。",
+    "whenToUse": [
+      "在连续或离散区间内选择数值。",
+      "可显示刻度与当前值。",
+      "支持禁用与固定步长。"
+    ]
   }
 }

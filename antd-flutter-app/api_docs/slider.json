@@ -1,0 +1,44 @@
+[
+  {
+    "property": "value",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "double",
+    "defaultValue": "0",
+    "description": "非受控初始值。"
+  },
+  {
+    "property": "min",
+    "type": "double",
+    "defaultValue": "0",
+    "description": "最小值。"
+  },
+  {
+    "property": "max",
+    "type": "double",
+    "defaultValue": "100",
+    "description": "最大值。"
+  },
+  {
+    "property": "step",
+    "type": "double",
+    "defaultValue": "1",
+    "description": "步长。"
+  },
+  {
+    "property": "marks",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "刻度标记。"
+  },
+  {
+    "property": "disabled",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否禁用。"
+  }
+]
