@@ -1,0 +1,26 @@
+[
+  {
+    "property": "description",
+    "description": "描述文字",
+    "type": "String?",
+    "defaultValue": "暂无数据"
+  },
+  {
+    "property": "image",
+    "description": "图片样式",
+    "type": "AntEmptyImage",
+    "defaultValue": "standard"
+  },
+  {
+    "property": "imageWidget",
+    "description": "自定义图片",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "child",
+    "description": "底部内容",
+    "type": "Widget?",
+    "defaultValue": null
+  }
+]

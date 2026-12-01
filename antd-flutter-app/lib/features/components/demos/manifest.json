@@ -170,5 +170,41 @@
       "支持线形与圆形两种展示形式。",
       "可通过状态区分成功与异常。"
     ]
+  },
+  "result": {
+    "title": "Result",
+    "subtitle": "结果页",
+    "category": "反馈",
+    "order": 150,
+    "description": "用于展示操作结果。",
+    "whenToUse": [
+      "需要向用户反馈操作结果时使用。",
+      "结果页可承载标题、副标题、操作与补充内容。",
+      "404、403、500 等异常状态可直接使用数字结果。"
+    ]
+  },
+  "empty": {
+    "title": "Empty",
+    "subtitle": "空状态",
+    "category": "数据展示",
+    "order": 160,
+    "description": "空状态时的占位提示。",
+    "whenToUse": [
+      "数据为空或搜索无结果时使用。",
+      "可自定义描述文案与底部操作。",
+      "紧凑区域可使用 simple 图片样式。"
+    ]
+  },
+  "descriptions": {
+    "title": "Descriptions",
+    "subtitle": "描述列表",
+    "category": "数据展示",
+    "order": 170,
+    "description": "展示键值对信息。",
+    "whenToUse": [
+      "需要展示多个键值对信息时使用。",
+      "支持多列、带边框与垂直布局。",
+      "常用于详情页、订单信息等场景。"
+    ]
   }
 }

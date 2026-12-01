@@ -1,0 +1,38 @@
+[
+  {
+    "property": "status",
+    "description": "结果状态",
+    "type": "AntResultStatus",
+    "defaultValue": "info"
+  },
+  {
+    "property": "title",
+    "description": "主标题",
+    "type": "String?",
+    "defaultValue": null
+  },
+  {
+    "property": "subTitle",
+    "description": "副标题",
+    "type": "String?",
+    "defaultValue": null
+  },
+  {
+    "property": "extra",
+    "description": "操作区",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "children",
+    "description": "补充内容",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "icon",
+    "description": "自定义图标",
+    "type": "Widget?",
+    "defaultValue": null
+  }
+]

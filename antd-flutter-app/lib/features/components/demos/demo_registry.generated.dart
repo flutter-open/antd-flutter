@@ -63,6 +63,17 @@ import 'avatar/group_avatar_demo.dart' as demo_avatar_group;
 import 'progress/line_progress_demo.dart' as demo_progress_line;
 import 'progress/circle_progress_demo.dart' as demo_progress_circle;
 import 'progress/dynamic_progress_demo.dart' as demo_progress_dynamic;
+import 'result/basic_result_demo.dart' as demo_result_basic;
+import 'result/numeric_result_demo.dart' as demo_result_numeric;
+import 'result/extra_result_demo.dart' as demo_result_extra;
+import 'empty/basic_empty_demo.dart' as demo_empty_basic;
+import 'empty/custom_empty_demo.dart' as demo_empty_custom;
+import 'empty/simple_empty_demo.dart' as demo_empty_simple;
+import 'descriptions/basic_descriptions_demo.dart' as demo_descriptions_basic;
+import 'descriptions/bordered_descriptions_demo.dart'
+    as demo_descriptions_bordered;
+import 'descriptions/vertical_descriptions_demo.dart'
+    as demo_descriptions_vertical;
 
 final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
   AntdComponentDemo(
@@ -1691,6 +1702,263 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'String Function(double)?',
         defaultValue: null,
         description: '百分比格式化',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'result',
+    title: 'Result',
+    subtitle: '结果页',
+    category: '反馈',
+    order: 150,
+    description: '用于展示操作结果。',
+    whenToUse: <String>[
+      '需要向用户反馈操作结果时使用。',
+      '结果页可承载标题、副标题、操作与补充内容。',
+      '404、403、500 等异常状态可直接使用数字结果。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '通过 status 展示成功、信息、警告与错误四种结果。',
+        assetPath: AntdDemoAssets.pathFor('result', 'basic'),
+        builder: demo_result_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'numeric',
+        title: '数字结果',
+        description: '404、403、500 状态以数字大字展示。',
+        assetPath: AntdDemoAssets.pathFor('result', 'numeric'),
+        builder: demo_result_numeric.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'extra',
+        title: '操作区',
+        description: '通过 extra 添加操作按钮，children 展示补充内容。',
+        assetPath: AntdDemoAssets.pathFor('result', 'extra'),
+        builder: demo_result_extra.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'status',
+        type: 'AntResultStatus',
+        defaultValue: null,
+        description: '结果状态',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'String?',
+        defaultValue: null,
+        description: '主标题',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'subTitle',
+        type: 'String?',
+        defaultValue: null,
+        description: '副标题',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'extra',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '操作区',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'children',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '补充内容',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'icon',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '自定义图标',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'empty',
+    title: 'Empty',
+    subtitle: '空状态',
+    category: '数据展示',
+    order: 160,
+    description: '空状态时的占位提示。',
+    whenToUse: <String>[
+      '数据为空或搜索无结果时使用。',
+      '可自定义描述文案与底部操作。',
+      '紧凑区域可使用 simple 图片样式。',
+    ],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '无数据时的默认空状态。',
+        assetPath: AntdDemoAssets.pathFor('empty', 'basic'),
+        builder: demo_empty_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'custom',
+        title: '自定义描述',
+        description: '自定义描述文案，并在底部添加操作按钮。',
+        assetPath: AntdDemoAssets.pathFor('empty', 'custom'),
+        builder: demo_empty_custom.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'simple',
+        title: '简单样式',
+        description: '使用 simple 图片样式，适合紧凑区域。',
+        assetPath: AntdDemoAssets.pathFor('empty', 'simple'),
+        builder: demo_empty_simple.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'description',
+        type: 'String?',
+        defaultValue: null,
+        description: '描述文字',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'image',
+        type: 'AntEmptyImage',
+        defaultValue: null,
+        description: '图片样式',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'imageWidget',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '自定义图片',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '底部内容',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'descriptions',
+    title: 'Descriptions',
+    subtitle: '描述列表',
+    category: '数据展示',
+    order: 170,
+    description: '展示键值对信息。',
+    whenToUse: <String>['需要展示多个键值对信息时使用。', '支持多列、带边框与垂直布局。', '常用于详情页、订单信息等场景。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '以多列布局展示键值对信息。',
+        assetPath: AntdDemoAssets.pathFor('descriptions', 'basic'),
+        builder: demo_descriptions_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'bordered',
+        title: '带边框',
+        description: '设置 bordered 后展示表格化边框与灰色标签列。',
+        assetPath: AntdDemoAssets.pathFor('descriptions', 'bordered'),
+        builder: demo_descriptions_bordered.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'vertical',
+        title: '垂直布局',
+        description: '设置 layout 为 vertical，标签显示在内容上方。',
+        assetPath: AntdDemoAssets.pathFor('descriptions', 'vertical'),
+        builder: demo_descriptions_vertical.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '描述项列表',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'labelBuilder',
+        type: 'AntDescriptionsLabelBuilder<T>?',
+        defaultValue: null,
+        description: '标签构建器',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'contentBuilder',
+        type: 'AntDescriptionsContentBuilder<T>?',
+        defaultValue: null,
+        description: '内容构建器',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'spanOf',
+        type: 'int Function(T)?',
+        defaultValue: null,
+        description: '占用列数提取器',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '标题',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'extra',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '操作区',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'column',
+        type: 'int',
+        defaultValue: null,
+        description: '每行列数',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'bordered',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否带边框',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'size',
+        type: 'AntDescriptionsSize',
+        defaultValue: null,
+        description: '尺寸',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'colon',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示冒号',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'layout',
+        type: 'AntDescriptionsLayout',
+        defaultValue: null,
+        description: '布局方向',
         version: null,
       ),
     ],

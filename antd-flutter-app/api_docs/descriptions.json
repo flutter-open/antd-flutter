@@ -1,0 +1,68 @@
+[
+  {
+    "property": "items",
+    "description": "描述项列表",
+    "type": "List<T>",
+    "defaultValue": "required"
+  },
+  {
+    "property": "labelBuilder",
+    "description": "标签构建器",
+    "type": "AntDescriptionsLabelBuilder<T>?",
+    "defaultValue": null
+  },
+  {
+    "property": "contentBuilder",
+    "description": "内容构建器",
+    "type": "AntDescriptionsContentBuilder<T>?",
+    "defaultValue": null
+  },
+  {
+    "property": "spanOf",
+    "description": "占用列数提取器",
+    "type": "int Function(T)?",
+    "defaultValue": null
+  },
+  {
+    "property": "title",
+    "description": "标题",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "extra",
+    "description": "操作区",
+    "type": "Widget?",
+    "defaultValue": null
+  },
+  {
+    "property": "column",
+    "description": "每行列数",
+    "type": "int",
+    "defaultValue": "3"
+  },
+  {
+    "property": "bordered",
+    "description": "是否带边框",
+    "type": "bool",
+    "defaultValue": "false"
+  },
+  {
+    "property": "size",
+    "description": "尺寸",
+    "type": "AntDescriptionsSize",
+    "defaultValue": "middle"
+  },
+  {
+    "property": "colon",
+    "description": "是否显示冒号",
+    "type": "bool",
+    "defaultValue": "true"
+  },
+  {
+    "property": "layout",
+    "description": "布局方向",
+    "type": "AntDescriptionsLayout",
+    "defaultValue": "horizontal"
+  }
+]
