@@ -1,0 +1,26 @@
+[
+  {
+    "property": "options",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "提及选项。"
+  },
+  {
+    "property": "prefix",
+    "type": "String",
+    "defaultValue": "@",
+    "description": "触发前缀。"
+  },
+  {
+    "property": "maxRows",
+    "type": "int",
+    "defaultValue": "3",
+    "description": "最大行数。"
+  },
+  {
+    "property": "placeholder",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "占位文本。"
+  }
+]

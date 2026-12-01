@@ -1,0 +1,38 @@
+[
+  {
+    "property": "value",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "受控评分。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "double",
+    "defaultValue": "0",
+    "description": "默认评分。"
+  },
+  {
+    "property": "count",
+    "type": "int",
+    "defaultValue": "5",
+    "description": "星星数量。"
+  },
+  {
+    "property": "allowHalf",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否允许半星。"
+  },
+  {
+    "property": "character",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "自定义字符。"
+  },
+  {
+    "property": "disabled",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否禁用。"
+  }
+]

@@ -67,6 +67,11 @@ import 'tabs/position_tabs_demo.dart' as demo_tabs_position;
 import 'breadcrumb/basic_breadcrumb_demo.dart' as demo_breadcrumb_basic;
 import 'breadcrumb/icon_breadcrumb_demo.dart' as demo_breadcrumb_icon;
 import 'breadcrumb/separator_breadcrumb_demo.dart' as demo_breadcrumb_separator;
+import 'input-number/basic_input_number_demo.dart' as demo_input_number_basic;
+import 'input-number/precision_input_number_demo.dart'
+    as demo_input_number_precision;
+import 'input-number/disabled_input_number_demo.dart'
+    as demo_input_number_disabled;
 import 'layout/basic_layout_demo.dart' as demo_layout_basic;
 import 'layout/sider_layout_demo.dart' as demo_layout_sider;
 import 'layout/collapsible_layout_demo.dart' as demo_layout_collapsible;
@@ -80,12 +85,17 @@ import 'card/actions_card_demo.dart' as demo_card_actions;
 import 'float-button/basic_float_button_demo.dart' as demo_float_button_basic;
 import 'float-button/type_float_button_demo.dart' as demo_float_button_type;
 import 'float-button/badge_float_button_demo.dart' as demo_float_button_badge;
+import 'search-bar/basic_search_bar_demo.dart' as demo_search_bar_basic;
+import 'search-bar/cancel_search_bar_demo.dart' as demo_search_bar_cancel;
 import 'steps/basic_steps_demo.dart' as demo_steps_basic;
 import 'steps/vertical_steps_demo.dart' as demo_steps_vertical;
 import 'steps/small_steps_demo.dart' as demo_steps_small;
 import 'pagination/basic_pagination_demo.dart' as demo_pagination_basic;
 import 'pagination/more_pagination_demo.dart' as demo_pagination_more;
 import 'pagination/simple_pagination_demo.dart' as demo_pagination_simple;
+import 'rate/basic_rate_demo.dart' as demo_rate_basic;
+import 'rate/half_rate_demo.dart' as demo_rate_half;
+import 'rate/character_rate_demo.dart' as demo_rate_character;
 import 'tag/basic_tag_demo.dart' as demo_tag_basic;
 import 'tag/closable_tag_demo.dart' as demo_tag_closable;
 import 'tag/icon_tag_demo.dart' as demo_tag_icon;
@@ -96,19 +106,36 @@ import 'alert/action_alert_demo.dart' as demo_alert_action;
 import 'dropdown/basic_dropdown_demo.dart' as demo_dropdown_basic;
 import 'dropdown/trigger_dropdown_demo.dart' as demo_dropdown_trigger;
 import 'dropdown/placement_dropdown_demo.dart' as demo_dropdown_placement;
+import 'stepper/basic_stepper_demo.dart' as demo_stepper_basic;
+import 'stepper/step_stepper_demo.dart' as demo_stepper_step;
+import 'stepper/disabled_stepper_demo.dart' as demo_stepper_disabled;
 import 'badge/basic_badge_demo.dart' as demo_badge_basic;
 import 'badge/status_badge_demo.dart' as demo_badge_status;
 import 'badge/color_badge_demo.dart' as demo_badge_color;
+import 'selector/single_selector_demo.dart' as demo_selector_single;
+import 'selector/multiple_selector_demo.dart' as demo_selector_multiple;
+import 'selector/disabled_selector_demo.dart' as demo_selector_disabled;
 import 'avatar/basic_avatar_demo.dart' as demo_avatar_basic;
 import 'avatar/size_avatar_demo.dart' as demo_avatar_size;
 import 'avatar/shape_avatar_demo.dart' as demo_avatar_shape;
 import 'avatar/group_avatar_demo.dart' as demo_avatar_group;
+import 'check-list/single_check_list_demo.dart' as demo_check_list_single;
+import 'check-list/multiple_check_list_demo.dart' as demo_check_list_multiple;
+import 'auto-complete/basic_auto_complete_demo.dart'
+    as demo_auto_complete_basic;
+import 'auto-complete/clear_auto_complete_demo.dart'
+    as demo_auto_complete_clear;
 import 'progress/line_progress_demo.dart' as demo_progress_line;
 import 'progress/circle_progress_demo.dart' as demo_progress_circle;
 import 'progress/dynamic_progress_demo.dart' as demo_progress_dynamic;
+import 'mentions/basic_mentions_demo.dart' as demo_mentions_basic;
+import 'mentions/prefix_mentions_demo.dart' as demo_mentions_prefix;
 import 'result/basic_result_demo.dart' as demo_result_basic;
 import 'result/numeric_result_demo.dart' as demo_result_numeric;
 import 'result/extra_result_demo.dart' as demo_result_extra;
+import 'color-picker/basic_color_picker_demo.dart' as demo_color_picker_basic;
+import 'color-picker/preset_color_picker_demo.dart'
+    as demo_color_picker_presets;
 import 'empty/basic_empty_demo.dart' as demo_empty_basic;
 import 'empty/custom_empty_demo.dart' as demo_empty_custom;
 import 'empty/simple_empty_demo.dart' as demo_empty_simple;
@@ -117,6 +144,10 @@ import 'descriptions/bordered_descriptions_demo.dart'
     as demo_descriptions_bordered;
 import 'descriptions/vertical_descriptions_demo.dart'
     as demo_descriptions_vertical;
+import 'image-uploader/basic_image_uploader_demo.dart'
+    as demo_image_uploader_basic;
+import 'image-uploader/max_count_image_uploader_demo.dart'
+    as demo_image_uploader_max_count;
 import 'table/basic_table_demo.dart' as demo_table_basic;
 import 'table/pagination_table_demo.dart' as demo_table_pagination;
 import 'table/bordered_table_demo.dart' as demo_table_bordered;
@@ -1741,6 +1772,89 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'input-number',
+    title: 'InputNumber',
+    subtitle: '数字输入框',
+    category: '数据录入',
+    order: 80,
+    description: '通过按钮调整数值。',
+    whenToUse: <String>['用于输入数字。', '支持步长、精度与范围。', '支持禁用与校验状态。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '通过加减按钮调整数值。',
+        assetPath: AntdDemoAssets.pathFor('input-number', 'basic'),
+        builder: demo_input_number_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'precision',
+        title: '精度与步长',
+        description: '设置 step 与 precision 控制小数位。',
+        assetPath: AntdDemoAssets.pathFor('input-number', 'precision'),
+        builder: demo_input_number_precision.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'disabled',
+        title: '禁用与状态',
+        description: '支持禁用与错误状态。',
+        assetPath: AntdDemoAssets.pathFor('input-number', 'disabled'),
+        builder: demo_input_number_disabled.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'double?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'double?',
+        defaultValue: null,
+        description: '默认值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'min',
+        type: 'double?',
+        defaultValue: null,
+        description: '最小值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'max',
+        type: 'double?',
+        defaultValue: null,
+        description: '最大值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'step',
+        type: 'double',
+        defaultValue: null,
+        description: '步长。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'precision',
+        type: 'int?',
+        defaultValue: null,
+        description: '小数位数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'layout',
     title: 'Layout',
     subtitle: '布局',
@@ -2120,6 +2234,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'search-bar',
+    title: 'SearchBar',
+    subtitle: '搜索栏',
+    category: '数据录入',
+    order: 90,
+    description: '搜索场景的输入框。',
+    whenToUse: <String>['页面顶部搜索时使用。', '支持取消按钮与清除。', '可限制输入长度。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '搜索场景的输入框。',
+        assetPath: AntdDemoAssets.pathFor('search-bar', 'basic'),
+        builder: demo_search_bar_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'cancel',
+        title: '取消按钮',
+        description: '聚焦时显示取消按钮。',
+        assetPath: AntdDemoAssets.pathFor('search-bar', 'cancel'),
+        builder: demo_search_bar_cancel.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'String?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'String?',
+        defaultValue: null,
+        description: '默认值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'placeholder',
+        type: 'String?',
+        defaultValue: null,
+        description: '占位文本。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showCancelButton',
+        type: 'AntSearchBarCancelMode',
+        defaultValue: null,
+        description: '取消按钮模式。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'maxLength',
+        type: 'int?',
+        defaultValue: null,
+        description: '最大长度。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'steps',
     title: 'Steps',
     subtitle: '步骤条',
@@ -2278,6 +2454,82 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'bool',
         defaultValue: null,
         description: '简单模式。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'rate',
+    title: 'Rate',
+    subtitle: '评分',
+    category: '数据录入',
+    order: 100,
+    description: '通过星星表达评价。',
+    whenToUse: <String>['收集用户评分。', '支持半星与自定义字符。', '支持禁用。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '通过点击星星评分。',
+        assetPath: AntdDemoAssets.pathFor('rate', 'basic'),
+        builder: demo_rate_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'half',
+        title: '半星',
+        description: '设置 allowHalf 支持半星评分。',
+        assetPath: AntdDemoAssets.pathFor('rate', 'half'),
+        builder: demo_rate_half.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'character',
+        title: '自定义字符',
+        description: '通过 character 替换星星图标。',
+        assetPath: AntdDemoAssets.pathFor('rate', 'character'),
+        builder: demo_rate_character.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'double?',
+        defaultValue: null,
+        description: '受控评分。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'double',
+        defaultValue: null,
+        description: '默认评分。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'count',
+        type: 'int',
+        defaultValue: null,
+        description: '星星数量。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'allowHalf',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否允许半星。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'character',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '自定义字符。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用。',
         version: null,
       ),
     ],
@@ -2561,6 +2813,82 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'stepper',
+    title: 'Stepper',
+    subtitle: '步进器',
+    category: '数据录入',
+    order: 110,
+    description: '通过加减调整数值。',
+    whenToUse: <String>['数量调整时使用。', '支持步长与范围。', '支持禁用。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '通过加减按钮调整数量。',
+        assetPath: AntdDemoAssets.pathFor('stepper', 'basic'),
+        builder: demo_stepper_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'step',
+        title: '步长与范围',
+        description: '设置 step、min 与 max 限制。',
+        assetPath: AntdDemoAssets.pathFor('stepper', 'step'),
+        builder: demo_stepper_step.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'disabled',
+        title: '禁用',
+        description: '禁用后不可调整数值。',
+        assetPath: AntdDemoAssets.pathFor('stepper', 'disabled'),
+        builder: demo_stepper_disabled.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'double?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'double?',
+        defaultValue: null,
+        description: '默认值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'min',
+        type: 'double?',
+        defaultValue: null,
+        description: '最小值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'max',
+        type: 'double?',
+        defaultValue: null,
+        description: '最大值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'step',
+        type: 'double',
+        defaultValue: null,
+        description: '步长。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否禁用。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'badge',
     title: 'Badge',
     subtitle: '徽标数',
@@ -2669,6 +2997,75 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'selector',
+    title: 'Selector',
+    subtitle: '选择器卡片',
+    category: '数据录入',
+    order: 120,
+    description: '以卡片形式选择选项。',
+    whenToUse: <String>['选项需要更丰富展示时使用。', '支持单选与多选。', '可设置列数与禁用项。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'single',
+        title: '单选',
+        description: '以卡片形式选择单个选项。',
+        assetPath: AntdDemoAssets.pathFor('selector', 'single'),
+        builder: demo_selector_single.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'multiple',
+        title: '多选',
+        description: '设置 multiple 支持多选。',
+        assetPath: AntdDemoAssets.pathFor('selector', 'multiple'),
+        builder: demo_selector_multiple.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'disabled',
+        title: '禁用选项',
+        description: '通过 disabledOf 禁用单个选项。',
+        assetPath: AntdDemoAssets.pathFor('selector', 'disabled'),
+        builder: demo_selector_disabled.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'options',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '选项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'multiple',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否多选。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'List<T>?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'columns',
+        type: 'int?',
+        defaultValue: null,
+        description: '列数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabledOf',
+        type: 'bool Function(T)?',
+        defaultValue: null,
+        description: '禁用判断。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'avatar',
     title: 'Avatar',
     subtitle: '头像',
@@ -2765,6 +3162,123 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'Color?',
         defaultValue: null,
         description: '背景色',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'check-list',
+    title: 'CheckList',
+    subtitle: '可选列表',
+    category: '数据录入',
+    order: 130,
+    description: '列表形式的选项组。',
+    whenToUse: <String>['选项较多时使用。', '支持单选与多选。', '支持描述与禁用。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'single',
+        title: '单选',
+        description: '列表形式的单选项。',
+        assetPath: AntdDemoAssets.pathFor('check-list', 'single'),
+        builder: demo_check_list_single.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'multiple',
+        title: '多选',
+        description: '设置 multiple 支持多选。',
+        assetPath: AntdDemoAssets.pathFor('check-list', 'multiple'),
+        builder: demo_check_list_multiple.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '选项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'multiple',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否多选。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'List<T>?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showCheckMark',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示对勾。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'auto-complete',
+    title: 'AutoComplete',
+    subtitle: '自动补全',
+    category: '数据录入',
+    order: 140,
+    description: '输入时提示候选内容。',
+    whenToUse: <String>['需要联想输入时使用。', '支持自定义选项与过滤。', '支持清除。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '输入时联想候选内容。',
+        assetPath: AntdDemoAssets.pathFor('auto-complete', 'basic'),
+        builder: demo_auto_complete_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'clear',
+        title: '可清除',
+        description: '开启 allowClear 快速清空输入。',
+        assetPath: AntdDemoAssets.pathFor('auto-complete', 'clear'),
+        builder: demo_auto_complete_clear.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'options',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '候选列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'String?',
+        defaultValue: null,
+        description: '受控输入。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'filterOption',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否过滤候选。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'allowClear',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可清除。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onSelect',
+        type: 'ValueChanged<T>?',
+        defaultValue: null,
+        description: '选中回调。',
         version: null,
       ),
     ],
@@ -2871,6 +3385,61 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'mentions',
+    title: 'Mentions',
+    subtitle: '提及',
+    category: '数据录入',
+    order: 150,
+    description: '输入前缀触发提及。',
+    whenToUse: <String>['评论或协作场景使用。', '支持自定义前缀。', '支持禁用选项。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '输入 @ 触发提及选项。',
+        assetPath: AntdDemoAssets.pathFor('mentions', 'basic'),
+        builder: demo_mentions_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'prefix',
+        title: '自定义前缀',
+        description: '通过 prefix 修改触发字符。',
+        assetPath: AntdDemoAssets.pathFor('mentions', 'prefix'),
+        builder: demo_mentions_prefix.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'options',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '提及选项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'prefix',
+        type: 'String',
+        defaultValue: null,
+        description: '触发前缀。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'maxRows',
+        type: 'int',
+        defaultValue: null,
+        description: '最大行数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'placeholder',
+        type: 'String?',
+        defaultValue: null,
+        description: '占位文本。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'result',
     title: 'Result',
     subtitle: '结果页',
@@ -2946,6 +3515,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'Widget?',
         defaultValue: null,
         description: '自定义图标',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'color-picker',
+    title: 'ColorPicker',
+    subtitle: '颜色选择器',
+    category: '数据录入',
+    order: 160,
+    description: '选择颜色值。',
+    whenToUse: <String>['主题或样式配置时使用。', '支持预设色板。', '支持透明度与清除。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '选择颜色并显示色值。',
+        assetPath: AntdDemoAssets.pathFor('color-picker', 'basic'),
+        builder: demo_color_picker_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'presets',
+        title: '预设颜色',
+        description: '通过 presets 提供常用色板。',
+        assetPath: AntdDemoAssets.pathFor('color-picker', 'presets'),
+        builder: demo_color_picker_presets.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'String?',
+        defaultValue: null,
+        description: '受控颜色。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'String?',
+        defaultValue: null,
+        description: '默认颜色。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showText',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示色值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'presets',
+        type: 'List<AntColorPreset>',
+        defaultValue: null,
+        description: '预设色板。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'allowClear',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可清除。',
         version: null,
       ),
     ],
@@ -3123,6 +3754,68 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'AntDescriptionsLayout',
         defaultValue: null,
         description: '布局方向',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'image-uploader',
+    title: 'ImageUploader',
+    subtitle: '图片上传',
+    category: '数据录入',
+    order: 170,
+    description: '上传并预览图片。',
+    whenToUse: <String>['需要上传图片时使用。', '支持数量与列数限制。', '支持删除与预览。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '上传并预览图片。',
+        assetPath: AntdDemoAssets.pathFor('image-uploader', 'basic'),
+        builder: demo_image_uploader_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'max-count',
+        title: '限制数量',
+        description: '设置 maxCount 限制上传张数。',
+        assetPath: AntdDemoAssets.pathFor('image-uploader', 'max-count'),
+        builder: demo_image_uploader_max_count.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'List<T>?',
+        defaultValue: null,
+        description: '受控图片列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'maxCount',
+        type: 'int',
+        defaultValue: null,
+        description: '最大数量。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'columns',
+        type: 'int',
+        defaultValue: null,
+        description: '列数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'deletable',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否可删除。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'showUpload',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示上传入口。',
         version: null,
       ),
     ],

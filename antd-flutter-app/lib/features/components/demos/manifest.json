@@ -494,5 +494,125 @@
       "支持角标与提示。",
       "可切换主色与形状。"
     ]
+  },
+  "input-number": {
+    "title": "InputNumber",
+    "subtitle": "数字输入框",
+    "category": "数据录入",
+    "order": 80,
+    "description": "通过按钮调整数值。",
+    "whenToUse": [
+      "用于输入数字。",
+      "支持步长、精度与范围。",
+      "支持禁用与校验状态。"
+    ]
+  },
+  "search-bar": {
+    "title": "SearchBar",
+    "subtitle": "搜索栏",
+    "category": "数据录入",
+    "order": 90,
+    "description": "搜索场景的输入框。",
+    "whenToUse": [
+      "页面顶部搜索时使用。",
+      "支持取消按钮与清除。",
+      "可限制输入长度。"
+    ]
+  },
+  "rate": {
+    "title": "Rate",
+    "subtitle": "评分",
+    "category": "数据录入",
+    "order": 100,
+    "description": "通过星星表达评价。",
+    "whenToUse": [
+      "收集用户评分。",
+      "支持半星与自定义字符。",
+      "支持禁用。"
+    ]
+  },
+  "stepper": {
+    "title": "Stepper",
+    "subtitle": "步进器",
+    "category": "数据录入",
+    "order": 110,
+    "description": "通过加减调整数值。",
+    "whenToUse": [
+      "数量调整时使用。",
+      "支持步长与范围。",
+      "支持禁用。"
+    ]
+  },
+  "selector": {
+    "title": "Selector",
+    "subtitle": "选择器卡片",
+    "category": "数据录入",
+    "order": 120,
+    "description": "以卡片形式选择选项。",
+    "whenToUse": [
+      "选项需要更丰富展示时使用。",
+      "支持单选与多选。",
+      "可设置列数与禁用项。"
+    ]
+  },
+  "check-list": {
+    "title": "CheckList",
+    "subtitle": "可选列表",
+    "category": "数据录入",
+    "order": 130,
+    "description": "列表形式的选项组。",
+    "whenToUse": [
+      "选项较多时使用。",
+      "支持单选与多选。",
+      "支持描述与禁用。"
+    ]
+  },
+  "auto-complete": {
+    "title": "AutoComplete",
+    "subtitle": "自动补全",
+    "category": "数据录入",
+    "order": 140,
+    "description": "输入时提示候选内容。",
+    "whenToUse": [
+      "需要联想输入时使用。",
+      "支持自定义选项与过滤。",
+      "支持清除。"
+    ]
+  },
+  "mentions": {
+    "title": "Mentions",
+    "subtitle": "提及",
+    "category": "数据录入",
+    "order": 150,
+    "description": "输入前缀触发提及。",
+    "whenToUse": [
+      "评论或协作场景使用。",
+      "支持自定义前缀。",
+      "支持禁用选项。"
+    ]
+  },
+  "color-picker": {
+    "title": "ColorPicker",
+    "subtitle": "颜色选择器",
+    "category": "数据录入",
+    "order": 160,
+    "description": "选择颜色值。",
+    "whenToUse": [
+      "主题或样式配置时使用。",
+      "支持预设色板。",
+      "支持透明度与清除。"
+    ]
+  },
+  "image-uploader": {
+    "title": "ImageUploader",
+    "subtitle": "图片上传",
+    "category": "数据录入",
+    "order": 170,
+    "description": "上传并预览图片。",
+    "whenToUse": [
+      "需要上传图片时使用。",
+      "支持数量与列数限制。",
+      "支持删除与预览。"
+    ]
   }
 }

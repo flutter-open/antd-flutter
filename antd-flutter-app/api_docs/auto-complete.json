@@ -1,0 +1,32 @@
+[
+  {
+    "property": "options",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "候选列表。"
+  },
+  {
+    "property": "value",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "受控输入。"
+  },
+  {
+    "property": "filterOption",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否过滤候选。"
+  },
+  {
+    "property": "allowClear",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否可清除。"
+  },
+  {
+    "property": "onSelect",
+    "type": "ValueChanged<T>?",
+    "defaultValue": "-",
+    "description": "选中回调。"
+  }
+]

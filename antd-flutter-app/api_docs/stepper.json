@@ -1,0 +1,38 @@
+[
+  {
+    "property": "value",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "默认值。"
+  },
+  {
+    "property": "min",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "最小值。"
+  },
+  {
+    "property": "max",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "最大值。"
+  },
+  {
+    "property": "step",
+    "type": "double",
+    "defaultValue": "1",
+    "description": "步长。"
+  },
+  {
+    "property": "disabled",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否禁用。"
+  }
+]

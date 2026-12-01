@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "List<T>?",
+    "defaultValue": "-",
+    "description": "受控图片列表。"
+  },
+  {
+    "property": "maxCount",
+    "type": "int",
+    "defaultValue": "0",
+    "description": "最大数量。"
+  },
+  {
+    "property": "columns",
+    "type": "int",
+    "defaultValue": "4",
+    "description": "列数。"
+  },
+  {
+    "property": "deletable",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否可删除。"
+  },
+  {
+    "property": "showUpload",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否显示上传入口。"
+  }
+]

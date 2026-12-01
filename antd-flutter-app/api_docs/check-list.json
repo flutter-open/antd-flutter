@@ -1,0 +1,26 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "选项列表。"
+  },
+  {
+    "property": "multiple",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否多选。"
+  },
+  {
+    "property": "value",
+    "type": "List<T>?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "showCheckMark",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否显示对勾。"
+  }
+]

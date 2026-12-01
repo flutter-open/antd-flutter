@@ -1,0 +1,32 @@
+[
+  {
+    "property": "options",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "选项列表。"
+  },
+  {
+    "property": "multiple",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否多选。"
+  },
+  {
+    "property": "value",
+    "type": "List<T>?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "columns",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "列数。"
+  },
+  {
+    "property": "disabledOf",
+    "type": "bool Function(T)?",
+    "defaultValue": "-",
+    "description": "禁用判断。"
+  }
+]

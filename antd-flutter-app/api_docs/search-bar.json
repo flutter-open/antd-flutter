@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "默认值。"
+  },
+  {
+    "property": "placeholder",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "占位文本。"
+  },
+  {
+    "property": "showCancelButton",
+    "type": "AntSearchBarCancelMode",
+    "defaultValue": "never",
+    "description": "取消按钮模式。"
+  },
+  {
+    "property": "maxLength",
+    "type": "int?",
+    "defaultValue": "-",
+    "description": "最大长度。"
+  }
+]

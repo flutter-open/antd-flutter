@@ -1,0 +1,32 @@
+[
+  {
+    "property": "value",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "受控颜色。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "默认颜色。"
+  },
+  {
+    "property": "showText",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否显示色值。"
+  },
+  {
+    "property": "presets",
+    "type": "List<AntColorPreset>",
+    "defaultValue": "[]",
+    "description": "预设色板。"
+  },
+  {
+    "property": "allowClear",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否可清除。"
+  }
+]
