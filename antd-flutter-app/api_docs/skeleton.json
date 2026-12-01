@@ -1,0 +1,32 @@
+[
+  {
+    "property": "loading",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否显示骨架。"
+  },
+  {
+    "property": "active",
+    "type": "bool",
+    "defaultValue": "true",
+    "description": "是否闪烁。"
+  },
+  {
+    "property": "avatar",
+    "type": "AntSkeletonAvatar?",
+    "defaultValue": "-",
+    "description": "头像占位。"
+  },
+  {
+    "property": "title",
+    "type": "AntSkeletonTitle?",
+    "defaultValue": "-",
+    "description": "标题占位。"
+  },
+  {
+    "property": "paragraph",
+    "type": "AntSkeletonParagraph?",
+    "defaultValue": "-",
+    "description": "段落占位。"
+  }
+]

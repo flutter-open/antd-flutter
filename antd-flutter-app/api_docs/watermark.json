@@ -1,0 +1,38 @@
+[
+  {
+    "property": "content",
+    "type": "Object",
+    "defaultValue": "-",
+    "description": "水印文字。"
+  },
+  {
+    "property": "child",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "被覆盖内容。"
+  },
+  {
+    "property": "fontColor",
+    "type": "Color?",
+    "defaultValue": "-",
+    "description": "文字颜色。"
+  },
+  {
+    "property": "fontSize",
+    "type": "double?",
+    "defaultValue": "-",
+    "description": "字号。"
+  },
+  {
+    "property": "rotate",
+    "type": "double",
+    "defaultValue": "-22",
+    "description": "旋转角度。"
+  },
+  {
+    "property": "opacity",
+    "type": "double",
+    "defaultValue": "0.15",
+    "description": "透明度。"
+  }
+]

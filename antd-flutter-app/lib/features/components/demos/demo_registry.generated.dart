@@ -57,10 +57,16 @@ import 'slider/disabled_slider_demo.dart' as demo_slider_disabled;
 import 'grid/basic_grid_demo.dart' as demo_grid_basic;
 import 'grid/offset_grid_demo.dart' as demo_grid_offset;
 import 'grid/gutter_grid_demo.dart' as demo_grid_gutter;
+import 'segmented/basic_segmented_demo.dart' as demo_segmented_basic;
+import 'segmented/block_segmented_demo.dart' as demo_segmented_block;
+import 'segmented/disabled_segmented_demo.dart' as demo_segmented_disabled;
 import 'tabs/basic_tabs_demo.dart' as demo_tabs_basic;
 import 'tabs/card_tabs_demo.dart' as demo_tabs_card;
 import 'tabs/editable_tabs_demo.dart' as demo_tabs_editable;
 import 'tabs/position_tabs_demo.dart' as demo_tabs_position;
+import 'breadcrumb/basic_breadcrumb_demo.dart' as demo_breadcrumb_basic;
+import 'breadcrumb/icon_breadcrumb_demo.dart' as demo_breadcrumb_icon;
+import 'breadcrumb/separator_breadcrumb_demo.dart' as demo_breadcrumb_separator;
 import 'layout/basic_layout_demo.dart' as demo_layout_basic;
 import 'layout/sider_layout_demo.dart' as demo_layout_sider;
 import 'layout/collapsible_layout_demo.dart' as demo_layout_collapsible;
@@ -71,6 +77,9 @@ import 'card/basic_card_demo.dart' as demo_card_basic;
 import 'card/hoverable_card_demo.dart' as demo_card_hoverable;
 import 'card/loading_card_demo.dart' as demo_card_loading;
 import 'card/actions_card_demo.dart' as demo_card_actions;
+import 'float-button/basic_float_button_demo.dart' as demo_float_button_basic;
+import 'float-button/type_float_button_demo.dart' as demo_float_button_type;
+import 'float-button/badge_float_button_demo.dart' as demo_float_button_badge;
 import 'steps/basic_steps_demo.dart' as demo_steps_basic;
 import 'steps/vertical_steps_demo.dart' as demo_steps_vertical;
 import 'steps/small_steps_demo.dart' as demo_steps_small;
@@ -108,15 +117,25 @@ import 'descriptions/bordered_descriptions_demo.dart'
     as demo_descriptions_bordered;
 import 'descriptions/vertical_descriptions_demo.dart'
     as demo_descriptions_vertical;
+import 'table/basic_table_demo.dart' as demo_table_basic;
+import 'table/pagination_table_demo.dart' as demo_table_pagination;
+import 'table/bordered_table_demo.dart' as demo_table_bordered;
 import 'timeline/basic_timeline_demo.dart' as demo_timeline_basic;
 import 'timeline/color_timeline_demo.dart' as demo_timeline_color;
 import 'timeline/pending_timeline_demo.dart' as demo_timeline_pending;
+import 'skeleton/basic_skeleton_demo.dart' as demo_skeleton_basic;
+import 'skeleton/avatar_skeleton_demo.dart' as demo_skeleton_avatar;
+import 'skeleton/content_skeleton_demo.dart' as demo_skeleton_content;
+import 'skeleton/static_skeleton_demo.dart' as demo_skeleton_static;
 import 'statistic/basic_statistic_demo.dart' as demo_statistic_basic;
 import 'statistic/precision_statistic_demo.dart' as demo_statistic_precision;
 import 'statistic/loading_statistic_demo.dart' as demo_statistic_loading;
 import 'collapse/basic_collapse_demo.dart' as demo_collapse_basic;
 import 'collapse/accordion_collapse_demo.dart' as demo_collapse_accordion;
 import 'collapse/borderless_collapse_demo.dart' as demo_collapse_borderless;
+import 'watermark/basic_watermark_demo.dart' as demo_watermark_basic;
+import 'watermark/multi_line_watermark_demo.dart' as demo_watermark_multi_line;
+import 'watermark/custom_watermark_demo.dart' as demo_watermark_custom;
 import 'popover/basic_popover_demo.dart' as demo_popover_basic;
 import 'popover/title_popover_demo.dart' as demo_popover_title;
 import 'popover/trigger_popover_demo.dart' as demo_popover_trigger;
@@ -1490,6 +1509,82 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'segmented',
+    title: 'Segmented',
+    subtitle: '分段控制器',
+    category: '数据录入',
+    order: 70,
+    description: '在多个选项间切换。',
+    whenToUse: <String>['选项数量较少且互斥时使用。', 'block 可撑满父容器。', '支持禁用单个选项。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '在多个选项间切换。',
+        assetPath: AntdDemoAssets.pathFor('segmented', 'basic'),
+        builder: demo_segmented_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'block',
+        title: '撑满宽度',
+        description: '设置 block 让分段控制器撑满父容器。',
+        assetPath: AntdDemoAssets.pathFor('segmented', 'block'),
+        builder: demo_segmented_block.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'disabled',
+        title: '禁用',
+        description: '禁用整个分段控制器或单个选项。',
+        assetPath: AntdDemoAssets.pathFor('segmented', 'disabled'),
+        builder: demo_segmented_disabled.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'options',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '选项列表。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'value',
+        type: 'T?',
+        defaultValue: null,
+        description: '受控值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'defaultValue',
+        type: 'T?',
+        defaultValue: null,
+        description: '默认值。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'block',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否撑满宽度。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'disabled',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否整体禁用。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onChange',
+        type: 'ValueChanged<T>?',
+        defaultValue: null,
+        description: '变化回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'tabs',
     title: 'Tabs',
     subtitle: '标签页',
@@ -1573,6 +1668,75 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         defaultValue: null,
         description: '新增/删除页签回调。',
         version: '5.0.0',
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'breadcrumb',
+    title: 'Breadcrumb',
+    subtitle: '面包屑',
+    category: '导航',
+    order: 80,
+    description: '显示当前页面的层级路径。',
+    whenToUse: <String>['页面层级较深时帮助定位。', '可配合图标与自定义分隔符。', '最后一项表示当前页面。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '展示当前页面在层级中的位置。',
+        assetPath: AntdDemoAssets.pathFor('breadcrumb', 'basic'),
+        builder: demo_breadcrumb_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'icon',
+        title: '带图标',
+        description: '通过 iconBuilder 为面包屑添加图标。',
+        assetPath: AntdDemoAssets.pathFor('breadcrumb', 'icon'),
+        builder: demo_breadcrumb_icon.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'separator',
+        title: '自定义分隔符',
+        description: '通过 separator 或 separatorWidget 自定义分隔符。',
+        assetPath: AntdDemoAssets.pathFor('breadcrumb', 'separator'),
+        builder: demo_breadcrumb_separator.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'items',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '面包屑项。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'separator',
+        type: 'String',
+        defaultValue: null,
+        description: '分隔符。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'separatorWidget',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '自定义分隔符。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'iconBuilder',
+        type: 'Widget Function(...)?',
+        defaultValue: null,
+        description: '图标构建。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onTap',
+        type: 'ValueChanged<T>?',
+        defaultValue: null,
+        description: '点击回调。',
+        version: null,
       ),
     ],
   ),
@@ -1875,6 +2039,82 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'VoidCallback?',
         defaultValue: null,
         description: '点击回调',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'float-button',
+    title: 'FloatButton',
+    subtitle: '悬浮按钮',
+    category: '通用',
+    order: 90,
+    description: '悬浮在页面上的快捷操作。',
+    whenToUse: <String>['需要常驻的快捷入口时使用。', '支持角标与提示。', '可切换主色与形状。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '悬浮在页面右下角的快捷操作按钮。',
+        assetPath: AntdDemoAssets.pathFor('float-button', 'basic'),
+        builder: demo_float_button_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'type',
+        title: '类型与形状',
+        description: '支持默认与主色类型，以及圆形与方形。',
+        assetPath: AntdDemoAssets.pathFor('float-button', 'type'),
+        builder: demo_float_button_type.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'badge',
+        title: '带角标',
+        description: '通过 badge 展示未读数量，tooltip 提供提示。',
+        assetPath: AntdDemoAssets.pathFor('float-button', 'badge'),
+        builder: demo_float_button_badge.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'icon',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '图标。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'type',
+        type: 'AntFloatButtonType',
+        defaultValue: null,
+        description: '类型。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'shape',
+        type: 'AntFloatButtonShape',
+        defaultValue: null,
+        description: '形状。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'badge',
+        type: 'AntFloatButtonBadge?',
+        defaultValue: null,
+        description: '角标。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'tooltip',
+        type: 'String?',
+        defaultValue: null,
+        description: '提示文字。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'onClick',
+        type: 'VoidCallback?',
+        defaultValue: null,
+        description: '点击回调。',
         version: null,
       ),
     ],
@@ -2888,6 +3128,89 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
     ],
   ),
   AntdComponentDemo(
+    id: 'table',
+    title: 'Table',
+    subtitle: '表格',
+    category: '数据展示',
+    order: 180,
+    description: '展示行列数据。',
+    whenToUse: <String>['需要展示结构化数据时使用。', '支持分页、边框与尺寸。', '数据量大时可开启滚动。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '简单的表格展示。',
+        assetPath: AntdDemoAssets.pathFor('table', 'basic'),
+        builder: demo_table_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'pagination',
+        title: '分页',
+        description: '通过 pagination 开启分页。',
+        assetPath: AntdDemoAssets.pathFor('table', 'pagination'),
+        builder: demo_table_pagination.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'bordered',
+        title: '带边框',
+        description: '设置 bordered 展示边框与斑马纹。',
+        assetPath: AntdDemoAssets.pathFor('table', 'bordered'),
+        builder: demo_table_bordered.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'columns',
+        type: 'List<AntTableColumn<T>>',
+        defaultValue: null,
+        description: '列定义。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'dataSource',
+        type: 'List<T>',
+        defaultValue: null,
+        description: '数据源。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'rowKey',
+        type: 'String Function(T)?',
+        defaultValue: null,
+        description: '行 key。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'pagination',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否分页。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'pageSize',
+        type: 'int',
+        defaultValue: null,
+        description: '每页行数。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'bordered',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否带边框。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'loading',
+        type: 'bool',
+        defaultValue: null,
+        description: '加载状态。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
     id: 'timeline',
     title: 'Timeline',
     subtitle: '时间轴',
@@ -2959,6 +3282,82 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'ValueChanged<T>?',
         defaultValue: null,
         description: '点击节点回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'skeleton',
+    title: 'Skeleton',
+    subtitle: '骨架屏',
+    category: '反馈',
+    order: 190,
+    description: '内容加载前的占位骨架。',
+    whenToUse: <String>['异步加载内容时减少跳动。', '支持头像、标题与段落。', '可关闭闪烁动画。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '在内容加载前展示占位骨架。',
+        assetPath: AntdDemoAssets.pathFor('skeleton', 'basic'),
+        builder: demo_skeleton_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'avatar',
+        title: '带头像',
+        description: '组合头像、标题与段落占位。',
+        assetPath: AntdDemoAssets.pathFor('skeleton', 'avatar'),
+        builder: demo_skeleton_avatar.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'content',
+        title: '加载切换',
+        description: 'loading 为 false 时展示实际内容。',
+        assetPath: AntdDemoAssets.pathFor('skeleton', 'content'),
+        builder: demo_skeleton_content.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'static',
+        title: '静态骨架',
+        description: '关闭闪烁动画，适用于弱动效场景。',
+        assetPath: AntdDemoAssets.pathFor('skeleton', 'static'),
+        builder: demo_skeleton_static.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'loading',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否显示骨架。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'active',
+        type: 'bool',
+        defaultValue: null,
+        description: '是否闪烁。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'avatar',
+        type: 'AntSkeletonAvatar?',
+        defaultValue: null,
+        description: '头像占位。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'title',
+        type: 'AntSkeletonTitle?',
+        defaultValue: null,
+        description: '标题占位。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'paragraph',
+        type: 'AntSkeletonParagraph?',
+        defaultValue: null,
+        description: '段落占位。',
         version: null,
       ),
     ],
@@ -3122,6 +3521,82 @@ final List<AntdComponentDemo> antdComponentDemos = <AntdComponentDemo>[
         type: 'ValueChanged<List<Object>>?',
         defaultValue: null,
         description: '展开变化回调。',
+        version: null,
+      ),
+    ],
+  ),
+  AntdComponentDemo(
+    id: 'watermark',
+    title: 'Watermark',
+    subtitle: '水印',
+    category: '反馈',
+    order: 200,
+    description: '在内容上叠加文字水印。',
+    whenToUse: <String>['标识版权或使用范围。', '支持多行与自定义样式。', '覆盖在内容上层。'],
+    showcases: <AntdDemoShowcase>[
+      AntdDemoShowcase(
+        name: 'basic',
+        title: '基本用法',
+        description: '在内容上叠加文字水印。',
+        assetPath: AntdDemoAssets.pathFor('watermark', 'basic'),
+        builder: demo_watermark_basic.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'multi-line',
+        title: '多行水印',
+        description: 'content 传入字符串列表展示多行文字。',
+        assetPath: AntdDemoAssets.pathFor('watermark', 'multi-line'),
+        builder: demo_watermark_multi_line.buildDemo,
+      ),
+      AntdDemoShowcase(
+        name: 'custom',
+        title: '自定义样式',
+        description: '调整颜色、字号与旋转角度。',
+        assetPath: AntdDemoAssets.pathFor('watermark', 'custom'),
+        builder: demo_watermark_custom.buildDemo,
+      ),
+    ],
+    apiDocs: <AntdApiDocEntry>[
+      AntdApiDocEntry(
+        property: 'content',
+        type: 'Object',
+        defaultValue: null,
+        description: '水印文字。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'child',
+        type: 'Widget?',
+        defaultValue: null,
+        description: '被覆盖内容。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'fontColor',
+        type: 'Color?',
+        defaultValue: null,
+        description: '文字颜色。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'fontSize',
+        type: 'double?',
+        defaultValue: null,
+        description: '字号。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'rotate',
+        type: 'double',
+        defaultValue: null,
+        description: '旋转角度。',
+        version: null,
+      ),
+      AntdApiDocEntry(
+        property: 'opacity',
+        type: 'double',
+        defaultValue: null,
+        description: '透明度。',
         version: null,
       ),
     ],

@@ -1,0 +1,38 @@
+[
+  {
+    "property": "options",
+    "type": "List<T>",
+    "defaultValue": "-",
+    "description": "选项列表。"
+  },
+  {
+    "property": "value",
+    "type": "T?",
+    "defaultValue": "-",
+    "description": "受控值。"
+  },
+  {
+    "property": "defaultValue",
+    "type": "T?",
+    "defaultValue": "-",
+    "description": "默认值。"
+  },
+  {
+    "property": "block",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否撑满宽度。"
+  },
+  {
+    "property": "disabled",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否整体禁用。"
+  },
+  {
+    "property": "onChange",
+    "type": "ValueChanged<T>?",
+    "defaultValue": "-",
+    "description": "变化回调。"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "property": "items",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "面包屑项。"
+  },
+  {
+    "property": "separator",
+    "type": "String",
+    "defaultValue": "/",
+    "description": "分隔符。"
+  },
+  {
+    "property": "separatorWidget",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "自定义分隔符。"
+  },
+  {
+    "property": "iconBuilder",
+    "type": "Widget Function(...)?",
+    "defaultValue": "-",
+    "description": "图标构建。"
+  },
+  {
+    "property": "onTap",
+    "type": "ValueChanged<T>?",
+    "defaultValue": "-",
+    "description": "点击回调。"
+  }
+]

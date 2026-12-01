@@ -1,0 +1,38 @@
+[
+  {
+    "property": "icon",
+    "type": "Widget?",
+    "defaultValue": "-",
+    "description": "图标。"
+  },
+  {
+    "property": "type",
+    "type": "AntFloatButtonType",
+    "defaultValue": "normal",
+    "description": "类型。"
+  },
+  {
+    "property": "shape",
+    "type": "AntFloatButtonShape",
+    "defaultValue": "circle",
+    "description": "形状。"
+  },
+  {
+    "property": "badge",
+    "type": "AntFloatButtonBadge?",
+    "defaultValue": "-",
+    "description": "角标。"
+  },
+  {
+    "property": "tooltip",
+    "type": "String?",
+    "defaultValue": "-",
+    "description": "提示文字。"
+  },
+  {
+    "property": "onClick",
+    "type": "VoidCallback?",
+    "defaultValue": "-",
+    "description": "点击回调。"
+  }
+]

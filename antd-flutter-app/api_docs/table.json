@@ -1,0 +1,44 @@
+[
+  {
+    "property": "columns",
+    "type": "List<AntTableColumn<T>>",
+    "defaultValue": "-",
+    "description": "列定义。"
+  },
+  {
+    "property": "dataSource",
+    "type": "List<T>",
+    "defaultValue": "[]",
+    "description": "数据源。"
+  },
+  {
+    "property": "rowKey",
+    "type": "String Function(T)?",
+    "defaultValue": "-",
+    "description": "行 key。"
+  },
+  {
+    "property": "pagination",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否分页。"
+  },
+  {
+    "property": "pageSize",
+    "type": "int",
+    "defaultValue": "10",
+    "description": "每页行数。"
+  },
+  {
+    "property": "bordered",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "是否带边框。"
+  },
+  {
+    "property": "loading",
+    "type": "bool",
+    "defaultValue": "false",
+    "description": "加载状态。"
+  }
+]
