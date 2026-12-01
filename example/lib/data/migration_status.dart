@@ -14,7 +14,7 @@ library;
 /// pendingVerify: 已迁移待用户验收（NavItem 显示 ⏱ 待验证）
 /// verified: 用户验收通过（NavItem 显示 label ✅）
 ///
-/// 2026-11-21 归位：以 docs/plan/tasks/P08-验收状态表.md 为准，修正历史漂移
+/// 2026-11-21 归位：按当时的验收状态表校正，修正历史漂移
 /// （14 项已验收仍挂待验证 / 16 项未验收被标已验收 / 6 项重复），并去重。
 const kPendingVerify = <String>[
   // 日历族（独立包 antd_calendar，双端一致性打磨中）

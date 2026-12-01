@@ -2,7 +2,7 @@
 # =============================================================================
 # setup_example_identity.sh — Flutter example 图标/应用名统一脚本（macOS）
 #
-# 功能：按 R32.2 规范（docs/plan/PLAN.md）为指定 example 一键完成全端
+# 功能：按 R32.2 规范为指定 example 一键完成全端
 #       图标替换与应用名设置：
 #         - 统一图标源：https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg
 #         - Android : mipmap 五档 ic_launcher.png + AndroidManifest android:label
