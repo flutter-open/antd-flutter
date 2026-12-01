@@ -235,6 +235,7 @@ jobs:
           cp -r antd-flutter-app/build/web/* site/app/
           cp antd-flutter-app/docs/privacy.html site/app/privacy.html
           cp antd-flutter-app/docs/404.html site/app/404.html
+          cp antd-flutter-app/docs/404.html site/404.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
