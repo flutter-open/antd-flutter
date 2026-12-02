@@ -16,23 +16,17 @@ class PlacementDropdownDemo extends StatelessWidget {
       children: <Widget>[
         AntDropdown(
           placement: AntDropdownPlacement.bottomLeft,
-          items: <AntDropdownItem>[
-            AntDropdownItem(key: '1', label: '左下'),
-          ],
+          items: <AntDropdownItem>[AntDropdownItem(key: '1', label: '左下')],
           child: AntButton(child: Text('左下')),
         ),
         AntDropdown(
           placement: AntDropdownPlacement.bottomRight,
-          items: <AntDropdownItem>[
-            AntDropdownItem(key: '1', label: '右下'),
-          ],
+          items: <AntDropdownItem>[AntDropdownItem(key: '1', label: '右下')],
           child: AntButton(child: Text('右下')),
         ),
         AntDropdown(
           placement: AntDropdownPlacement.topLeft,
-          items: <AntDropdownItem>[
-            AntDropdownItem(key: '1', label: '左上'),
-          ],
+          items: <AntDropdownItem>[AntDropdownItem(key: '1', label: '左上')],
           child: AntButton(child: Text('左上')),
         ),
       ],

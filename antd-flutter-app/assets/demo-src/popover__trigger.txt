@@ -12,10 +12,7 @@ class TriggerPopoverDemo extends StatelessWidget {
   Widget build(BuildContext context) {
     return const AntPopover(
       trigger: AntPopoverTrigger.click,
-      content: SizedBox(
-        width: 180,
-        child: Text('点击触发的气泡内容。'),
-      ),
+      content: SizedBox(width: 180, child: Text('点击触发的气泡内容。')),
       child: AntButton(child: Text('点击查看')),
     );
   }

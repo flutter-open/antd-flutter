@@ -11,10 +11,7 @@ class BasicPopoverDemo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const AntPopover(
-      content: SizedBox(
-        width: 200,
-        child: Text('这是一段气泡卡片的内容，可以承载说明或操作。'),
-      ),
+      content: SizedBox(width: 200, child: Text('这是一段气泡卡片的内容，可以承载说明或操作。')),
       child: AntButton(child: Text('悬浮查看')),
     );
   }

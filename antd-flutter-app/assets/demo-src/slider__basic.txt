@@ -10,10 +10,7 @@ class BasicSliderDemo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const SizedBox(
-      width: 280,
-      child: AntSlider(defaultValue: 40),
-    );
+    return const SizedBox(width: 280, child: AntSlider(defaultValue: 40));
   }
 }
 

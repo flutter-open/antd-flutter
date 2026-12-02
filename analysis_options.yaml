@@ -5,6 +5,7 @@ analyzer:
     - "**/*.g.dart"
     - "**/*.freezed.dart"
     - "example/**"
+    - "antd-flutter-app/**"
     - build/**
     - "ai-brain/**"
     - ".temp/**"
