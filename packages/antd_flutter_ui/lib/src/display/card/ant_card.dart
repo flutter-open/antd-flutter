@@ -107,7 +107,9 @@ class _AntCardState<T> extends State<AntCard<T>> {
 
     final hasHeader = widget.title != null || widget.extra != null;
 
-    Widget content = Container(
+    Widget content = AnimatedContainer(
+      duration: theme.motionDurationMid,
+      curve: theme.motionEaseOut,
       decoration: BoxDecoration(
         color: theme.colorBgContainer,
         borderRadius: BorderRadius.circular(theme.borderRadiusLG),

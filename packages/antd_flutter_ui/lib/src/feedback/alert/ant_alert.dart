@@ -96,7 +96,7 @@ class _AntAlertState extends State<AntAlert>
     );
     _animation = CurvedAnimation(
       parent: _controller,
-      curve: Curves.easeOut,
+      curve: AntThemeData.light().motionEaseOut,
     );
   }
 

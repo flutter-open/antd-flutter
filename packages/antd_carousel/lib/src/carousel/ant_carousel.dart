@@ -272,8 +272,8 @@ class _AntCarouselState extends State<AntCarousel>
     if (animate) {
       _pageController.animateToPage(
         raw,
-        duration: const Duration(milliseconds: 300),
-        curve: Curves.easeInOut,
+        duration: AntTheme.of(context).motionDurationSlow,
+        curve: AntTheme.of(context).motionEaseInOut,
       );
     } else {
       _pageController.jumpToPage(raw);

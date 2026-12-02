@@ -245,12 +245,12 @@ class _AntFloatingBubbleState extends State<AntFloatingBubble>
         child: AnimatedOpacity(
           opacity: _menuOpen ? 1.0 : 0.0,
           duration: theme.motionDurationMid,
-          curve: Curves.easeInOut,
+          curve: theme.motionEaseInOut,
           child: AnimatedScale(
             scale: _menuOpen ? 1.0 : 0.6,
             alignment: Alignment.bottomCenter,
             duration: theme.motionDurationMid,
-            curve: Curves.easeInOut,
+            curve: theme.motionEaseInOut,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [

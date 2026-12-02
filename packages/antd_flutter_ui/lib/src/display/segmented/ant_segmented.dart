@@ -311,7 +311,7 @@ class _Slider extends StatelessWidget {
 
     return AnimatedAlign(
       duration: _kSlideDuration,
-      curve: Curves.easeOut,
+      curve: theme.motionEaseOut,
       alignment: alignment,
       child: FractionallySizedBox(
         widthFactor: itemCount <= 0 ? 1 : (vertical ? 1 : 1 / itemCount),

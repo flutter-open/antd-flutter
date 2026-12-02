@@ -126,7 +126,7 @@ class _AntPageIndicatorState extends State<AntPageIndicator> {
         AnimatedContainer(
           key: ValueKey('page_indicator_dot_$i'),
           duration: theme.motionDurationMid,
-          curve: Curves.easeInOut,
+          curve: theme.motionEaseInOut,
           width: isHorizontal ? mainSize : crossSize,
           height: isHorizontal ? crossSize : mainSize,
           margin: EdgeInsets.only(

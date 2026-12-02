@@ -167,7 +167,7 @@ class _AntButtonState extends State<AntButton> {
     // ---- 7. 组装 ----
     Widget button = AnimatedContainer(
       duration: theme.motionDurationMid,
-      curve: Curves.easeInOut,
+      curve: theme.motionEaseInOut,
       height: sizeStyle.height,
       padding: EdgeInsets.symmetric(horizontal: sizeStyle.paddingInline),
       decoration: BoxDecoration(

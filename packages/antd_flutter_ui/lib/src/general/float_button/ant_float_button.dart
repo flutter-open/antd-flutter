@@ -214,7 +214,7 @@ class _AntFloatButtonState extends State<AntFloatButton> {
 
     Widget button = AnimatedContainer(
       duration: theme.motionDurationMid,
-      curve: Curves.easeInOut,
+      curve: theme.motionEaseInOut,
       width: m.size,
       height: m.size,
       decoration: BoxDecoration(
@@ -460,7 +460,7 @@ class _AntFloatButtonGroupState extends State<AntFloatButtonGroup> {
 
     return AnimatedSize(
       duration: theme.motionDurationMid,
-      curve: Curves.easeInOut,
+      curve: theme.motionEaseInOut,
       alignment: _expandAlignment(),
       child: group,
     );
@@ -605,7 +605,7 @@ class _AntFloatButtonBackTopState extends State<AntFloatButtonBackTop> {
   void _backToTop() {
     final controller = _attached;
     if (controller != null && controller.hasClients) {
-      controller.animateTo(0, duration: widget.duration, curve: Curves.easeInOutCirc);
+      controller.animateTo(0, duration: widget.duration, curve: AntTheme.of(context).motionEaseInOutCirc);
     }
     widget.onClick?.call();
   }
@@ -618,7 +618,7 @@ class _AntFloatButtonBackTopState extends State<AntFloatButtonBackTop> {
       child: AnimatedOpacity(
         opacity: _visible ? 1.0 : 0.0,
         duration: theme.motionDurationMid,
-        curve: Curves.easeInOut,
+        curve: theme.motionEaseInOut,
         child: AntFloatButton(
           icon: widget.icon ?? const Icon(AntIcons.verticalAlignTopOutlined),
           type: widget.type,

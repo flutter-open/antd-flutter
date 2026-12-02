@@ -336,13 +336,13 @@ class _AntTabsState<T> extends State<AntTabs<T>> {
   Widget _buildLineIndicator(AntThemeData theme) {
     final rect = _indicatorRect;
     final duration =
-        widget.animated ? const Duration(milliseconds: 200) : Duration.zero;
+        widget.animated ? theme.motionDurationMid : Duration.zero;
     final color = theme.colorPrimary;
 
     if (_isHorizontal) {
       return AnimatedPositioned(
         duration: duration,
-        curve: Curves.easeInOut,
+        curve: theme.motionEaseInOut,
         left: rect?.left ?? 0,
         width: rect?.width ?? 0,
         height: _indicatorThickness,
@@ -362,7 +362,7 @@ class _AntTabsState<T> extends State<AntTabs<T>> {
 
     return AnimatedPositioned(
       duration: duration,
-      curve: Curves.easeInOut,
+      curve: theme.motionEaseInOut,
       top: rect?.top ?? 0,
       height: rect?.height ?? 0,
       width: _indicatorThickness,
@@ -800,7 +800,7 @@ class _AntTabsState<T> extends State<AntTabs<T>> {
 
     if (widget.animated) {
       content = AnimatedSwitcher(
-        duration: const Duration(milliseconds: 200),
+        duration: theme.motionDurationMid,
         // 默认 Stack(center) 会把内容缩成文字宽度并居中；改为左上对齐，
         // 并让子节点撑满可用宽度，内容才会与标签栏左对齐。
         layoutBuilder: (currentChild, previousChildren) => Stack(

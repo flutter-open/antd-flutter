@@ -116,8 +116,8 @@ class _AntSwitchState extends State<AntSwitch> {
       onTap: _toggle,
       behavior: HitTestBehavior.opaque,
       child: AnimatedContainer(
-        duration: const Duration(milliseconds: 200),
-        curve: Curves.easeInOut,
+        duration: t.motionDurationMid,
+        curve: t.motionEaseInOut,
         width: trackW,
         height: trackH,
         decoration: BoxDecoration(
@@ -162,8 +162,8 @@ class _AntSwitchState extends State<AntSwitch> {
             ),
             // 滑块
             AnimatedAlign(
-              duration: const Duration(milliseconds: 200),
-              curve: Curves.easeInOut,
+              duration: t.motionDurationMid,
+              curve: t.motionEaseInOut,
               alignment: isChecked ? Alignment.centerRight : Alignment.centerLeft,
               child: Container(
                 margin: EdgeInsets.all(padding),

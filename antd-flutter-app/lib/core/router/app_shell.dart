@@ -69,14 +69,16 @@ class AppShell extends StatelessWidget {
               ],
             ),
             const VerticalDivider(width: 1),
-            Expanded(child: child),
+            Expanded(
+              child: _PageTransition(location: location, child: child),
+            ),
           ],
         ),
       );
     }
 
     return Scaffold(
-      body: child,
+      body: _PageTransition(location: location, child: child),
       bottomNavigationBar: NavigationBar(
         selectedIndex: index,
         onDestinationSelected: (i) => context.go(_paths[i]),
@@ -85,6 +87,36 @@ class AppShell extends StatelessWidget {
             NavigationDestination(icon: AntdIcon(icons[i]), label: labels[i]),
         ],
       ),
+    );
+  }
+}
+
+/// 页面切换动画：淡入 + 轻微上移，时长与曲线取自主题 motion token。
+class _PageTransition extends StatelessWidget {
+  const _PageTransition({required this.location, required this.child});
+
+  final String location;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = AntTheme.of(context);
+    return AnimatedSwitcher(
+      duration: theme.motionDurationMid,
+      reverseDuration: theme.motionDurationFast,
+      switchInCurve: theme.motionEaseOut,
+      switchOutCurve: theme.motionEaseInOut,
+      transitionBuilder: (Widget child, Animation<double> animation) {
+        final Animation<Offset> slide = Tween<Offset>(
+          begin: const Offset(0, 0.015),
+          end: Offset.zero,
+        ).animate(animation);
+        return FadeTransition(
+          opacity: animation,
+          child: SlideTransition(position: slide, child: child),
+        );
+      },
+      child: KeyedSubtree(key: ValueKey<String>(location), child: child),
     );
   }
 }
