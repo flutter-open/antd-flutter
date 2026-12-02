@@ -148,21 +148,13 @@ class _WebHeader extends StatelessWidget {
             width: 210,
             child: Row(
               children: <Widget>[
-                Container(
-                  width: 32,
-                  height: 32,
-                  alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      colors: <Color>[theme.colorPrimary, theme.colorInfo],
-                      begin: Alignment.topLeft,
-                      end: Alignment.bottomRight,
-                    ),
-                    borderRadius: BorderRadius.circular(theme.borderRadius),
-                  ),
-                  child: const AntdIcon(
-                    AntIcons.thunderboltFilled,
-                    color: Colors.white,
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(8),
+                  child: Image.asset(
+                    'assets/icon/app_icon_dark.png',
+                    width: 32,
+                    height: 32,
+                    fit: BoxFit.cover,
                   ),
                 ),
                 SizedBox(width: theme.s(3)),
