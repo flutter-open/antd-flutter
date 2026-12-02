@@ -555,8 +555,17 @@ void main() {
       final border = decoration.border! as Border;
       expect(border.top.color, t.colorPrimary);
       // 选中态优先（今天同时为选中日期时日期文字仍为主色）。
-      final dayText =
-          tester.widget<Text>(find.text('${today.day}'.padLeft(2, '0')));
+      final todayCell = find.byKey(
+        Key('ant-calendar-cell-${today.year}-${today.month}-${today.day}'),
+      );
+      final dayText = tester.widget<Text>(
+        find
+            .descendant(
+              of: todayCell,
+              matching: find.text('${today.day}'.padLeft(2, '0')),
+            )
+            .first,
+      );
       expect(dayText.style!.color, t.colorPrimary);
     });
   });
