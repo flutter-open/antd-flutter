@@ -283,7 +283,5 @@
   "deferredRetry": "重試",
   "demoWhenToUse": "何時使用",
   "deferredReload": "重新載入",
-  "demoCodeDemos": "程式碼演示",
-  "devicePreviewExit": "退出預覽",
-  "devicePreviewEnter": "行動端預覽"
+  "demoCodeDemos": "程式碼演示"
 }

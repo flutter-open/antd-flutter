@@ -283,7 +283,5 @@
   "deferredRetry": "Retry",
   "demoWhenToUse": "When to Use",
   "deferredReload": "Reload page",
-  "demoCodeDemos": "Code Demos",
-  "devicePreviewExit": "Exit preview",
-  "devicePreviewEnter": "Mobile preview"
+  "demoCodeDemos": "Code Demos"
 }

@@ -665,10 +665,4 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get demoCodeDemos => 'Code Demos';
-
-  @override
-  String get devicePreviewExit => 'Exit preview';
-
-  @override
-  String get devicePreviewEnter => 'Mobile preview';
 }

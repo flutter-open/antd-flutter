@@ -3,9 +3,6 @@ import 'package:flutter/foundation.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'package:flutter_riverpod/flutter_riverpod.dart';
-
-import '../device_preview/device_preview_provider.dart';
 import '../l10n/app_localizations.dart';
 import 'app_routes.dart';
 
@@ -122,7 +119,7 @@ class AppShell extends StatelessWidget {
 }
 
 /// Web 桌面端顶部导航（仿 ant.design 站点头部）。
-class _WebHeader extends ConsumerWidget {
+class _WebHeader extends StatelessWidget {
   const _WebHeader({
     required this.index,
     required this.labels,
@@ -136,8 +133,7 @@ class _WebHeader extends ConsumerWidget {
   final ValueChanged<int> onSelect;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final AppLocalizations l10n = AppLocalizations.of(context)!;
+  Widget build(BuildContext context) {
     final AntThemeData theme = AntTheme.of(context);
     return Container(
       height: 64,
@@ -200,14 +196,6 @@ class _WebHeader extends ConsumerWidget {
                 ],
               ),
             ),
-          ),
-          SizedBox(width: theme.s(4)),
-          AntButton(
-            size: AntButtonSize.small,
-            icon: const AntdIcon(AntIcons.mobileOutlined),
-            onTap: () =>
-                ref.read(antdDevicePreviewEnabledProvider.notifier).toggle(),
-            child: Text(l10n.devicePreviewEnter),
           ),
         ],
       ),

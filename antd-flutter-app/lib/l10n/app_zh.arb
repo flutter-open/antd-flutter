@@ -290,7 +290,5 @@
   "deferredRetry": "重试",
   "demoWhenToUse": "何时使用",
   "deferredReload": "刷新页面",
-  "demoCodeDemos": "代码演示",
-  "devicePreviewExit": "退出预览",
-  "devicePreviewEnter": "移动端预览"
+  "demoCodeDemos": "代码演示"
 }

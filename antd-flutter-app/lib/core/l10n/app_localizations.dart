@@ -1322,18 +1322,6 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'代码演示'**
   String get demoCodeDemos;
-
-  /// No description provided for @devicePreviewExit.
-  ///
-  /// In zh, this message translates to:
-  /// **'退出预览'**
-  String get devicePreviewExit;
-
-  /// No description provided for @devicePreviewEnter.
-  ///
-  /// In zh, this message translates to:
-  /// **'移动端预览'**
-  String get devicePreviewEnter;
 }
 
 class _AppLocalizationsDelegate
