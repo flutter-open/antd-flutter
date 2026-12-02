@@ -1,4 +1,5 @@
 import 'package:antd_flutter_plus/antd_flutter_plus.dart';
+import 'package:flutter/foundation.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -54,7 +55,15 @@ class AppShell extends StatelessWidget {
     ];
 
     final isWide = AntBreakpoints.isUp(context, AntBreakpoint.lg);
-    if (isWide) {
+    final isWeb = kIsWeb;
+    final isDesktop =
+        !kIsWeb &&
+        (defaultTargetPlatform == TargetPlatform.macOS ||
+            defaultTargetPlatform == TargetPlatform.windows ||
+            defaultTargetPlatform == TargetPlatform.linux);
+
+    // Web 宽屏用顶部导航；原生桌面端宽屏用左侧导航；其余宽度用底部导航。
+    if (isWide && isWeb) {
       return Scaffold(
         body: Column(
           children: <Widget>[
@@ -64,6 +73,32 @@ class AppShell extends StatelessWidget {
               icons: icons,
               onSelect: (int i) => context.go(_paths[i]),
             ),
+            Expanded(
+              child: _PageTransition(location: location, child: child),
+            ),
+          ],
+        ),
+      );
+    }
+
+    if (isWide && isDesktop) {
+      return Scaffold(
+        body: Row(
+          children: <Widget>[
+            NavigationRail(
+              selectedIndex: index,
+              onDestinationSelected: (int i) => context.go(_paths[i]),
+              labelType: NavigationRailLabelType.all,
+              destinations: <NavigationRailDestination>[
+                for (var i = 0; i < labels.length; i++)
+                  NavigationRailDestination(
+                    icon: AntdIcon(icons[i]),
+                    selectedIcon: AntdIcon(icons[i]),
+                    label: Text(labels[i]),
+                  ),
+              ],
+            ),
+            const VerticalDivider(width: 1),
             Expanded(
               child: _PageTransition(location: location, child: child),
             ),
