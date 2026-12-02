@@ -12,7 +12,7 @@ rm -rf dist
 mkdir -p dist
 
 echo "[信息] 构建 Web release"
-flutter build web --release
+flutter build web --release --pwa-strategy=none
 cp -R build/web dist/web
 
 if [[ "$(uname -s)" == "Darwin" ]]; then

@@ -12,6 +12,11 @@ class AntdWebUrlManager {
     web_plugins.usePathUrlStrategy();
   }
 
+  /// 回到应用 base 路径重新加载，兼容 GitHub Pages 子路径部署。
+  static void hardReload() {
+    _locationAssign(_documentBaseUri);
+  }
+
   static String? consumeRedirectPath() {
     final saved = _sessionStorageGet(_redirectKey.toJS);
     if (saved == null) return null;
@@ -26,3 +31,9 @@ external JSString? _sessionStorageGet(JSString key);
 
 @JS('sessionStorage.removeItem')
 external void _sessionStorageRemove(JSString key);
+
+@JS('document.baseURI')
+external JSString get _documentBaseUri;
+
+@JS('location.assign')
+external void _locationAssign(JSString url);

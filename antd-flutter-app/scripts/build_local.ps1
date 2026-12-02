@@ -11,7 +11,7 @@ if (Test-Path "dist") { Remove-Item -Recurse -Force "dist" }
 New-Item -ItemType Directory -Path "dist" | Out-Null
 
 Write-Host "[信息] 构建 Web release"
-flutter build web --release
+flutter build web --release --pwa-strategy=none
 Copy-Item -Recurse "build\web" "dist\web"
 
 if ($IsWindows -or $env:OS -eq "Windows_NT") {

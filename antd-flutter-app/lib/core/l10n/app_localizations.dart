@@ -1311,6 +1311,12 @@ abstract class AppLocalizations {
   /// **'何时使用'**
   String get demoWhenToUse;
 
+  /// No description provided for @deferredReload.
+  ///
+  /// In zh, this message translates to:
+  /// **'刷新页面'**
+  String get deferredReload;
+
   /// No description provided for @demoCodeDemos.
   ///
   /// In zh, this message translates to:

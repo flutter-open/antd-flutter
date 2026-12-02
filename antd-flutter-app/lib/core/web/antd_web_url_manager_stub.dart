@@ -4,5 +4,7 @@ class AntdWebUrlManager {
 
   static void usePathUrlStrategy() {}
 
+  static void hardReload() {}
+
   static String? consumeRedirectPath() => null;
 }

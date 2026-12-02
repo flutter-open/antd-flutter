@@ -661,6 +661,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get demoWhenToUse => 'When to Use';
 
   @override
+  String get deferredReload => 'Reload page';
+
+  @override
   String get demoCodeDemos => 'Code Demos';
 
   @override

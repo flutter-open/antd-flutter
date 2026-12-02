@@ -282,6 +282,7 @@
   "deferredFailedHint": "請檢查網路後重試，或重新整理頁面。",
   "deferredRetry": "重試",
   "demoWhenToUse": "何時使用",
+  "deferredReload": "重新載入",
   "demoCodeDemos": "程式碼演示",
   "devicePreviewExit": "退出預覽",
   "devicePreviewEnter": "行動端預覽"

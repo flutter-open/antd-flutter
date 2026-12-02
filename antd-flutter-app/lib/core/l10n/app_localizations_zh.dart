@@ -636,6 +636,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get demoWhenToUse => '何时使用';
 
   @override
+  String get deferredReload => '刷新页面';
+
+  @override
   String get demoCodeDemos => '代码演示';
 
   @override
@@ -1274,6 +1277,9 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get demoWhenToUse => '何時使用';
+
+  @override
+  String get deferredReload => '重新載入';
 
   @override
   String get demoCodeDemos => '程式碼演示';

@@ -1,7 +1,9 @@
 import 'package:antd_flutter_plus/antd_flutter_plus.dart';
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/l10n/app_localizations.dart';
+import '../../core/web/antd_web_url_manager.dart';
 
 /// 业务页面延迟加载壳：加载中 / 失败重试 / 完成后才构造页面。
 class DeferredPage extends StatefulWidget {
@@ -73,10 +75,20 @@ class DeferredErrorPlaceholder extends StatelessWidget {
       child: AntErrorBlock(
         title: l10n.deferredFailed,
         description: l10n.deferredFailedHint,
-        children: AntButton(
-          type: AntButtonType.primary,
-          onTap: onRetry,
-          child: Text(l10n.deferredRetry),
+        children: AntSpace(
+          size: AntSpaceSize.small(),
+          children: <Widget>[
+            AntButton(
+              onTap: onRetry,
+              child: Text(l10n.deferredRetry),
+            ),
+            if (kIsWeb)
+              AntButton(
+                type: AntButtonType.primary,
+                onTap: AntdWebUrlManager.hardReload,
+                child: Text(l10n.deferredReload),
+              ),
+          ],
         ),
       ),
     );

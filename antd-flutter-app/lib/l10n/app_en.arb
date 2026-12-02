@@ -282,6 +282,7 @@
   "deferredFailedHint": "Check your network and try again, or refresh the page.",
   "deferredRetry": "Retry",
   "demoWhenToUse": "When to Use",
+  "deferredReload": "Reload page",
   "demoCodeDemos": "Code Demos",
   "devicePreviewExit": "Exit preview",
   "devicePreviewEnter": "Mobile preview"
