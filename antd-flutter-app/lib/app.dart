@@ -10,6 +10,7 @@ import 'core/privacy/antd_privacy_dialog.dart';
 import 'core/privacy/privacy_provider.dart';
 import 'core/theme/app_theme.dart';
 import 'core/theme/theme_provider.dart';
+import 'shared/widgets/device_preview.dart';
 
 class AntdApp extends ConsumerWidget {
   const AntdApp({super.key, required this.router});
@@ -29,9 +30,11 @@ class AntdApp extends ConsumerWidget {
       final isDark = Theme.of(context).brightness == Brightness.dark;
       return AntTheme(
         data: isDark ? dark : light,
-        child: AntResponsiveInit(
-          child: child,
-          builder: (_, _, child) => child ?? const SizedBox.shrink(),
+        child: AntdDevicePreview(
+          child: AntResponsiveInit(
+            child: child,
+            builder: (_, _, child) => child ?? const SizedBox.shrink(),
+          ),
         ),
       );
     }

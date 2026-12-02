@@ -150,45 +150,64 @@ class _ComponentListPaneState extends ConsumerState<ComponentListPane> {
 }
 
 /// 组件列表中的单个条目。
-class _ComponentListTile extends StatelessWidget {
+class _ComponentListTile extends StatefulWidget {
   const _ComponentListTile({required this.item, required this.selected});
 
   final AntdComponentDemo item;
   final bool selected;
 
   @override
+  State<_ComponentListTile> createState() => _ComponentListTileState();
+}
+
+class _ComponentListTileState extends State<_ComponentListTile> {
+  bool _hovering = false;
+
+  @override
   Widget build(BuildContext context) {
     final AntThemeData theme = AntTheme.of(context);
-    return AnimatedContainer(
-      duration: const Duration(milliseconds: 120),
-      padding: EdgeInsets.symmetric(
-        horizontal: theme.s(10),
-        vertical: theme.s(8),
-      ),
-      decoration: BoxDecoration(
-        color: selected ? theme.colorPrimaryBg : Colors.transparent,
-        borderRadius: BorderRadius.circular(theme.borderRadiusSM),
-      ),
-      child: Row(
-        children: <Widget>[
-          Expanded(
-            child: Text(
-              item.title,
-              style: TextStyle(
-                fontSize: theme.font.fontSize,
-                fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
-                color: selected ? theme.colorPrimary : theme.colorText,
+    return MouseRegion(
+      cursor: SystemMouseCursors.click,
+      onEnter: (_) => setState(() => _hovering = true),
+      onExit: (_) => setState(() => _hovering = false),
+      child: AnimatedContainer(
+        duration: theme.motionDurationFast,
+        curve: theme.motionEaseOut,
+        padding: EdgeInsets.symmetric(
+          horizontal: theme.s(10),
+          vertical: theme.s(8),
+        ),
+        decoration: BoxDecoration(
+          color: widget.selected
+              ? theme.colorPrimaryBg
+              : _hovering
+              ? theme.colorFillTertiary
+              : Colors.transparent,
+          borderRadius: BorderRadius.circular(theme.borderRadiusSM),
+        ),
+        child: Row(
+          children: <Widget>[
+            Expanded(
+              child: Text(
+                widget.item.title,
+                style: TextStyle(
+                  fontSize: theme.font.fontSize,
+                  fontWeight: widget.selected
+                      ? FontWeight.w600
+                      : FontWeight.w400,
+                  color: widget.selected ? theme.colorPrimary : theme.colorText,
+                ),
               ),
             ),
-          ),
-          Text(
-            '${item.showcases.length}',
-            style: TextStyle(
-              fontSize: theme.font.fontSizeSM,
-              color: theme.colorTextTertiary,
+            Text(
+              '${widget.item.showcases.length}',
+              style: TextStyle(
+                fontSize: theme.font.fontSizeSM,
+                color: theme.colorTextTertiary,
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

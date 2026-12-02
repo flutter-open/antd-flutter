@@ -336,6 +336,7 @@ class _DemoSection extends StatefulWidget {
 
 class _DemoSectionState extends State<_DemoSection> {
   bool _showSource = false;
+  bool _hovering = false;
 
   void _copyLink() {
     final AppLocalizations l10n = AppLocalizations.of(context)!;
@@ -377,100 +378,118 @@ class _DemoSectionState extends State<_DemoSection> {
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context)!;
     final AntThemeData theme = AntTheme.of(context);
-    return AnimatedContainer(
-      duration: const Duration(milliseconds: 320),
-      padding: EdgeInsets.all(theme.s(1)),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(theme.borderRadiusLG),
-        border: Border.all(
-          color: widget.highlighted ? theme.colorPrimary : Colors.transparent,
-        ),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Container(
-            width: double.infinity,
-            padding: EdgeInsets.symmetric(
-              horizontal: theme.s(6),
-              vertical: theme.s(10),
-            ),
-            decoration: BoxDecoration(
-              color: theme.colorBgContainer,
-              borderRadius: BorderRadius.circular(theme.borderRadiusLG),
-              border: Border.all(color: theme.colorSplit),
-            ),
-            child: Center(child: widget.showcase.builder(context)),
+    return MouseRegion(
+      onEnter: (_) => setState(() => _hovering = true),
+      onExit: (_) => setState(() => _hovering = false),
+      child: AnimatedContainer(
+        duration: theme.motionDurationMid,
+        curve: theme.motionEaseOut,
+        padding: EdgeInsets.all(theme.s(1)),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(theme.borderRadiusLG),
+          border: Border.all(
+            color: widget.highlighted
+                ? theme.colorPrimary
+                : _hovering
+                ? theme.colorSplit
+                : Colors.transparent,
           ),
-          SizedBox(height: theme.s(4)),
-          Row(
-            children: <Widget>[
-              Expanded(
-                child: Text(
-                  widget.showcase.title,
-                  style: TextStyle(
-                    fontSize: theme.font.fontSizeLG,
-                    fontWeight: FontWeight.w600,
-                    color: theme.colorText,
+          boxShadow: _hovering
+              ? <BoxShadow>[
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: 0.08),
+                    blurRadius: 16,
+                    offset: const Offset(0, 6),
+                  ),
+                ]
+              : null,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            Container(
+              width: double.infinity,
+              padding: EdgeInsets.symmetric(
+                horizontal: theme.s(6),
+                vertical: theme.s(10),
+              ),
+              decoration: BoxDecoration(
+                color: theme.colorBgContainer,
+                borderRadius: BorderRadius.circular(theme.borderRadiusLG),
+                border: Border.all(color: theme.colorSplit),
+              ),
+              child: Center(child: widget.showcase.builder(context)),
+            ),
+            SizedBox(height: theme.s(4)),
+            Row(
+              children: <Widget>[
+                Expanded(
+                  child: Text(
+                    widget.showcase.title,
+                    style: TextStyle(
+                      fontSize: theme.font.fontSizeLG,
+                      fontWeight: FontWeight.w600,
+                      color: theme.colorText,
+                    ),
                   ),
                 ),
-              ),
-              AntButton(
-                type: AntButtonType.text,
-                size: AntButtonSize.small,
-                icon: const AntdIcon(AntIcons.linkOutlined),
-                onTap: _copyLink,
-                child: Text(l10n.demoCopyLink),
-              ),
-            ],
-          ),
-          SizedBox(height: theme.s(1)),
-          Text(
-            widget.showcase.description,
-            style: TextStyle(
-              fontSize: theme.font.fontSizeSM,
-              height: 1.6,
-              color: theme.colorTextTertiary,
-            ),
-          ),
-          SizedBox(height: theme.s(2)),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.end,
-            children: <Widget>[
-              AntButton(
-                type: AntButtonType.text,
-                size: AntButtonSize.small,
-                icon: const AntdIcon(AntIcons.codeOutlined),
-                onTap: () => setState(() => _showSource = !_showSource),
-                child: Text(
-                  _showSource ? l10n.demoHideSource : l10n.demoViewSource,
+                AntButton(
+                  type: AntButtonType.text,
+                  size: AntButtonSize.small,
+                  icon: const AntdIcon(AntIcons.linkOutlined),
+                  onTap: _copyLink,
+                  child: Text(l10n.demoCopyLink),
                 ),
+              ],
+            ),
+            SizedBox(height: theme.s(1)),
+            Text(
+              widget.showcase.description,
+              style: TextStyle(
+                fontSize: theme.font.fontSizeSM,
+                height: 1.6,
+                color: theme.colorTextTertiary,
               ),
-              SizedBox(width: theme.s(4)),
-              AntButton(
-                type: AntButtonType.text,
-                size: AntButtonSize.small,
-                icon: const AntdIcon(AntIcons.fullscreenOutlined),
-                onTap: _openFullscreen,
-                child: Text(l10n.demoFullscreen),
-              ),
-            ],
-          ),
-          AnimatedSize(
-            duration: const Duration(milliseconds: 220),
-            alignment: Alignment.topCenter,
-            child: _showSource
-                ? Padding(
-                    padding: EdgeInsets.only(top: theme.s(2)),
-                    child: AntdCodeBlock(
-                      assetPath: widget.showcase.assetPath,
-                      title:
-                          '${widget.componentId}/${widget.showcase.name}.dart',
-                    ),
-                  )
-                : const SizedBox.shrink(),
-          ),
-        ],
+            ),
+            SizedBox(height: theme.s(2)),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: <Widget>[
+                AntButton(
+                  type: AntButtonType.text,
+                  size: AntButtonSize.small,
+                  icon: const AntdIcon(AntIcons.codeOutlined),
+                  onTap: () => setState(() => _showSource = !_showSource),
+                  child: Text(
+                    _showSource ? l10n.demoHideSource : l10n.demoViewSource,
+                  ),
+                ),
+                SizedBox(width: theme.s(4)),
+                AntButton(
+                  type: AntButtonType.text,
+                  size: AntButtonSize.small,
+                  icon: const AntdIcon(AntIcons.fullscreenOutlined),
+                  onTap: _openFullscreen,
+                  child: Text(l10n.demoFullscreen),
+                ),
+              ],
+            ),
+            AnimatedSize(
+              duration: const Duration(milliseconds: 220),
+              alignment: Alignment.topCenter,
+              child: _showSource
+                  ? Padding(
+                      padding: EdgeInsets.only(top: theme.s(2)),
+                      child: AntdCodeBlock(
+                        assetPath: widget.showcase.assetPath,
+                        title:
+                            '${widget.componentId}/${widget.showcase.name}.dart',
+                      ),
+                    )
+                  : const SizedBox.shrink(),
+            ),
+          ],
+        ),
       ),
     );
   }

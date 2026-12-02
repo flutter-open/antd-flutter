@@ -637,6 +637,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get demoCodeDemos => '代码演示';
+
+  @override
+  String get devicePreviewExit => '退出预览';
+
+  @override
+  String get devicePreviewEnter => '移动端预览';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -1271,4 +1277,10 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get demoCodeDemos => '程式碼演示';
+
+  @override
+  String get devicePreviewExit => '退出預覽';
+
+  @override
+  String get devicePreviewEnter => '行動端預覽';
 }

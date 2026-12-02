@@ -2,6 +2,9 @@ import 'package:antd_flutter_plus/antd_flutter_plus.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../device_preview/device_preview_provider.dart';
 import '../l10n/app_localizations.dart';
 import 'app_routes.dart';
 
@@ -53,22 +56,14 @@ class AppShell extends StatelessWidget {
     final isWide = AntBreakpoints.isUp(context, AntBreakpoint.lg);
     if (isWide) {
       return Scaffold(
-        body: Row(
-          children: [
-            NavigationRail(
-              selectedIndex: index,
-              onDestinationSelected: (i) => context.go(_paths[i]),
-              labelType: NavigationRailLabelType.all,
-              destinations: [
-                for (var i = 0; i < labels.length; i++)
-                  NavigationRailDestination(
-                    icon: AntdIcon(icons[i]),
-                    selectedIcon: AntdIcon(icons[i]),
-                    label: Text(labels[i]),
-                  ),
-              ],
+        body: Column(
+          children: <Widget>[
+            _WebHeader(
+              index: index,
+              labels: labels,
+              icons: icons,
+              onSelect: (int i) => context.go(_paths[i]),
             ),
-            const VerticalDivider(width: 1),
             Expanded(
               child: _PageTransition(location: location, child: child),
             ),
@@ -86,6 +81,195 @@ class AppShell extends StatelessWidget {
           for (var i = 0; i < labels.length; i++)
             NavigationDestination(icon: AntdIcon(icons[i]), label: labels[i]),
         ],
+      ),
+    );
+  }
+}
+
+/// Web 桌面端顶部导航（仿 ant.design 站点头部）。
+class _WebHeader extends ConsumerWidget {
+  const _WebHeader({
+    required this.index,
+    required this.labels,
+    required this.icons,
+    required this.onSelect,
+  });
+
+  final int index;
+  final List<String> labels;
+  final List<IconData> icons;
+  final ValueChanged<int> onSelect;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AppLocalizations l10n = AppLocalizations.of(context)!;
+    final AntThemeData theme = AntTheme.of(context);
+    return Container(
+      height: 64,
+      padding: EdgeInsets.symmetric(horizontal: theme.s(6)),
+      decoration: BoxDecoration(
+        color: theme.colorBgContainer,
+        border: Border(bottom: BorderSide(color: theme.colorSplit)),
+      ),
+      child: Row(
+        children: <Widget>[
+          SizedBox(
+            width: 210,
+            child: Row(
+              children: <Widget>[
+                Container(
+                  width: 32,
+                  height: 32,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      colors: <Color>[theme.colorPrimary, theme.colorInfo],
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                    ),
+                    borderRadius: BorderRadius.circular(theme.borderRadius),
+                  ),
+                  child: const AntdIcon(
+                    AntIcons.thunderboltFilled,
+                    color: Colors.white,
+                  ),
+                ),
+                SizedBox(width: theme.s(3)),
+                Expanded(
+                  child: Text(
+                    'AntdFlutterApp',
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      fontSize: theme.font.fontSizeLG,
+                      fontWeight: FontWeight.w600,
+                      color: theme.colorText,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          SizedBox(width: theme.s(6)),
+          Expanded(
+            child: SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              child: Row(
+                children: <Widget>[
+                  for (var i = 0; i < labels.length; i++)
+                    _WebNavItem(
+                      label: labels[i],
+                      icon: icons[i],
+                      selected: i == index,
+                      onTap: () => onSelect(i),
+                    ),
+                ],
+              ),
+            ),
+          ),
+          SizedBox(width: theme.s(4)),
+          AntButton(
+            size: AntButtonSize.small,
+            icon: const AntdIcon(AntIcons.mobileOutlined),
+            onTap: () =>
+                ref.read(antdDevicePreviewEnabledProvider.notifier).toggle(),
+            child: Text(l10n.devicePreviewEnter),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _WebNavItem extends StatefulWidget {
+  const _WebNavItem({
+    required this.label,
+    required this.icon,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
+  final IconData icon;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  State<_WebNavItem> createState() => _WebNavItemState();
+}
+
+class _WebNavItemState extends State<_WebNavItem> {
+  bool _hovering = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final AntThemeData theme = AntTheme.of(context);
+    final Color color = widget.selected
+        ? theme.colorPrimary
+        : _hovering
+        ? theme.colorText
+        : theme.colorTextSecondary;
+    return MouseRegion(
+      cursor: SystemMouseCursors.click,
+      onEnter: (_) => setState(() => _hovering = true),
+      onExit: (_) => setState(() => _hovering = false),
+      child: GestureDetector(
+        onTap: widget.onTap,
+        behavior: HitTestBehavior.opaque,
+        child: AnimatedContainer(
+          duration: theme.motionDurationFast,
+          curve: theme.motionEaseOut,
+          margin: EdgeInsets.symmetric(horizontal: theme.s(1)),
+          padding: EdgeInsets.symmetric(
+            horizontal: theme.s(3),
+            vertical: theme.s(2),
+          ),
+          decoration: BoxDecoration(
+            color: _hovering ? theme.colorFillQuaternary : Colors.transparent,
+            borderRadius: BorderRadius.circular(theme.borderRadius),
+          ),
+          child: Stack(
+            clipBehavior: Clip.none,
+            children: <Widget>[
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  AntdIcon(
+                    widget.icon,
+                    size: theme.font.fontSize,
+                    color: color,
+                  ),
+                  SizedBox(width: theme.s(2)),
+                  Text(
+                    widget.label,
+                    style: TextStyle(
+                      fontSize: theme.font.fontSize,
+                      color: color,
+                      fontWeight: widget.selected
+                          ? FontWeight.w600
+                          : FontWeight.w400,
+                    ),
+                  ),
+                ],
+              ),
+              Positioned(
+                left: 0,
+                right: 0,
+                bottom: -theme.s(2),
+                child: AnimatedContainer(
+                  duration: theme.motionDurationFast,
+                  curve: theme.motionEaseOut,
+                  height: 2,
+                  decoration: BoxDecoration(
+                    color: widget.selected
+                        ? theme.colorPrimary
+                        : Colors.transparent,
+                    borderRadius: BorderRadius.circular(2),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
