@@ -12,10 +12,7 @@ class TitlePopoverDemo extends StatelessWidget {
   Widget build(BuildContext context) {
     return const AntPopover(
       title: Text('卡片标题'),
-      content: SizedBox(
-        width: 200,
-        child: Text('带标题的气泡卡片内容。'),
-      ),
+      content: SizedBox(width: 200, child: Text('带标题的气泡卡片内容。')),
       child: AntButton(child: Text('带标题')),
     );
   }

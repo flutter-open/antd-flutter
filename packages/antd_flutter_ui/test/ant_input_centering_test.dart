@@ -153,7 +153,7 @@ void main() {
         ),
       );
       expect((surface.decoration! as BoxDecoration).color,
-          t.colorBgContainerDisabled);
+          t.colorBgContainerDisabled,);
       final editable = tester.widget<EditableText>(
         find.descendant(
           of: find.byType(AntInput),

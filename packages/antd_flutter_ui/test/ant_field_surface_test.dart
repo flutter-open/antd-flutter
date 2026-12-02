@@ -30,7 +30,7 @@ Widget _wrap(Widget child) {
   for (final container in tester.widgetList<Container>(find.descendant(
     of: root,
     matching: find.byType(Container),
-  ))) {
+  ),)) {
     final foreground = container.foregroundDecoration;
     if (foreground is BoxDecoration && foreground.border != null) {
       return (
@@ -103,7 +103,7 @@ void main() {
 
     expect(
       _borderSide(
-              _surfaceOf(tester, find.byType(AntAutoComplete<String>)).border)
+              _surfaceOf(tester, find.byType(AntAutoComplete<String>)).border,)
           .color,
       theme.colorBorder,
     );
@@ -119,7 +119,7 @@ void main() {
     expect(_borderSide(surface.border).width, 1);
     expect(surface.surface!.boxShadow!.single.color, theme.controlOutline);
     expect(surface.surface!.boxShadow!.single.spreadRadius,
-        theme.controlOutlineWidth);
+        theme.controlOutlineWidth,);
   });
 
   testWidgets('Mentions 聚焦态：主色 1px 边框 + controlOutline 实心环', (
@@ -135,7 +135,7 @@ void main() {
     await tester.showKeyboard(find.descendant(
       of: find.byType(AntMentions<String>),
       matching: find.byType(EditableText),
-    ));
+    ),);
     await tester.pumpAndSettle();
 
     final surface = _surfaceOf(tester, find.byType(AntMentions<String>));

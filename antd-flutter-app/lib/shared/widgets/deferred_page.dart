@@ -78,10 +78,7 @@ class DeferredErrorPlaceholder extends StatelessWidget {
         children: AntSpace(
           size: AntSpaceSize.small(),
           children: <Widget>[
-            AntButton(
-              onTap: onRetry,
-              child: Text(l10n.deferredRetry),
-            ),
+            AntButton(onTap: onRetry, child: Text(l10n.deferredRetry)),
             if (kIsWeb)
               AntButton(
                 type: AntButtonType.primary,

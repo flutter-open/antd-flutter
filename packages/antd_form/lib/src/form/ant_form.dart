@@ -56,7 +56,7 @@ class AntFormController extends ChangeNotifier {
 
   /// 注册字段（由 AntFormItem.didChangeDependencies 调用）
   void _registerField(
-      String name, List<AntFormFieldRule> rules, dynamic initialValue) {
+      String name, List<AntFormFieldRule> rules, dynamic initialValue,) {
     _rules[name] = rules;
     if (!_values.containsKey(name)) {
       _values[name] = initialValue ?? _initialValues[name];

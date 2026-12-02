@@ -2,7 +2,6 @@
 /// 无模糊实心外扩环，边框画在前景层不参与布局）。
 library;
 
-import 'package:antd_flutter_ui/antd_flutter_ui.dart';
 import 'package:antd_theme/antd_theme.dart';
 import 'package:antd_tree/antd_tree.dart';
 import 'package:flutter_test/flutter_test.dart';
